@@ -5,6 +5,8 @@ import {
 } from '@/components/pages/catalog-page-data'
 import { SITE_CAPABILITIES } from '@/config/site-mode'
 import { SmartSelector } from '@/components/catalog-page/smart-selector-runtime'
+import { ResponsivePicture } from '@/components/ui/ResponsivePicture'
+import { CATALOG_HERO_IMAGE_SIZES } from '@/media/catalog-hero-image'
 
 function HeroSlideAsset({ slide }: { slide: CatalogHeroSlideData }) {
   const { asset } = slide
@@ -22,18 +24,7 @@ function HeroSlideAsset({ slide }: { slide: CatalogHeroSlideData }) {
   const image = asset as CatalogPictureImage
 
   return (
-    <picture>
-      <source type="image/avif" srcSet={image.sources.avif} />
-      <source type="image/webp" srcSet={image.sources.webp} />
-      {image.sources.png ? <source type="image/png" srcSet={image.sources.png} /> : null}
-      <img
-        src={image.src}
-        alt={image.alt}
-        loading={image.loading}
-        fetchPriority={image.fetchPriority}
-        decoding={image.decoding}
-      />
-    </picture>
+    <ResponsivePicture src={image.src} alt={image.alt} slotId="catalog-hero" sizes={CATALOG_HERO_IMAGE_SIZES} eager={image.loading === 'eager'} catalogFallback />
   )
 }
 

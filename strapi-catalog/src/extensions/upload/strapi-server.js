@@ -5,7 +5,7 @@ const { generateUploadResponsiveVariants } = require('./responsive-upload');
 
 function extendUploadPlugin(plugin, options = {}) {
   const generate = options.generate || generateUploadResponsiveVariants;
-  const publicDir = options.publicDir || path.resolve(process.cwd(), 'public');
+  const publicDir = options.publicDir || global.strapi?.dirs?.static?.public || path.resolve(process.cwd(), 'public');
   const logger = options.logger || strapi.log;
   const decorateResult = async (result) => {
     const files = (Array.isArray(result) ? result : [result]).filter(Boolean);
@@ -27,11 +27,20 @@ function extendUploadPlugin(plugin, options = {}) {
 
   function decorateService(service) {
     const { upload, replace } = service;
+    const replacements = new Map();
     service.upload = async function responsiveUpload(...args) {
       return decorateResult(await upload.apply(this, args));
     };
-    service.replace = async function responsiveReplace(...args) {
-      return decorateResult(await replace.apply(this, args));
+    service.replace = async function responsiveReplace(id, ...args) {
+      const key = String(id);
+      const previous = replacements.get(key) || Promise.resolve();
+      const next = previous.catch(() => {}).then(async () => decorateResult(await replace.call(this, id, ...args)));
+      replacements.set(key, next);
+      try {
+        return await next;
+      } finally {
+        if (replacements.get(key) === next) replacements.delete(key);
+      }
     };
     return service;
   }

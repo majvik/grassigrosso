@@ -1,6 +1,7 @@
 'use strict';
 
 const { preferAvifVariant } = require('../utils/prefer-avif');
+const { readUploadResponsiveMetadata } = require('../utils/upload-responsive-metadata');
 
 function mediaUrl(media) {
   if (!media) return '';
@@ -52,9 +53,11 @@ module.exports = {
         continue;
       }
       if (imageUrl) {
+        const responsive = readUploadResponsiveMetadata(imageUrl);
         slides.push({
           type: 'image',
-          src: preferAvifVariant(imageUrl),
+          src: responsive ? imageUrl : preferAvifVariant(imageUrl),
+          responsive,
           alt: alt || mediaAlt(row.slide_image, 'Слайд'),
         });
       }

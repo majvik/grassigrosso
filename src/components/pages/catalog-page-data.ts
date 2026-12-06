@@ -99,7 +99,7 @@ export const CATALOG_HERO_SLIDES: CatalogHeroSlideData[] = [
         png: '/catalog-hero@2x.png 2x, /catalog-hero.png 1x',
         webp: '/catalog-hero@2x.webp 2x, /catalog-hero.webp 1x',
       },
-      src: '/catalog-hero.png',
+      src: '/uploads/photo_2026_06_01_18_03_25_4272884eaa.jpg',
       type: 'image',
     },
   },

@@ -12,6 +12,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
+import { writeResponsiveRaster } from '../strapi-catalog/src/extensions/upload/responsive-raster.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const repoRoot = path.resolve(__dirname, '..')
@@ -21,9 +22,6 @@ const SKIP_PREFIXES = ['thumbnail_', 'small_', 'medium_', 'large_']
 const RASTER_EXT = new Set(['.png', '.jpg', '.jpeg'])
 const VIDEO_EXT = new Set(['.mp4', '.mov'])
 const SIDECAR_EXT = new Set(['.avif', '.webp', '.webm'])
-
-const AVIF_QUALITY = 50
-const WEBP_QUALITY = 82
 
 function parseArgs(argv) {
   const options = { dryRun: false, force: false, only: null }
@@ -67,7 +65,7 @@ async function optimizeRaster(sharp, inputPath, options) {
         console.log(`[dry-run] avif ${path.basename(avifPath)}`)
         return
       }
-      await sharp(inputPath).avif({ quality: AVIF_QUALITY, effort: 4 }).toFile(avifPath)
+      await writeResponsiveRaster(sharp(inputPath), 'avif', avifPath)
       console.log(`avif ${path.basename(avifPath)}`)
     })
   }
@@ -78,7 +76,7 @@ async function optimizeRaster(sharp, inputPath, options) {
         console.log(`[dry-run] webp ${path.basename(webpPath)}`)
         return
       }
-      await sharp(inputPath).webp({ quality: WEBP_QUALITY }).toFile(webpPath)
+      await writeResponsiveRaster(sharp(inputPath), 'webp', webpPath)
       console.log(`webp ${path.basename(webpPath)}`)
     })
   }

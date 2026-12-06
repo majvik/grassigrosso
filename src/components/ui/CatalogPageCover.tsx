@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import type { CatalogProductMediaItem } from '@/catalog/catalog-api'
-import { buildResponsiveMediaSet } from '@/media/responsive-media'
+import { buildResponsiveMediaSet, versionedResponsiveOriginal } from '@/media/responsive-media'
 
 const desktopPlaceholder = '/media-placeholders/product-cover-desktop.svg'
 const mobilePlaceholder = '/media-placeholders/product-cover-mobile.svg'
@@ -12,8 +12,8 @@ function coverSrcSet(media?: CatalogProductMediaItem | null): string | undefined
     if (width && !widths.has(width)) widths.set(width, src)
   }
   const original = media.sources.find((source) => source.src === media.fallbackSrc)
-  if (original?.width && media.src) widths.set(original.width, media.src)
-  return widths.size ? [...widths].map(([width, src]) => `${src} ${width}w`).join(', ') : undefined
+  if (original?.width && media.src && !media.responsive) widths.set(original.width, media.src)
+  return widths.size ? [...widths].map(([width, src]) => `${versionedResponsiveOriginal(src, media.responsive)} ${width}w`).join(', ') : undefined
 }
 
 export function CatalogPageCover({ desktop, mobile, alt, className, product = false }: {
@@ -32,16 +32,13 @@ export function CatalogPageCover({ desktop, mobile, alt, className, product = fa
     const original = media?.fallbackSrc || media?.src
     if (!original || fallback > 1) return { src: placeholder }
     if (fallback || /\.svg(?:[?#]|$)/i.test(original)) {
-      return { src: original, srcSet: coverSrcSet(media) }
+      return { src: versionedResponsiveOriginal(original, media?.responsive), srcSet: coverSrcSet(media) }
     }
-    const variants = buildResponsiveMediaSet(original, slot)
-    const widthDescriptors = (srcSet: string) => srcSet
-      .replace(' 1x', ` ${variants.width}w`)
-      .replace(' 2x', ` ${variants.width * 2}w`)
+    const variants = buildResponsiveMediaSet(original, slot, false, true, undefined, false, media?.responsive)
     return {
       src: variants.fallbackSrc,
-      srcSet: widthDescriptors(variants.fallbackSrcSet),
-      sources: variants.sources.map((source) => ({ ...source, srcSet: widthDescriptors(source.srcSet) })),
+      srcSet: variants.fallbackSrcSet,
+      sources: variants.sources,
     }
   }
 

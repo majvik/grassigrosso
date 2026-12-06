@@ -227,6 +227,13 @@ function slimCatalogGalleryItem(item) {
   };
   if (item.alt) slim.alt = String(item.alt);
   if (item.fallbackSrc && item.fallbackSrc !== item.src) slim.fallbackSrc = String(item.fallbackSrc);
+  if (type === 'image' && item.responsive) {
+    const cardWidths = item.responsive.widths?.['catalog-card'];
+    slim.responsive = {
+      revision: item.responsive.revision,
+      widths: cardWidths ? { 'catalog-card': cardWidths } : {},
+    };
+  }
   if (type === 'video') {
     if (item.mime) slim.mime = String(item.mime);
     if (item.poster) slim.poster = String(item.poster);
@@ -1133,6 +1140,7 @@ app.get('/api/catalog/hero-slides', async (req, res) => {
     const normalizedSlides = slides.map((slide) => ({
       type: slide.type === 'video' ? 'video' : 'image',
       src: normalizeStrapiMediaUrl(slide.src || ''),
+      ...(slide.responsive && { responsive: slide.responsive }),
       poster: normalizeStrapiMediaUrl(slide.poster || ''),
       alt: String(slide.alt || '').trim(),
       mime: String(slide.mime || '').trim(),
@@ -1181,6 +1189,7 @@ app.get('/api/download-catalog/slides', async (req, res) => {
     const normalizedSlides = slides.map((slide) => ({
       type: slide.type === 'video' ? 'video' : 'image',
       src: normalizeStrapiMediaUrl(slide.src || ''),
+      ...(slide.responsive && { responsive: slide.responsive }),
       poster: normalizeStrapiMediaUrl(slide.poster || ''),
       alt: String(slide.alt || '').trim(),
       mime: String(slide.mime || '').trim(),

@@ -5,6 +5,7 @@ const {
   resolveVideoMedia,
   resolvePosterMedia,
 } = require('./resolve-media-sources');
+const { readUploadResponsiveMetadata } = require('./upload-responsive-metadata');
 
 function mediaUrl(media) {
   if (!media) return '';
@@ -62,6 +63,8 @@ function responsiveImageSources(media, resolved) {
 function applyImageFields(item, resolved, media) {
   item.src = resolved.src;
   item.fallbackSrc = resolved.fallbackSrc;
+  const responsive = readUploadResponsiveMetadata(resolved.fallbackSrc || resolved.src);
+  if (responsive) item.responsive = responsive;
   const sources = responsiveImageSources(media, resolved);
   if (sources.length > 0) {
     item.sources = sources;

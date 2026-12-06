@@ -8,6 +8,7 @@ export type ResponsiveMediaSlot = {
   height2x: number
   fit: 'cover' | 'contain' | 'inside'
   placeholder: boolean
+  detailSlotId?: string
 }
 
 export const RESPONSIVE_MEDIA_SLOTS: ResponsiveMediaSlot[] = rows.map((row) => ({

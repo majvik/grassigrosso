@@ -1,4 +1,13 @@
 import { getResponsiveMediaSlot, type ResponsiveMediaSlot } from './responsive-media-slots'
+import widthOverrides from './catalog-variant-widths.json'
+
+const catalogVariantWidths: Record<string, number[]> = widthOverrides
+const losslessVersion = '?v=lossless'
+
+export type ResponsiveUploadMetadata = {
+  revision: string
+  widths: Record<string, [number, number]>
+}
 
 export type ResponsiveSource = {
   type: 'image/avif' | 'image/webp' | 'image/png'
@@ -32,18 +41,52 @@ export function placeholderVariantBase(slotId: string): string {
   return `/media-placeholders/${slotId}`
 }
 
-export function buildResponsiveMediaSet(src: string, slotId: string, placeholder = false): ResponsiveMediaSet {
+export function versionedResponsiveOriginal(src: string, responsive?: ResponsiveUploadMetadata): string {
+  if (!src || !responsive?.revision) return src
+  const { pathname, suffix } = splitUrl(src)
+  const [query, hash] = suffix.split('#')
+  const params = new URLSearchParams(query)
+  params.set('v', responsive.revision)
+  return `${pathname}?${params}${hash ? `#${hash}` : ''}`
+}
+
+export function buildResponsiveMediaSet(src: string, slotId: string, placeholder = false, byWidth = false, expandedSlotId?: string, largest = false, responsive?: ResponsiveUploadMetadata): ResponsiveMediaSet {
   const slot = getResponsiveMediaSlot(slotId)
   const base = placeholder ? placeholderVariantBase(slotId) : responsiveVariantBase(src, slotId)
-  const makeSrcSet = (extension: string) => `${base}.${extension} 1x, ${base}@2x.${extension} 2x`
+  const widthsFor = (id: string) => responsive ? responsive.widths[id] : catalogVariantWidths[responsiveVariantBase(src, id)]
+  const [width, width2x] = (placeholder ? undefined : widthsFor(slotId)) || [slot.width, slot.width2x]
+  const detail = slot.detailSlotId && !placeholder ? getResponsiveMediaSlot(slot.detailSlotId) : undefined
+  const detailWidth = detail
+    ? widthsFor(detail.id)?.[1] ?? detail.width2x
+    : Infinity
+  const version = placeholder ? '' : `${losslessVersion}${responsive?.revision ? `-${responsive.revision}` : ''}`
+  const makeSrcSet = (extension: string) => {
+    const first = `${base}.${extension}${version}`
+    const second = `${base}@2x.${extension}${version}`
+    if (largest) return second
+    if (!byWidth) return `${first} 1x, ${second} 2x`
+    const candidates = new Map<number, string>([[width, first]])
+    if (width2x > width && width2x < detailWidth) candidates.set(width2x, second)
+    if (expandedSlotId && !placeholder) {
+      const expanded = getResponsiveMediaSlot(expandedSlotId)
+      const expandedBase = responsiveVariantBase(src, expandedSlotId)
+      const widths = widthsFor(expandedSlotId) || [expanded.width, expanded.width2x]
+      widths.forEach((value, index) => {
+        if (value > width2x && !candidates.has(value)) {
+          candidates.set(value, `${expandedBase}${index ? '@2x' : ''}.${extension}${version}`)
+        }
+      })
+    }
+    return [...candidates].map(([value, url]) => `${url} ${value}w`).join(', ')
+  }
   return {
     slot,
     sources: [
-      { type: 'image/avif', srcSet: makeSrcSet('avif') },
       { type: 'image/webp', srcSet: makeSrcSet('webp') },
+      { type: 'image/avif', srcSet: makeSrcSet('avif') },
       { type: 'image/png', srcSet: makeSrcSet('png') },
     ],
-    fallbackSrc: `${base}.png`,
+    fallbackSrc: `${base}${largest ? '@2x' : ''}.png${version}`,
     fallbackSrcSet: makeSrcSet('png'),
     width: slot.width,
     height: slot.height,
@@ -114,6 +157,7 @@ export function buildResponsivePictureHtml({
   sizes = '100vw',
   eager = false,
   className = '',
+  responsive,
 }: {
   src: string
   slotId: string
@@ -121,8 +165,9 @@ export function buildResponsivePictureHtml({
   sizes?: string
   eager?: boolean
   className?: string
+  responsive?: ResponsiveUploadMetadata
 }): string {
-  const media = buildResponsiveMediaSet(src, slotId, !src)
+  const media = buildResponsiveMediaSet(src, slotId, !src, true, undefined, false, responsive)
   const sources = media.sources.map((source) => `<source type="${source.type}" srcset="${escapeHtml(source.srcSet)}" sizes="${escapeHtml(sizes)}" />`).join('')
-  return `<picture data-responsive-picture data-media-slot="${escapeHtml(slotId)}">${sources}<img${className ? ` class="${escapeHtml(className)}"` : ''} data-original-src="${escapeHtml(src)}" src="${escapeHtml(media.fallbackSrc)}" srcset="${escapeHtml(media.fallbackSrcSet)}" sizes="${escapeHtml(sizes)}" width="${media.width}" height="${media.height}" alt="${escapeHtml(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async"${eager ? ' fetchpriority="high"' : ''} /></picture>`
+  return `<picture data-responsive-picture data-media-slot="${escapeHtml(slotId)}">${sources}<img${className ? ` class="${escapeHtml(className)}"` : ''} data-original-src="${escapeHtml(versionedResponsiveOriginal(src, responsive))}" src="${escapeHtml(media.fallbackSrc)}" srcset="${escapeHtml(media.fallbackSrcSet)}" sizes="${escapeHtml(sizes)}" width="${media.width}" height="${media.height}" alt="${escapeHtml(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async"${eager ? ' fetchpriority="high"' : ''} /></picture>`
 }

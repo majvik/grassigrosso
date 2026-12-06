@@ -104,7 +104,9 @@ export function CollectionPagePrototype({ collectionSlug = 'relax' }: { collecti
           const href = `/catalog?product=${encodeURIComponent(product.slug || '')}`
           const tags = product.tags?.filter((tag): tag is string => typeof tag === 'string' && Boolean(tag)) || []
           const media = product.gallery?.[0]
-          const image = media?.type === 'image' ? media.src : media?.poster || product.imageUrl || ''
+          const image = media?.type === 'image'
+            ? media.fallbackSrc || media.src
+            : media?.posterFallbackSrc || media?.poster || product.imageUrl || ''
           return (
             <div className={styles.productEntry} key={product.slug}>
 
@@ -130,7 +132,14 @@ export function CollectionPagePrototype({ collectionSlug = 'relax' }: { collecti
                   </a>
                 </div>
                 <a className={styles.productImage} href={href} aria-label={`Открыть ${name}`}>
-                  <ResponsivePicture src={image} alt={`Матрас ${name}`} slotId="catalog-card" sizes="(max-width: 900px) 100vw, 50vw" catalogFallback />
+                  <ResponsivePicture
+                    src={image}
+                    responsive={media?.type === 'image' ? media.responsive : undefined}
+                    alt={`Матрас ${name}`}
+                    slotId="collection-card"
+                    sizes="(max-width: 900px) calc(100vw - 32px), (max-width: 1200px) calc(47.5vw - 32px), (max-width: 1439px) calc(47.5vw - 40px), calc(50vw - 100px)"
+                    catalogFallback
+                  />
                 </a>
               </article>
               {index < products.length - 1 && <div className={styles.divider} data-collection-divider aria-hidden="true" />}

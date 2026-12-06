@@ -85,6 +85,7 @@
     "check:catalog-api": "node scripts/check-catalog-api.mjs",
     "check:catalog-media-sidecars": "node scripts/check-catalog-media-sidecars.mjs",
     "check:catalog-gallery-order": "node scripts/check-catalog-gallery-order.mjs",
+    "check:catalog-image-identity": "node scripts/check-catalog-product-image-identity.mjs",
     "check:catalog-card-price": "node scripts/check-catalog-card-price.mjs",
     "check:catalog-card-list-meta": "node scripts/check-catalog-card-list-meta.mjs",
     "check:catalog-price-filter": "node scripts/check-catalog-price-filter.mjs",

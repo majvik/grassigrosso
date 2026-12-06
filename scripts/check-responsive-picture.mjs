@@ -28,7 +28,7 @@ expect(helper, 'installResponsiveMediaFallbacks', 'legacy responsive pictures ne
 expect(helper, 'data-original-src', 'legacy pictures must retain the original CMS asset for first-error recovery')
 expect(helper, "image.dataset.originalFallbackApplied === 'true'", 'fallback handler must distinguish original recovery from placeholder recovery')
 expect(helper, 'image.complete && image.naturalWidth === 0', 'fallback installer must recover images that failed before JavaScript initialized')
-expect(helper, 'buildResponsiveMediaSet(src, slotId, !src)', 'empty responsive pictures must render the slot placeholder immediately')
+expect(helper, 'buildResponsiveMediaSet(src, slotId, !src, true', 'empty responsive pictures must render the slot placeholder immediately')
 expect(catalogGallery, 'EMPTY_CATALOG_MEDIA', 'catalog cards need an explicit empty-media placeholder item')
 expect(catalogGallery, 'gallery.length ? gallery : [EMPTY_CATALOG_MEDIA]', 'empty catalog galleries must render a placeholder slide')
 

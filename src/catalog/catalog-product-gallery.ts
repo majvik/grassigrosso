@@ -19,6 +19,7 @@ export type CatalogProductMediaHtmlOptions = {
 const GALLERY_ROOT_SELECTOR = '[data-catalog-card-media]'
 const INTERACT_FLAG = 'data-catalog-gallery-did-interact'
 const LEGACY_INIT_FLAG = 'data-catalog-gallery-init'
+const CATALOG_CARD_SIZES = '(max-width: 720px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), (max-width: 1280px) calc(50vw - 220px), calc(33.33vw - 170px)'
 const EMPTY_CATALOG_MEDIA: CatalogProductMediaItem = {
   type: 'image',
   src: '',
@@ -56,6 +57,7 @@ export function normalizeCatalogGalleryItems(
       type: item.type === 'video' ? 'video' : 'image',
       src: String(item.src),
       fallbackSrc: item.fallbackSrc ? String(item.fallbackSrc) : undefined,
+      responsive: item.responsive,
       sources: Array.isArray(item.sources)
         ? item.sources.map((source) => ({
             type: String(source.type || ''),
@@ -90,17 +92,18 @@ export function normalizeCatalogGalleryItems(
   return out
 }
 
-function buildPictureHtml(item: CatalogProductMediaItem, eager: boolean, sizes = '100vw'): string {
+function buildPictureHtml(item: CatalogProductMediaItem, eager: boolean, sizes = CATALOG_CARD_SIZES): string {
   return buildResponsivePictureHtml({
     src: item.fallbackSrc || item.src,
+    responsive: item.responsive,
     slotId: 'catalog-card',
     alt: item.alt || '',
-    sizes,
+    sizes: eager ? sizes : `auto, ${sizes}`,
     eager,
   })
 }
 
-function buildSlideHtml(item: CatalogProductMediaItem, index: number, eager: boolean, sizes = '100vw'): string {
+function buildSlideHtml(item: CatalogProductMediaItem, index: number, eager: boolean, sizes = CATALOG_CARD_SIZES): string {
   const activeClass = index === 0 ? ' is-active' : ''
   const alt = escapeHtml(item.alt || '')
   if (item.type === 'video') {
@@ -129,7 +132,7 @@ function buildSlideHtml(item: CatalogProductMediaItem, index: number, eager: boo
   if (index > 0) {
     return (
       `<div class="catalogue-new-card-media-slide${activeClass}" data-catalog-gallery-slide="${index}"` +
-      ` data-media-deferred="true" data-media-payload="${escapeAttrJson(item)}"></div>`
+      ` data-media-deferred="true" data-media-payload="${escapeAttrJson(item)}" data-media-sizes="${escapeHtml(sizes)}"></div>`
     )
   }
 
@@ -174,13 +177,13 @@ function hydrateDeferredSlide(slide: HTMLElement): void {
     return
   }
 
-  slide.innerHTML = buildPictureHtml(item, false)
+  slide.innerHTML = buildPictureHtml(item, false, slide.getAttribute('data-media-sizes') || undefined)
 }
 
 function buildCatalogProductMediaInnerHtml(
   gallery: CatalogProductMediaItem[],
   eagerFirstSlide = false,
-  imageSizes = '100vw',
+  imageSizes = CATALOG_CARD_SIZES,
 ): {
   slidesHtml: string
   dotsBlock: string
@@ -281,7 +284,14 @@ export function buildCatalogProductHeroSliderHtml(
     const id = `product-hero-slide-${safeSlug}-${index}`
     const media = item.type === 'video'
       ? `<video muted loop playsinline preload="${index === 0 ? 'metadata' : 'none'}"${item.poster ? ` poster="${escapeHtml(item.posterFallbackSrc || item.poster)}"` : ''}><source src="${escapeHtml(item.src)}" type="${escapeHtml(item.mime || 'video/mp4')}" /></video>`
-      : buildPictureHtml(item, index === 0, '(max-width: 900px) 100vw, 1200px')
+      : buildResponsivePictureHtml({
+          src: item.fallbackSrc || item.src,
+          responsive: item.responsive,
+          slotId: 'product-slider-wide',
+          alt: item.alt || '',
+          sizes: '(max-width: 900px) 100vw, 1200px',
+          eager: index === 0,
+        })
     return `<div class="catalog-hero-slide${index === 0 ? ' is-active' : ''}" id="${id}" data-slide="${index}" aria-hidden="${index === 0 ? 'false' : 'true'}">${media}</div>`
   }).join('')
   const dots = gallery.map((_, index) => {

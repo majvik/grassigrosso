@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
 
 const require = createRequire(import.meta.url)
-const { buildProductGallery, MAX_GALLERY_ITEMS } = require('../strapi-catalog/src/api/catalog/utils/build-product-gallery.js')
+const { buildProductGallery } = require('../strapi-catalog/src/api/catalog/utils/build-product-gallery.js')
 
 function image(url) {
   return { url, mime: 'image/png', name: url }
@@ -58,12 +58,11 @@ const legacyOnly = srcs({
 })
 assert.deepEqual(legacyOnly, ['/uploads/catalog-order-legacy.png'])
 
-const capped = srcs({
+const orderedSlides = Array.from({ length: 8 }, (_, index) => `/uploads/catalog-order-slide-${index}.png`)
+const ordered = srcs({
   media: image('/uploads/catalog-order-cover.png'),
-  gallery: Array.from({ length: 8 }, (_, index) => slide(`/uploads/catalog-order-slide-${index}.png`)),
+  gallery: orderedSlides.map(slide),
 })
-assert.equal(capped.length, MAX_GALLERY_ITEMS)
-assert.equal(capped[0], '/uploads/catalog-order-cover.png')
-assert.equal(capped[1], '/uploads/catalog-order-slide-0.png')
+assert.deepEqual(ordered, ['/uploads/catalog-order-cover.png', ...orderedSlides])
 
 console.log('check:catalog-gallery-order ok')

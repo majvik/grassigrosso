@@ -17,7 +17,7 @@ const PRODUCT_COVER_LOCATION_LINE_SRC = '/product-page-prototype/cover-location-
 const PRODUCT_MEDIA_PLACEHOLDER_SRC = '/media-placeholders/product-slider.png'
 const EMPTY_PRODUCT_MEDIA: CatalogProductMediaItem = { type: 'image', src: '', alt: '' }
 
-function ProductMedia({ media, eager = false, alt, slotId = 'product-slider' }: { media: CatalogProductMediaItem; eager?: boolean; alt: string; slotId?: 'product-slider' | 'product-characteristics' | 'product-material' | 'product-fullscreen' | 'catalog-card' }) {
+function ProductMedia({ media, eager = false, alt, slotId = 'product-slider', sizes }: { media: CatalogProductMediaItem; eager?: boolean; alt: string; slotId?: 'product-slider' | 'product-characteristics' | 'product-material' | 'product-fullscreen' | 'catalog-card'; sizes?: string }) {
   if (media.type === 'video') {
     return (
       <video
@@ -34,12 +34,16 @@ function ProductMedia({ media, eager = false, alt, slotId = 'product-slider' }: 
 
   return <ResponsivePicture
     src={media.fallbackSrc || media.src}
+    responsive={media.responsive}
     slotId={slotId}
+    sizes={sizes}
     mobileSlotId={slotId === 'product-fullscreen' ? 'product-fullscreen-mobile' : undefined}
+    wideSlotId={slotId === 'product-slider' ? 'product-slider-wide' : undefined}
+    largest={slotId === 'product-fullscreen'}
+    expandedSlotId={slotId === 'product-characteristics' ? 'product-fullscreen' : undefined}
     onLoad={slotId === 'product-fullscreen' ? ({ currentTarget: image }) => {
-      const density = /@2x\.[^/?]+(?:[?#]|$)/.test(image.currentSrc) ? 2 : 1
       if (!image.naturalWidth || !image.naturalHeight) return
-      image.style.setProperty('--gallery-photo-width', `${image.naturalWidth * density}px`)
+      image.style.setProperty('--gallery-photo-width', `${image.naturalWidth}px`)
       image.style.setProperty('--gallery-photo-aspect', String(image.naturalWidth / image.naturalHeight))
     } : undefined}
     alt={media.alt || alt}
@@ -94,7 +98,7 @@ function ProductPrototypeSlider({ media, productName, onOpenGallery }: { media: 
                 if (media.length) onOpenGallery(sliderItems, index)
               }}
             >
-              <ProductMedia media={item} eager={index === 0} alt={`Матрас ${productName}`} />
+              <ProductMedia media={item} eager={index === 0} alt={`Матрас ${productName}`} sizes="(max-width: 900px) calc(100vw - 32px), calc(50vw - 64px)" />
             </button>
           </div>
           )
@@ -260,7 +264,7 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
           onFocus={() => setActiveIndex(index)}
           onKeyDown={(event) => handleKeyDown(event, index)}
         >
-          <ProductMedia media={item.image} eager={index === 0} alt={title || 'Материал матраса'} slotId="product-material" />
+          <ProductMedia media={item.image} eager={index === 0} alt={title || 'Материал матраса'} slotId="product-material" sizes="(max-width: 900px) 84vw, calc(50vw - 72px)" />
           <figcaption className={styles.editorialGalleryCaption}>
             <strong>{title}</strong>
             <span className={styles.editorialGalleryCaptionLead}><TextWithBreaks text={String(lead || '')} /></span>
@@ -360,6 +364,8 @@ export function ProductPagePrototype() {
   const characteristicsMedia = product?.pageCharacteristicsMedia?.length
     ? product.pageCharacteristicsMedia
     : [EMPTY_PRODUCT_MEDIA]
+  const characteristicsColumns = characteristicsMedia.length === 6 ? 3 : characteristicsMedia.length === 4 ? 2 : 1
+  const characteristicsSizes = `(max-width: 900px) calc((100vw - 80px) / ${characteristicsColumns}), calc((50vw - 64px) / ${characteristicsColumns} + 48px)`
 
   return (
     <>
@@ -461,7 +467,7 @@ export function ProductPagePrototype() {
                 {characteristicsMedia.map((item, index) => {
                   const galleryItems = characteristicsMedia.filter((entry) => Boolean(entry.src))
                   const key = item.fallbackSrc || item.src || `characteristics-placeholder-${index}`
-                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" />
+                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" sizes={characteristicsSizes} />
                   if (product?.pageCharacteristicsViewerEnabled !== true) {
                     return <div className={styles.characteristicsMediaItem} key={key}>{media}</div>
                   }

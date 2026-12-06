@@ -1,4 +1,6 @@
 import type { CatalogHeroFeed, CatalogHeroSlide } from './catalog-api'
+import { DOWNLOAD_CATALOG_IMAGE_SIZES } from '../media/download-catalog-image'
+import { CATALOG_HERO_IMAGE_SIZES } from '../media/catalog-hero-image'
 import { buildResponsivePictureHtml, installResponsiveMediaFallbacks } from '../media/responsive-media'
 
 function escapeAttr(value: unknown): string {
@@ -19,8 +21,10 @@ function normalizeUploadPath(url: string): string {
 /** Compare upload assets ignoring @2x suffix and raster extension (png/webp/avif). */
 function normalizeUploadAssetKey(url: string): string {
   return normalizeUploadPath(url)
+    .replace('/uploads/responsive/', '/uploads/')
     .replace(/@2x(?=\.[^.]+$)/i, '')
     .replace(/\.(avif|webp|png|jpe?g)$/i, '')
+    .replace(/--(?:catalog-hero|download-catalog)$/, '')
 }
 
 function collectUploadPathsFromSlide(slideEl: Element): string[] {
@@ -57,7 +61,9 @@ function slideSrcMatchesExisting(existingSlide: Element, slide: CatalogHeroSlide
     return current.endsWith(feedPath) || feedPath.endsWith(current)
   }
 
-  return collectUploadPathsFromSlide(existingSlide).some(
+  const paths = collectUploadPathsFromSlide(existingSlide)
+  if (slide.responsive?.revision && !paths.some((url) => url.includes(`?v=lossless-${slide.responsive?.revision}`))) return false
+  return paths.some(
     (path) => normalizeUploadAssetKey(path) === feedKey,
   )
 }
@@ -78,9 +84,10 @@ function renderSlide(slide: CatalogHeroSlide, index: number, slotId: 'catalog-he
 
   const picture = buildResponsivePictureHtml({
     src: slide.src || '',
+    responsive: slide.responsive,
     slotId,
     alt: slide.alt || '',
-    sizes: '100vw',
+    sizes: slotId === 'download-catalog' ? DOWNLOAD_CATALOG_IMAGE_SIZES : CATALOG_HERO_IMAGE_SIZES,
     eager: index === 0,
   })
   return `<div class="catalog-hero-slide${activeClass}" id="${id}" data-slide="${index}" aria-hidden="${ariaHidden}">${picture}</div>`

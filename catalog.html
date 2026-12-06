@@ -35,7 +35,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <style id="vite-critical-css"></style>
-    <link rel="preload" href="/catalog-hero.avif" as="image" type="image/avif" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" imagesrcset="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.webp?v=lossless 768w, /uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero@2x.webp?v=lossless 1280w" imagesizes="(max-width: 768px) calc(100vw - 32px), (max-width: 1024px) calc(100vw - 64px), (max-width: 1200px) 450px, (max-width: 1439px) 520px, calc(50vw - 120px)" fetchpriority="high" />
 <link rel="stylesheet" href="./src/style.css" />
     <link rel="preload" href="./src/fonts/nunito-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./src/fonts/bounded-variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -127,11 +127,11 @@
             <div class="catalog-hero-slider" data-autoplay-ms="6500" aria-roledescription="carousel" aria-label="Галерея интерьеров">
               <div class="catalog-hero-slides">
                 <div class="catalog-hero-slide is-active" id="catalog-hero-slide-0" data-slide="0" aria-hidden="false">
-                  <picture>
-                    <source type="image/avif" srcset="/catalog-hero@2x.avif 2x, /catalog-hero.avif 1x" />
-                    <source type="image/webp" srcset="/catalog-hero@2x.webp 2x, /catalog-hero.webp 1x" />
-                    <source type="image/png" srcset="/catalog-hero@2x.png 2x, /catalog-hero.png 1x" />
-                    <img src="/catalog-hero.png" alt="Интерьер спальни" loading="eager" fetchpriority="high" decoding="async" />
+                  <picture data-responsive-picture data-media-slot="catalog-hero">
+                    <source type="image/webp" srcset="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.webp?v=lossless 768w, /uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero@2x.webp?v=lossless 1280w" sizes="(max-width: 768px) calc(100vw - 32px), (max-width: 1024px) calc(100vw - 64px), (max-width: 1200px) 450px, (max-width: 1439px) 520px, calc(50vw - 120px)" />
+                    <source type="image/avif" srcset="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.avif?v=lossless 768w, /uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero@2x.avif?v=lossless 1280w" sizes="(max-width: 768px) calc(100vw - 32px), (max-width: 1024px) calc(100vw - 64px), (max-width: 1200px) 450px, (max-width: 1439px) 520px, calc(50vw - 120px)" />
+                    <source type="image/png" srcset="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.png?v=lossless 768w, /uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero@2x.png?v=lossless 1280w" sizes="(max-width: 768px) calc(100vw - 32px), (max-width: 1024px) calc(100vw - 64px), (max-width: 1200px) 450px, (max-width: 1439px) 520px, calc(50vw - 120px)" />
+                    <img data-original-src="/uploads/photo_2026_06_01_18_03_25_4272884eaa.jpg" src="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.png?v=lossless" srcset="/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero.png?v=lossless 768w, /uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero@2x.png?v=lossless 1280w" sizes="(max-width: 768px) calc(100vw - 32px), (max-width: 1024px) calc(100vw - 64px), (max-width: 1200px) 450px, (max-width: 1439px) 520px, calc(50vw - 120px)" width="768" height="432" alt="Интерьер спальни" loading="eager" fetchpriority="high" decoding="async" />
                   </picture>
                 </div>
                 <div class="catalog-hero-slide" id="catalog-hero-slide-1" data-slide="1" aria-hidden="true"></div>

@@ -1,4 +1,5 @@
 import type { CatalogFilterOption } from './catalog-filter-options'
+import type { ResponsiveUploadMetadata } from '@/media/responsive-media'
 
 export type CatalogFilterGroupKey =
   | 'collection'
@@ -69,6 +70,7 @@ export type CatalogProductMediaItem = {
   src: string
   fallbackSrc?: string
   sources?: CatalogMediaSource[]
+  responsive?: ResponsiveUploadMetadata
   poster?: string
   posterFallbackSrc?: string
   posterSources?: CatalogMediaSource[]
@@ -132,6 +134,7 @@ export type CatalogProduct = {
 export type CatalogHeroSlide = {
   type?: 'image' | 'video' | string | null
   src?: string | null
+  responsive?: ResponsiveUploadMetadata
   poster?: string | null
   alt?: string | null
   mime?: string | null

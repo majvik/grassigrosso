@@ -102,9 +102,11 @@ function assertListingPayload(listingPayload) {
   return listingBytes
 }
 
+const heroPreloadPattern = /<link[^>]*rel="preload"[^>]*imagesrcset="[^"]*--catalog-hero\.webp\?v=lossless[^"]*"[^>]*imagesizes=/
+
 function assertCatalogHtmlPreloads(html) {
-  if (!html.includes('rel="preload"') || !html.includes('catalog-hero.avif')) {
-    failures.push('catalog HTML missing hero AVIF preload link')
+  if (!heroPreloadPattern.test(html)) {
+    failures.push('catalog HTML missing responsive lossless hero preload')
   }
   if (!html.includes('/api/catalog/products?view=listing')) {
     failures.push('catalog HTML missing listing API preload')
@@ -132,7 +134,7 @@ function assertBrowserMetrics(listingBytes, metrics) {
     failures.push(`DOM nodes ${metrics.domNodes} > ${BUDGET.maxDomNodes}`)
   }
   if (!metrics.heroPreload) {
-    failures.push('missing hero AVIF preload link')
+    failures.push('hero preload must match the responsive WebP candidates and sizes')
   }
   console.log('Catalog perf metrics:', JSON.stringify({ listingBytes, ...metrics }, null, 2))
 }
@@ -146,7 +148,7 @@ try {
     assertCatalogHtmlPreloads(html)
     console.log('Catalog perf API/HTML metrics:', JSON.stringify({
       listingBytes,
-      heroPreload: html.includes('catalog-hero.avif'),
+      heroPreload: heroPreloadPattern.test(html),
       listingPreload: html.includes('/api/catalog/products?view=listing'),
       mode: 'remote-fetch',
     }, null, 2))
@@ -177,8 +179,10 @@ try {
         const r = i.getBoundingClientRect()
         return r.width === 0 || r.height === 0 || i.offsetParent === null
       })
-      const heroPreload = [...document.querySelectorAll('link[rel="preload"][as="image"]')]
-        .some((l) => (l.getAttribute('href') || l.href || '').includes('catalog-hero'))
+      const heroSource = document.querySelector('#catalog-hero-slide-0 source[type="image/webp"]')
+      const heroPreload = !!heroSource && [...document.querySelectorAll('link[rel="preload"][as="image"][type="image/webp"]')]
+        .some((link) => link.getAttribute('imagesrcset') === heroSource.getAttribute('srcset')
+          && link.getAttribute('imagesizes') === heroSource.getAttribute('sizes'))
       return {
         cards: document.querySelectorAll('.catalogue-new-card').length,
         domNodes: document.getElementsByTagName('*').length,

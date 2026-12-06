@@ -2,7 +2,9 @@
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const { randomUUID } = require('node:crypto');
 const sharp = require('sharp');
+const { getResponsiveRasterDimensions, resizeResponsiveRaster, writeResponsiveRaster } = require('./responsive-raster');
 
 const FORMATS = ['avif', 'webp', 'png'];
 
@@ -41,37 +43,30 @@ async function generateUploadResponsiveVariants({ file, publicDir, slots }) {
   const basename = path.basename(source, path.extname(source));
   const generated = [];
   const skipped = [];
+  const widths = {};
+  const revision = randomUUID();
   await fs.mkdir(outputDir, { recursive: true });
-  const stalePrefix = `${basename}--`;
-  for (const entry of await fs.readdir(outputDir)) {
-    if (entry.startsWith(stalePrefix)) await fs.unlink(path.join(outputDir, entry));
-  }
-
   for (const slot of slots || await loadSlots()) {
-    const scaleX = (slot.width * 2) / metadata.width;
-    const scaleY = (slot.height * 2) / metadata.height;
-    const requiredScale = slot.fit === 'contain' ? Math.min(scaleX, scaleY) : Math.max(scaleX, scaleY);
-    if (requiredScale > 1 && slot.fit !== 'inside') {
-      skipped.push(slot.id);
-      continue;
-    }
+    const sizes = [1, 2].map((scale) =>
+      getResponsiveRasterDimensions(metadata.width, metadata.height, slot.width * scale, slot.height * scale, slot.fit).width);
+    if (sizes[0] !== slot.width || sizes[1] !== slot.width * 2) widths[slot.id] = sizes;
     for (const density of [1, 2]) {
       for (const format of FORMATS) {
         const suffix = density === 2 ? '@2x' : '';
         const output = path.join(outputDir, `${basename}--${slot.id}${suffix}.${format}`);
-        let pipeline = sharp(source).resize(slot.width * density, slot.height * density, {
-          fit: slot.fit || 'cover',
-          position: 'centre',
-          withoutEnlargement: true,
-          background: { r: 238, g: 238, b: 238, alpha: 1 },
-        });
-        if (format === 'avif') pipeline = pipeline.avif({ quality: 52, effort: 4 });
-        if (format === 'webp') pipeline = pipeline.webp({ quality: 82 });
-        if (format === 'png') pipeline = pipeline.png({ compressionLevel: 9, adaptiveFiltering: true });
-        await pipeline.toFile(output);
+        const pipeline = resizeResponsiveRaster(sharp(source), metadata.width, metadata.height, slot.width * density, slot.height * density, slot.fit);
+        await writeResponsiveRaster(pipeline, format, output);
         generated.push(output);
       }
     }
+  }
+  const manifest = path.join(outputDir, `${basename}--metadata.json`);
+  const temporary = `${manifest}.${revision}.tmp`;
+  try {
+    await fs.writeFile(temporary, JSON.stringify({ revision, widths }));
+    await fs.rename(temporary, manifest);
+  } finally {
+    await fs.rm(temporary, { force: true });
   }
   return { generated, skipped };
 }

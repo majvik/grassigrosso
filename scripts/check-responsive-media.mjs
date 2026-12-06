@@ -2,7 +2,8 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import sharp from 'sharp'
-import { loadSlotRegistry } from './generate-responsive-media.mjs'
+import { findRasterMaster, loadSlotRegistry } from './generate-responsive-media.mjs'
+import { getResponsiveRasterDimensions } from '../strapi-catalog/src/extensions/upload/responsive-raster.js'
 
 const root = path.resolve('public/media-placeholders')
 const failures = []
@@ -32,16 +33,13 @@ async function expectUploadVariants(media, slotId) {
   if (String(url).split(/[?#]/)[0].endsWith('.svg')) return
   const cleanUrl = String(url).split(/[?#]/)[0]
   const basename = path.basename(cleanUrl, path.extname(cleanUrl))
-  const sourceFile = path.resolve('strapi-catalog/public', cleanUrl.replace(/^\//, ''))
+  const sourceFile = await findRasterMaster(path.resolve('strapi-catalog/public/uploads'), path.basename(cleanUrl))
   const slot = slots.find((item) => item.id === slotId)
   let metadata
   try {
     metadata = await sharp(sourceFile).metadata()
-    const scaleX = (slot.width * 2) / metadata.width
-    const scaleY = (slot.height * 2) / metadata.height
-    const requiredScale = slot.fit === 'contain' ? Math.min(scaleX, scaleY) : Math.max(scaleX, scaleY)
-    if (requiredScale > 1 && slot.fit !== 'inside') return
   } catch {
+    failures.push(`${cleanUrl}: missing or unreadable master`)
     return
   }
   for (const density of ['', '@2x']) {
@@ -49,14 +47,12 @@ async function expectUploadVariants(media, slotId) {
       const file = path.resolve('strapi-catalog/public/uploads/responsive', `${basename}--${slotId}${density}.${format}`)
       try {
         const variant = await sharp(file).metadata()
+        const codec = variant.format === 'heif' && variant.compression === 'av1' ? 'avif' : variant.format
+        if (codec !== format) failures.push(`${file}: expected ${format}, got ${codec}`)
         const scale = density ? 2 : 1
-        const width = slot.width * scale
-        const height = slot.height * scale
-        if (slot.fit === 'inside'
-          ? Math.abs(variant.width - metadata.width * Math.min(1, width / metadata.width, height / metadata.height)) > 1 ||
-            Math.abs(variant.height - metadata.height * Math.min(1, width / metadata.width, height / metadata.height)) > 1
-          : variant.width !== width || variant.height !== height) {
-          failures.push(`${file}: unexpected dimensions ${variant.width}x${variant.height}`)
+        const { width, height } = getResponsiveRasterDimensions(metadata.width, metadata.height, slot.width * scale, slot.height * scale, slot.fit)
+        if (variant.width !== width || variant.height !== height) {
+          failures.push(`${file}: expected ${width}x${height}, got ${variant.width}x${variant.height}`)
         }
       } catch { failures.push(`${file}: missing or unreadable ${slotId} variant`) }
     }
@@ -67,11 +63,14 @@ const downloadSnapshot = JSON.parse(await fs.readFile(path.resolve('public/downl
 for (const slide of downloadSnapshot.slides || []) await expectUploadVariants(slide, 'download-catalog')
 const productsSnapshot = JSON.parse(await fs.readFile(path.resolve('public/catalog-products.snapshot.json'), 'utf8'))
 for (const product of productsSnapshot.items || []) {
+  const firstImage = product.gallery?.find((media) => media.type === 'image')
+  await expectUploadVariants(firstImage || { type: 'image', src: product.imageUrl }, 'collection-card')
   for (const media of [product.pageCoverDesktop, product.collectionPageCoverDesktop]) await expectUploadVariants(media, 'product-cover-desktop')
   for (const media of [product.pageCoverMobile, product.collectionPageCoverMobile]) await expectUploadVariants(media, 'product-cover-mobile')
   for (const media of product.gallery || []) {
     await expectUploadVariants(media, 'catalog-card')
     await expectUploadVariants(media, 'product-slider')
+    await expectUploadVariants(media, 'product-slider-wide')
     await expectUploadVariants(media, 'product-fullscreen')
     await expectUploadVariants(media, 'product-fullscreen-mobile')
   }
@@ -80,6 +79,7 @@ for (const product of productsSnapshot.items || []) {
     await expectUploadVariants(media, 'product-fullscreen')
     await expectUploadVariants(media, 'product-fullscreen-mobile')
   }
+  for (const material of product.pageMaterials || []) await expectUploadVariants(material.image, 'product-material')
 }
 if (failures.length) {
   console.error(failures.join('\n'))

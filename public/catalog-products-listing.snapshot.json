@@ -317,9 +317,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/evolution_42ab6a5690.avif",
-          "alt": "Эволюшен — коллекция Flexi",
-          "fallbackSrc": "/uploads/evolution_42ab6a5690.png"
+          "src": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
+          "alt": "Эволюшен — верхние слои матраса"
         }
       ]
     },
@@ -357,9 +356,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/grand_1bea9a4b63.avif",
-          "alt": "Гранд — коллекция Flexi",
-          "fallbackSrc": "/uploads/grand_1bea9a4b63.png"
+          "src": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
+          "alt": "Гранд — верхние слои матраса"
         }
       ]
     },
@@ -397,9 +395,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/imperio_8069a3faa1.avif",
-          "alt": "Империо — коллекция Relax",
-          "fallbackSrc": "/uploads/imperio_8069a3faa1.png"
+          "src": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
+          "alt": "Империо — верхние слои матраса"
         }
       ],
       "features": [
@@ -440,9 +437,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/luxor_adb0d9305d.avif",
-          "alt": "Люксор — коллекция Relax",
-          "fallbackSrc": "/uploads/luxor_adb0d9305d.png"
+          "src": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
+          "alt": "Люксор — верхние слои матраса"
         }
       ],
       "features": [
@@ -482,9 +478,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/galaksi_29d31b0292.avif",
-          "alt": "Галакси — коллекция Relax",
-          "fallbackSrc": "/uploads/galaksi_29d31b0292.png"
+          "src": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
+          "alt": "Галакси — верхние слои матраса"
         }
       ],
       "features": [
@@ -525,9 +520,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/discovery_caf02c8839.avif",
-          "alt": "Дискавери — коллекция Relax",
-          "fallbackSrc": "/uploads/discovery_caf02c8839.png"
+          "src": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
+          "alt": "Дискавери — верхние слои матраса"
         }
       ],
       "features": [
@@ -566,9 +560,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.avif",
-          "alt": "RELAX_Davos_canonical-v1-04.png",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.png"
+          "src": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
+          "alt": "RELAX_Davos_canonical-v3-05.webp"
         }
       ],
       "features": [
@@ -608,9 +601,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/davos_mix_cbba0a9e32.avif",
-          "alt": "Давос Микс — коллекция Relax",
-          "fallbackSrc": "/uploads/davos_mix_cbba0a9e32.png"
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
+          "alt": "Давос Микс — верхние слои матраса"
         }
       ],
       "features": [
@@ -652,9 +644,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/elio_d91de9f2ca.avif",
-          "alt": "Элио — коллекция Relax",
-          "fallbackSrc": "/uploads/elio_d91de9f2ca.png"
+          "src": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
+          "alt": "Элио — верхние слои матраса"
         }
       ],
       "features": [
@@ -737,9 +728,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/premier_lux_d2f5d4e27c.avif",
-          "alt": "Премьер Люкс — коллекция Relax",
-          "fallbackSrc": "/uploads/premier_lux_d2f5d4e27c.png"
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
+          "alt": "Премьер Люкс — верхние слои матраса"
         }
       ],
       "features": [
@@ -779,9 +769,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/imprint_8388805d62.avif",
-          "alt": "Импринт — коллекция Relax",
-          "fallbackSrc": "/uploads/imprint_8388805d62.png"
+          "src": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
+          "alt": "Импринт — верхние слои матраса"
         }
       ],
       "features": [
@@ -1066,9 +1055,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/lider_0a44c1d610.avif",
-          "alt": "Лидер — коллекция Trend",
-          "fallbackSrc": "/uploads/lider_0a44c1d610.png"
+          "src": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
+          "alt": "Лидер Грей Софт — верхние слои матраса"
         }
       ],
       "features": [
@@ -1108,9 +1096,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/gravity_bd49fb1798.avif",
-          "alt": "Гравити — коллекция Trend",
-          "fallbackSrc": "/uploads/gravity_bd49fb1798.png"
+          "src": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
+          "alt": "Гравити Грей Софт — верхние слои матраса"
         }
       ],
       "features": [
@@ -1151,9 +1138,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/magic_88318c046d.avif",
-          "alt": "Мэджик — коллекция Trend",
-          "fallbackSrc": "/uploads/magic_88318c046d.png"
+          "src": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
+          "alt": "Мэджик Грей Софт — верхние слои матраса"
         }
       ]
     },
@@ -1179,6 +1165,13 @@
       "tags": [
         "Пружинный",
         "Средняя жесткость"
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
+          "alt": "Суприм Грей Софт — верхние слои матраса"
+        }
       ],
       "features": [
         "edgeSupport"

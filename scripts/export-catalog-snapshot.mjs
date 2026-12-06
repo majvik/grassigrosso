@@ -4,6 +4,7 @@ import crypto from 'node:crypto'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { exportCatalogVariantWidths } from './generate-responsive-media.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
@@ -68,6 +69,7 @@ async function main() {
     `${JSON.stringify(manifest, null, 2)}\n`,
     'utf8',
   )
+  await exportCatalogVariantWidths()
 
   console.log(`catalog snapshot exported: ${productCount} products (${manifest.source})`)
 }

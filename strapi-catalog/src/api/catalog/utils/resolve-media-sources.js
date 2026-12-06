@@ -68,7 +68,10 @@ function resolveImageMedia(originalUrl, publicDir = getStrapiPublicDir()) {
 
   const avifUrl = withQuery(`${base}avif`, url);
   const webpUrl = withQuery(`${base}webp`, url);
-  const dbFallback = url.match(/\.(png|jpe?g)(\?.*)?$/i) ? url : withQuery(`${base}png`, url);
+  const pngUrl = withQuery(`${base}png`, url);
+  const dbFallback = /\.(avif|webp)$/i.test(stripQuery(url)) && isCurrentUploadSidecar(url, pngUrl, publicDir)
+    ? pngUrl
+    : url;
 
   const sources = [];
   if (isCurrentUploadSidecar(url, avifUrl, publicDir)) {

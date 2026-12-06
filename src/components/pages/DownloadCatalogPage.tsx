@@ -1,4 +1,5 @@
 import { ConsentCheckbox } from '@/components/marketing/shared-page-sections'
+import { DOWNLOAD_CATALOG_IMAGE_SIZES } from '@/media/download-catalog-image'
 import { usePageCms } from '@/pages/use-page-cms'
 import styles from './download-catalog.module.css'
 
@@ -29,19 +30,24 @@ function DownloadCatalogSlideZeroFallback() {
   return (
     <picture>
       <source
-        type="image/avif"
-        srcSet={`${DOWNLOAD_SLIDE_0_BASE}@2x.avif 2x, ${DOWNLOAD_SLIDE_0_BASE}.avif 1x`}
+        type="image/webp"
+        srcSet={`${DOWNLOAD_SLIDE_0_BASE}.webp?v=lossless 880w, ${DOWNLOAD_SLIDE_0_BASE}@2x.webp?v=lossless 1760w`}
+        sizes={DOWNLOAD_CATALOG_IMAGE_SIZES}
       />
       <source
-        type="image/webp"
-        srcSet={`${DOWNLOAD_SLIDE_0_BASE}@2x.webp 2x, ${DOWNLOAD_SLIDE_0_BASE}.webp 1x`}
+        type="image/avif"
+        srcSet={`${DOWNLOAD_SLIDE_0_BASE}.avif?v=lossless 880w, ${DOWNLOAD_SLIDE_0_BASE}@2x.avif?v=lossless 1760w`}
+        sizes={DOWNLOAD_CATALOG_IMAGE_SIZES}
       />
       <source
         type="image/png"
-        srcSet={`${DOWNLOAD_SLIDE_0_BASE}@2x.png 2x, ${DOWNLOAD_SLIDE_0_BASE}.png 1x`}
+        srcSet={`${DOWNLOAD_SLIDE_0_BASE}.png 880w, ${DOWNLOAD_SLIDE_0_BASE}@2x.png 1760w`}
+        sizes={DOWNLOAD_CATALOG_IMAGE_SIZES}
       />
       <img
         src={`${DOWNLOAD_SLIDE_0_BASE}.png`}
+        srcSet={`${DOWNLOAD_SLIDE_0_BASE}.png 880w, ${DOWNLOAD_SLIDE_0_BASE}@2x.png 1760w`}
+        sizes={DOWNLOAD_CATALOG_IMAGE_SIZES}
         alt="Каталог продукции Grassigrosso"
         width={880}
         height={880}

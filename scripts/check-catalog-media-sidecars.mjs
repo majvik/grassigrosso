@@ -47,6 +47,9 @@ try {
 
   const lone = resolveImageMedia('/uploads/missing-sidecar.png', publicDir)
   assert.equal(lone.src, '/uploads/missing-sidecar.png')
+  writeFileSync(path.join(uploads, 'site-master.webp'), 'web-ready lossless master')
+  const siteMaster = resolveImageMedia('/uploads/site-master.webp', publicDir)
+  assert.equal(siteMaster.fallbackSrc, '/uploads/site-master.webp', 'a WebP-only master is its own original fallback')
 
   const mp4 = path.join(uploads, 'clip.mp4')
   const webm = path.join(uploads, 'clip.webm')

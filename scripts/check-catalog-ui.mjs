@@ -123,20 +123,34 @@ try {
     if (!image || !image.complete || image.naturalWidth === 0) return false
     return image.dataset.placeholderApplied === 'true'
       ? false
-      : { src: image.currentSrc, naturalWidth: image.naturalWidth }
+      : {
+          src: image.currentSrc,
+          usesOnlyCardSizes: [...image.parentElement.querySelectorAll('[srcset]')]
+            .every((node) => !node.srcset.includes('--product-fullscreen'))
+        }
   })()`, 15000)
   if (!deferredGallery) failures.push('second catalog gallery image fell back to a placeholder')
+  if (deferredGallery?.src && (!deferredGallery.src.includes('--catalog-card') || !deferredGallery.usesOnlyCardSizes)) {
+    failures.push('deferred catalog image must use only catalog-card variants')
+  }
 
   await evaluate(`document.querySelector('.catalogue-new-chip[data-filter-group="collection"][data-value="relax"]')?.click()`)
   const davosPlaceholder = await waitFor(evaluate, 'Davos catalog image loads', `(() => {
     const image = document.querySelector('[data-catalog-card-media][data-product-slug="davos"] img')
     if (!image || !image.complete || image.naturalWidth === 0) return false
     const current = new URL(image.currentSrc || image.src, location.href).pathname
-    return current.startsWith('/uploads/') && current.includes('RELAX_Davos_canonical_')
-      ? { current }
+    return current.startsWith('/uploads/') && current.includes('RELAX_Davos_canonical_v3_05_')
+      ? {
+          current,
+          usesOnlyCardSizes: [...image.parentElement.querySelectorAll('[srcset]')]
+            .every((node) => !node.srcset.includes('--product-fullscreen'))
+        }
       : false
   })()`, 15000)
   if (!davosPlaceholder) failures.push('Davos catalog card did not load the saved image')
+  if (davosPlaceholder && (!davosPlaceholder.current.includes('--catalog-card') || !davosPlaceholder.usesOnlyCardSizes)) {
+    failures.push('Davos catalog card must use only catalog-card variants')
+  }
   await evaluate(`document.querySelector('.catalogue-new-reset')?.click()`)
   await waitFor(evaluate, 'catalog filters reset after Davos media check', `document.querySelector('.catalogue-new-results strong')?.textContent?.trim() === '${EXPECTED_PRODUCT_COUNT}'`)
 
@@ -249,6 +263,44 @@ try {
   await waitFor(evaluate, 'returning product uses the updated title',
     `document.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === 'Аспект'`)
 
+  for (const [width, height, coverSlot, sliderSlot] of [
+    [1440, 900, 'desktop', 'product-slider-wide'],
+    [800, 900, 'mobile', 'product-slider-wide'],
+    [390, 700, 'mobile', 'product-slider'],
+  ]) {
+    await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 2, mobile: coverSlot === 'mobile' })
+    await send('Page.navigate', { url: `${baseUrl}/catalog?product=magic` })
+    await waitFor(evaluate, `Magic uses its own gallery and characteristics at ${width}px`, `(() => {
+      const cover = document.querySelector('img[data-product-cover-media]')
+      const slider = document.querySelector('picture[data-media-slot="product-slider"] img')
+      const characteristics = [...document.querySelectorAll('picture[data-media-slot="product-characteristics"] img')]
+      const loaded = (image, slot) => image?.complete && image.naturalWidth > 0
+        && image.currentSrc.includes('/uploads/responsive/TREND_Magic_canonical_')
+        && image.currentSrc.includes('--' + slot)
+      if (!loaded(cover, ${JSON.stringify(`product-cover-${coverSlot}`)})) return false
+      if (!loaded(slider, ${JSON.stringify(sliderSlot)})) {
+        slider?.scrollIntoView({ block: 'center' })
+        return false
+      }
+      characteristics.at(-1)?.scrollIntoView({ block: 'center' })
+      return slider.currentSrc.includes('TREND_Magic_canonical_v3_05_')
+        && slider.currentSrc.includes('@2x.')
+        && ![...slider.parentElement.querySelectorAll('[srcset]')].some((source) => source.srcset.includes('--product-fullscreen'))
+        && !performance.getEntriesByType('resource').some(({name}) => name.includes('TREND_Magic_canonical_v3_05_') && name.includes('--product-fullscreen'))
+        && characteristics.length === 4
+        && characteristics.every((image) => loaded(image, 'product-characteristics'))
+    })()`, 30000)
+    await evaluate(`document.querySelector('[data-product-slider-gallery-trigger]')?.click()`)
+    const modalSlot = width <= 540 ? 'product-fullscreen-mobile' : 'product-fullscreen'
+    await waitFor(evaluate, `Magic requests the fullscreen image after opening the gallery at ${width}px`, `(() => {
+      const image = document.querySelector('[data-product-fullscreen-gallery] picture img')
+      return image?.complete && image.naturalWidth > 0
+        && image.currentSrc.includes('TREND_Magic_canonical_v3_05_')
+        && image.currentSrc.includes(${JSON.stringify(`--${modalSlot}@2x.`)})
+    })()`)
+  }
+  await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false })
+
   for (const slug of ['orient', 'orient-plus']) {
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
     const mediaFallback = await waitFor(evaluate, `${slug} uses saved CMS media`, `(() => {
@@ -283,7 +335,7 @@ try {
     if (!slider || !cover || !slider.complete || slider.naturalWidth === 0) return false
     const sliderUrl = new URL(slider.currentSrc, location.href).pathname
     const coverUrl = new URL(cover.currentSrc, location.href).pathname
-    return sliderUrl.includes('/uploads/responsive/') && sliderUrl.includes('--product-slider')
+    return sliderUrl.includes('/uploads/responsive/') && sliderUrl.includes('--product-slider-wide')
       && coverUrl.includes('/uploads/responsive/') && coverUrl.includes('--product-cover-desktop')
       && !document.querySelector('[data-product-editorial-gallery]')
       ? { sliderUrl, coverUrl }
@@ -356,12 +408,12 @@ try {
       && [...page.querySelectorAll('dd')].some((cell) => cell.textContent.trim() === 'Пружинный, Двусторонний')
   })()`)
 
-  for (const [slug, name, type] of [
-    ['supreme-grey-soft', 'Суприм Грей Софт', 'Пружинный, Двусторонний'],
-    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный, Двусторонний'],
+  for (const [slug, name, type, sliderPrefix] of [
+    ['supreme-grey-soft', 'Суприм Грей Софт', 'Пружинный, Двусторонний', '/uploads/responsive/TREND_Supreme_canonical_v3_05_'],
+    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный, Двусторонний', '/media-placeholders/product-slider'],
   ]) {
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
-    await waitFor(evaluate, `${slug} opens with its Strapi characteristics and placeholder`, `(() => {
+    await waitFor(evaluate, `${slug} opens with its Strapi characteristics and expected slider image`, `(() => {
       const page = document.querySelector('.catalogue-new-shared-product:not([hidden])')
       const slider = page?.querySelector('picture[data-media-slot="product-slider"] img')
       const coverLabel = [...(page?.querySelectorAll('dt') || [])].find((label) => label.textContent.trim() === 'Чехол')
@@ -371,7 +423,7 @@ try {
       return singleLineCover && page?.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === ${JSON.stringify(name)}
         && [...page.querySelectorAll('dd')].some((cell) => cell.textContent.trim() === ${JSON.stringify(type)})
         && slider?.complete && slider.naturalWidth > 0
-        && new URL(slider.currentSrc || slider.src, location.href).pathname.startsWith('/media-placeholders/product-slider.')
+        && new URL(slider.currentSrc || slider.src, location.href).pathname.startsWith(${JSON.stringify(sliderPrefix)})
     })()`)
   }
 
@@ -515,6 +567,46 @@ try {
   })()`)
   await evaluate(`document.querySelector('#catalogueFavouritesClearModalClose')?.click()`)
   await waitFor(evaluate, 'favourites clear modal closes from shared close control', `document.querySelector('#catalogueFavouritesClearModal')?.hasAttribute('hidden') === true`)
+
+  const revision = '12345678-0000-4000-8000-0123456789ab'
+  const { identifier: uploadFixture } = await send('Page.addScriptToEvaluateOnNewDocument', {
+    source: `(() => {
+      const request = window.fetch.bind(window)
+      window.fetch = async (input, options) => {
+        const response = await request(input, options)
+        if (typeof input !== 'string' || !input.startsWith('/api/catalog/products') || !response.ok) return response
+        const feed = await response.json()
+        const product = feed.items.find((item) => item.slug === 'davos')
+        const responsive = { revision: ${JSON.stringify(revision)}, widths: {
+          'catalog-card': [317, 317], 'product-slider-wide': [317, 317], 'product-cover-desktop': [500, 500]
+        } }
+        if (product?.gallery[0]) product.gallery[0].responsive = responsive
+        if (product?.pageCoverDesktop) product.pageCoverDesktop.responsive = responsive
+        return Response.json(feed)
+      }
+    })()`,
+  })
+  await send('Page.navigate', { url: `${baseUrl}/catalog?product=davos` })
+  await waitFor(evaluate, 'new Strapi widths and revision reach slider and cover before a snapshot export', `(() => {
+    const slider = document.querySelector('[data-product-slider-gallery-trigger] picture')
+    const cover = document.querySelector('[data-product-cover-picture]')
+    const claims = (root, slot, width) => [...(root?.querySelectorAll('source') || [])].some((source) =>
+      source.srcset.includes('--' + slot) && source.srcset.endsWith(${JSON.stringify(`?v=lossless-${revision}`)} + ' ' + width + 'w')
+      && !source.srcset.includes(',')
+    )
+    return claims(slider, 'product-slider-wide', 317) && claims(cover, 'product-cover-desktop', 500)
+  })()`)
+  await send('Page.navigate', { url: `${baseUrl}/catalog` })
+  await waitFor(evaluate, 'collection filter is ready for upload metadata check', `Boolean(document.querySelector('[data-catalog-card-media]'))`)
+  await evaluate(`document.querySelector('.catalogue-new-chip[data-filter-group="collection"][data-value="relax"]')?.click()`)
+  await waitFor(evaluate, 'catalog card uses the same upload revision and actual card width', `(() => {
+    const root = document.querySelector('[data-catalog-card-media][data-product-slug="davos"]')
+    return [...(root?.querySelectorAll('source') || [])].some((source) =>
+      source.srcset.includes('--catalog-card') && source.srcset.endsWith(${JSON.stringify(`?v=lossless-${revision} 317w`)})
+      && !source.srcset.includes(',')
+    )
+  })()`)
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: uploadFixture })
 
   const logs = await send('Runtime.evaluate', {
     expression: `(() => {

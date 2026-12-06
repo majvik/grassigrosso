@@ -10,6 +10,7 @@ const path = require('path');
  */
 function getStrapiPublicDir() {
   try {
+    if (strapi?.dirs?.static?.public) return strapi.dirs.static.public;
     const fromStrapi = strapi && strapi.dirs && strapi.dirs.app && strapi.dirs.app.root;
     if (fromStrapi) {
       return path.join(fromStrapi, 'public');

@@ -3,6 +3,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
+import { getResponsiveRasterDimensions, resizeResponsiveRaster, writeResponsiveRaster } from '../strapi-catalog/src/extensions/upload/responsive-raster.js'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const registryPath = path.join(repoRoot, 'src/media/responsive-media-slots.json')
@@ -29,13 +30,6 @@ export async function generateResponsiveVariants({ source, outputDir, basename, 
   if (path.extname(source).toLowerCase() === '.svg') throw new Error('SVG sources are not rasterized')
   const metadata = await sharp(source).metadata()
   if (!metadata.width || !metadata.height) throw new Error(`Cannot read raster dimensions: ${source}`)
-  const scaleX = (width * 2) / metadata.width
-  const scaleY = (height * 2) / metadata.height
-  const requiredScale = fit === 'contain' ? Math.min(scaleX, scaleY) : Math.max(scaleX, scaleY)
-  if (requiredScale > 1 && fit !== 'inside') {
-    throw new Error(`Source is too small for the requested 2x variant; upscale is forbidden: ${source}`)
-  }
-
   await fs.mkdir(outputDir, { recursive: true })
   const sourceMtime = (await fs.stat(source)).mtimeMs
   const outputs = []
@@ -47,16 +41,8 @@ export async function generateResponsiveVariants({ source, outputDir, basename, 
       const force = process.env.RESPONSIVE_MEDIA_FORCE === '1'
         || (process.env.RESPONSIVE_MEDIA_FORCE_PRODUCT_SLIDER === '1' && basename.endsWith('--product-slider'))
       if (!force && process.env.RESPONSIVE_MEDIA_FORCE_SLOT !== basename.split('--').at(-1) && await isFresh(sourceMtime, output)) continue
-      let pipeline = sharp(source).resize(width * density, height * density, {
-        fit,
-        position: 'centre',
-        withoutEnlargement: true,
-        background: { r: 238, g: 238, b: 238, alpha: 1 },
-      })
-      if (format === 'avif') pipeline = pipeline.avif({ quality: 52, effort: 4 })
-      if (format === 'webp') pipeline = pipeline.webp({ quality: 82 })
-      if (format === 'png') pipeline = pipeline.png({ compressionLevel: 9, adaptiveFiltering: true })
-      await pipeline.toFile(output)
+      const pipeline = resizeResponsiveRaster(sharp(source), metadata.width, metadata.height, width * density, height * density, fit)
+      await writeResponsiveRaster(pipeline, format, output)
     }
   }
   return { source, outputs, width, height }
@@ -75,7 +61,7 @@ export async function generateSlotPlaceholders(outputDir = path.join(repoRoot, '
       for (const format of rasterFormats) {
         const suffix = density === 2 ? '@2x' : ''
         const output = path.join(outputDir, `${slot.id}${suffix}.${format}`)
-        let pipeline = sharp({
+        const pipeline = sharp({
           create: {
             width: slot.width * density,
             height: slot.height * density,
@@ -83,10 +69,7 @@ export async function generateSlotPlaceholders(outputDir = path.join(repoRoot, '
             background: '#e7e7e7',
           },
         })
-        if (format === 'avif') pipeline = pipeline.avif({ quality: 45, effort: 4 })
-        if (format === 'webp') pipeline = pipeline.webp({ quality: 75 })
-        if (format === 'png') pipeline = pipeline.png({ compressionLevel: 9 })
-        await pipeline.toFile(output)
+        await writeResponsiveRaster(pipeline, format, output)
         generated.push(output)
       }
     }
@@ -113,7 +96,7 @@ async function generateProductPrototypeVariants(selectedSlot = '') {
     const basename = path.basename(filename, path.extname(filename))
     const slotIds = filename.startsWith('related-')
       ? ['catalog-card']
-      : ['product-slider', 'product-fullscreen', 'product-fullscreen-mobile', 'product-characteristics', 'product-material']
+      : ['product-slider', 'product-slider-wide', 'product-fullscreen', 'product-fullscreen-mobile', 'product-characteristics', 'product-material']
     for (const slotId of slotIds) {
       if (selectedSlot && slotId !== selectedSlot) continue
       const slot = slots.get(slotId)
@@ -132,7 +115,18 @@ async function generateProductPrototypeVariants(selectedSlot = '') {
   return generated
 }
 
-async function generateCatalogSnapshotVariants(only = '', selectedSlot = '') {
+export async function findRasterMaster(uploadsDir, filename) {
+  const parsed = path.parse(filename)
+  const candidates = /\.(avif|webp)$/i.test(parsed.ext)
+    ? ['.png', '.jpg', '.jpeg', parsed.ext].map((ext) => parsed.name + ext)
+    : [filename]
+  for (const candidate of candidates) {
+    const source = path.join(uploadsDir, candidate)
+    if (await fs.access(source).then(() => true, () => false)) return source
+  }
+}
+
+async function generateCatalogSnapshotVariants(only = '', selectedSlot = '', jobs = 1, manifestOnly = false) {
   const snapshotPath = path.join(repoRoot, 'public/catalog-products-listing.snapshot.json')
   const uploadsDir = path.join(repoRoot, 'strapi-catalog/public/uploads')
   const outputDir = path.join(uploadsDir, 'responsive')
@@ -151,7 +145,7 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '') {
   for (const item of snapshot.items || []) {
     for (const media of item.gallery || []) {
       const url = media.fallbackSrc || media.src
-      if (media.type === 'image') addSource(url, ['catalog-card', 'product-slider', 'product-fullscreen', 'product-fullscreen-mobile', 'product-characteristics', 'product-material'])
+      if (media.type === 'image') addSource(url, ['catalog-card'])
     }
   }
   const heroSnapshot = JSON.parse(await fs.readFile(path.join(repoRoot, 'public/catalog-hero.snapshot.json'), 'utf8'))
@@ -167,12 +161,18 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '') {
       for (const media of mediaItems) if (media?.type === 'image') addSource(media.fallbackSrc || media.src, [slot])
     }
     if (item.imageUrl && !item.gallery?.length) addSource(item.imageUrl, ['catalog-card'])
+    const collectionCard = item.gallery?.find((media) => media.type === 'image')
+    addSource(collectionCard?.fallbackSrc || collectionCard?.src || item.imageUrl, ['collection-card'])
 
     for (const media of item.gallery || []) {
-      if (media.type === 'image') addSource(media.fallbackSrc || media.src, ['catalog-card', 'product-slider', 'product-fullscreen', 'product-fullscreen-mobile'])
+      if (media.type === 'image') addSource(media.fallbackSrc || media.src, ['catalog-card', 'product-slider', 'product-slider-wide', 'product-fullscreen', 'product-fullscreen-mobile'])
     }
     for (const media of item.pageCharacteristicsMedia || []) {
       if (media.type === 'image') addSource(media.fallbackSrc || media.src, ['product-characteristics', 'product-fullscreen', 'product-fullscreen-mobile'])
+    }
+    for (const material of item.pageMaterials || []) {
+      const media = material.image
+      if (media.type === 'image') addSource(media.fallbackSrc || media.src, ['product-material'])
     }
   }
   const downloadSnapshot = JSON.parse(await fs.readFile(path.join(repoRoot, 'public/download-catalog-slides.snapshot.json'), 'utf8'))
@@ -181,43 +181,62 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '') {
   }
   const generated = []
   const skipped = []
-  for (const [filename, slotIds] of sourceSlots) {
-    const source = path.join(uploadsDir, filename)
-    try {
-      await fs.access(source)
-    } catch {
-      skipped.push(`${filename}: missing`)
-      continue
-    }
-    const basename = path.basename(filename, path.extname(filename))
-    for (const slotId of slotIds) {
-      if (selectedSlot && slotId !== selectedSlot) continue
-      const slot = slots.get(slotId)
-      try {
-        const result = await generateResponsiveVariants({
-          source,
-          outputDir,
-          basename: `${basename}--${slotId}`,
-          width: slot.width,
-          height: slot.height,
-          fit: slot.fit,
-        })
-        generated.push(...result.outputs)
-      } catch (error) {
-        skipped.push(`${filename}/${slotId}: ${error.message}`)
+  const widths = {}
+  const entries = sourceSlots.entries()
+  await Promise.all(Array.from({ length: jobs }, async () => {
+    for (const [filename, slotIds] of entries) {
+      const source = await findRasterMaster(uploadsDir, filename)
+      if (!source) {
+        skipped.push(`${filename}: missing`)
+        continue
+      }
+      const metadata = await sharp(source).metadata()
+      const basename = path.parse(filename).name
+      for (const slotId of slotIds) {
+        if (selectedSlot && slotId !== selectedSlot) continue
+        const slot = slots.get(slotId)
+        const stem = `${basename}--${slotId}`
+        const candidates = [1, 2].map((density) =>
+          getResponsiveRasterDimensions(metadata.width, metadata.height, slot.width * density, slot.height * density, slot.fit).width)
+        if (candidates[0] !== slot.width || candidates[1] !== slot.width2x) widths[`/uploads/responsive/${stem}`] = candidates
+        if (manifestOnly) continue
+        try {
+          const result = await generateResponsiveVariants({
+            source, outputDir, basename: stem, width: slot.width, height: slot.height, fit: slot.fit,
+          })
+          generated.push(...result.outputs)
+        } catch (error) {
+          skipped.push(`${filename}/${slotId}: ${error.message}`)
+        }
       }
     }
-  }
-  return { generated, skipped }
+  }))
+  return { generated, skipped, widths }
+}
+
+async function writeCatalogVariantWidths(widths) {
+  const ordered = Object.fromEntries(Object.entries(widths).sort(([a], [b]) => a.localeCompare(b)))
+  await fs.writeFile(path.join(repoRoot, 'src/media/catalog-variant-widths.json'), `${JSON.stringify(ordered, null, 2)}\n`)
+}
+
+export async function exportCatalogVariantWidths() {
+  const { widths, skipped } = await generateCatalogSnapshotVariants('', '', 4, true)
+  if (skipped.length) throw new Error(`Could not index catalog image widths: ${skipped.join(', ')}`)
+  await writeCatalogVariantWidths(widths)
 }
 
 async function main() {
   const only = process.argv.find((arg) => arg.startsWith('--only='))?.slice('--only='.length) || ''
   const slot = process.argv.find((arg) => arg.startsWith('--slot='))?.slice('--slot='.length) || ''
+  const jobs = Number(process.argv.find((arg) => arg.startsWith('--jobs='))?.slice('--jobs='.length) || '1')
+  if (!Number.isInteger(jobs) || jobs < 1 || jobs > 8) throw new Error('Expected --jobs between 1 and 8')
   if (slot && !(await loadSlotRegistry()).some(({ id }) => id === slot)) throw new Error(`Unknown media slot: ${slot}`)
   const placeholders = only ? [] : await generateSlotPlaceholders(undefined, slot)
-  const productVariants = only ? [] : await generateProductPrototypeVariants(slot)
-  const catalogVariants = await generateCatalogSnapshotVariants(only, slot)
+  const productVariants = only || process.argv.includes('--catalog-only') ? [] : await generateProductPrototypeVariants(slot)
+  const catalogVariants = await generateCatalogSnapshotVariants(only, slot, jobs)
+  if (!only && !slot && catalogVariants.skipped.length === 0) {
+    await writeCatalogVariantWidths(catalogVariants.widths)
+  }
   console.log(`[responsive-media] generated placeholders: ${placeholders.length}; product variants: ${productVariants.length}; catalog variants: ${catalogVariants.generated.length}; skipped: ${catalogVariants.skipped.length}`)
   if (catalogVariants.skipped.length) console.warn(catalogVariants.skipped.join('\n'))
 }

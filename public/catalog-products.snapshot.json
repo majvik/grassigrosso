@@ -677,55 +677,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Эволюшен — коллекция Flexi",
-          "src": "/uploads/evolution_42ab6a5690.avif",
-          "fallbackSrc": "/uploads/evolution_42ab6a5690.png",
+          "alt": "Эволюшен — верхние слои матраса",
+          "src": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_evolution_42ab6a5690.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_evolution_42ab6a5690.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_evolution_42ab6a5690.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_evolution_42ab6a5690.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/evolution_42ab6a5690.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/evolution_42ab6a5690.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — угол матраса с логотипом",
+          "src": "/uploads/FLEXI_Evolution_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_04_site_cef9faffdf.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/evolution_42ab6a5690.webp",
-              "width": 1034
+              "src": "/uploads/FLEXI_Evolution_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — разрез угла матраса",
+          "src": "/uploads/FLEXI_Evolution_canonical_v4_01_site_19da2ca8b3.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v4_01_site_19da2ca8b3.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v4_01_site_19da2ca8b3.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — слои матраса в разнесённом виде",
+          "src": "/uploads/FLEXI_Evolution_canonical_v3_02_site_742b9242a9.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v3_02_site_742b9242a9.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v3_02_site_742b9242a9.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/evolution_42ab6a5690.avif",
-      "imageAlt": "Эволюшен — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
+      "imageAlt": "Эволюшен — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Эволюшен — матрас целиком",
+        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
+        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Эволюшен — матрас целиком",
+        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
+        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "В основе беспружинного матраса средней жёсткости — десять сантиметров пены Flexi. С обеих сторон её окружают слои бикоттона, пены Elax и пены с эффектом памяти. Верхний слой постепенно принимает форму тела, а симметричная конструкция сохраняет привычное ощущение после переворота.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Эволюшен — внутренние слои в разрезе",
+          "src": "/uploads/FLEXI_Evolution_canonical_v4_03_site_3faa58dd5b.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v4_03_site_3faa58dd5b.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v4_03_site_3faa58dd5b.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — наполнитель сбоку",
+          "src": "/uploads/FLEXI_Evolution_canonical_v3_07_site_f88db92405.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v3_07_site_f88db92405.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v3_07_site_f88db92405.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — чехол и наполнитель крупным планом",
+          "src": "/uploads/FLEXI_Evolution_canonical_v4_04_site_d1cb13a289.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v4_04_site_d1cb13a289.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v4_04_site_d1cb13a289.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — слои наполнителя крупным планом",
+          "src": "/uploads/FLEXI_Evolution_canonical_v4_05_site_da3f3a47b4.webp",
+          "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v4_05_site_da3f3a47b4.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Evolution_canonical_v4_05_site_da3f3a47b4.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
@@ -769,55 +855,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Гранд — коллекция Flexi",
-          "src": "/uploads/grand_1bea9a4b63.avif",
-          "fallbackSrc": "/uploads/grand_1bea9a4b63.png",
+          "alt": "Гранд — верхние слои матраса",
+          "src": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_grand_1bea9a4b63.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_grand_1bea9a4b63.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_grand_1bea9a4b63.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_grand_1bea9a4b63.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/grand_1bea9a4b63.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/grand_1bea9a4b63.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — угол матраса с логотипом",
+          "src": "/uploads/FLEXI_Grand_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_04_site_cef9faffdf.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/grand_1bea9a4b63.webp",
-              "width": 1034
+              "src": "/uploads/FLEXI_Grand_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — разрез угла матраса",
+          "src": "/uploads/FLEXI_Grand_canonical_v4_01_site_fb065149fc.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v4_01_site_fb065149fc.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v4_01_site_fb065149fc.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — слои матраса в разнесённом виде",
+          "src": "/uploads/FLEXI_Grand_canonical_v3_02_site_92d0354aa1.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v3_02_site_92d0354aa1.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v3_02_site_92d0354aa1.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/grand_1bea9a4b63.avif",
-      "imageAlt": "Гранд — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
+      "imageAlt": "Гранд — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Гранд — матрас целиком",
+        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
+        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Гранд — матрас целиком",
+        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
+        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Этот матрас подойдёт тем, кто ищет жёсткую беспружинную модель. В его основе чередуются толстые слои кокосовой койры и пены Flexi, а ближе к чехлу с обеих сторон лежит пена Elax. Она смягчает первое касание, сохраняя плотное ощущение поверхности. Обе стороны имеют жёсткость 8 из 10.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Гранд — внутренние слои в разрезе",
+          "src": "/uploads/FLEXI_Grand_canonical_v4_03_site_c600806d88.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v4_03_site_c600806d88.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v4_03_site_c600806d88.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — наполнитель сбоку",
+          "src": "/uploads/FLEXI_Grand_canonical_v3_07_site_203793d195.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v3_07_site_203793d195.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v3_07_site_203793d195.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — чехол и наполнитель крупным планом",
+          "src": "/uploads/FLEXI_Grand_canonical_v4_04_site_d30adbbb49.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v4_04_site_d30adbbb49.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v4_04_site_d30adbbb49.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — слои наполнителя крупным планом",
+          "src": "/uploads/FLEXI_Grand_canonical_v4_05_site_c5bf46e174.webp",
+          "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v4_05_site_c5bf46e174.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/FLEXI_Grand_canonical_v4_05_site_c5bf46e174.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
@@ -864,55 +1036,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Империо — коллекция Relax",
-          "src": "/uploads/imperio_8069a3faa1.avif",
-          "fallbackSrc": "/uploads/imperio_8069a3faa1.png",
+          "alt": "Империо — верхние слои матраса",
+          "src": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_imperio_8069a3faa1.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_imperio_8069a3faa1.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_imperio_8069a3faa1.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_imperio_8069a3faa1.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/imperio_8069a3faa1.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/imperio_8069a3faa1.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Imperio_canonical_v1_04_site_f3953d2c1f.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_04_site_f3953d2c1f.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/imperio_8069a3faa1.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Imperio_canonical_v1_04_site_f3953d2c1f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — разрез угла матраса",
+          "src": "/uploads/RELAX_Imperio_canonical_v4_01_site_dac8e6061a.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v4_01_site_dac8e6061a.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v4_01_site_dac8e6061a.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Imperio_canonical_v3_02_site_d999c0aefb.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v3_02_site_d999c0aefb.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v3_02_site_d999c0aefb.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/imperio_8069a3faa1.avif",
-      "imageAlt": "Империо — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
+      "imageAlt": "Империо — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Империо — матрас целиком",
+        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
+        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Империо — матрас целиком",
+        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
+        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "При перевороте матраса меняется ощущение поверхности. Сторона с пеной Elax и бикоттоном ощущается плотнее — 6 из 10. На другой стороне четыре сантиметра пены с эффектом памяти дают более мягкое обволакивающее ощущение — 4 из 10. Обе стороны опираются на блок из 1000 пружин на спальное место.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Империо — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Imperio_canonical_v4_03_site_d7d319076c.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v4_03_site_d7d319076c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v4_03_site_d7d319076c.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Imperio_canonical_v3_07_site_f8db17972c.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v3_07_site_f8db17972c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v3_07_site_f8db17972c.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Imperio_canonical_v4_04_site_28e2198590.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v4_04_site_28e2198590.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v4_04_site_28e2198590.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Imperio_canonical_v4_05_site_69c81b883d.webp",
+          "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v4_05_site_69c81b883d.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imperio_canonical_v4_05_site_69c81b883d.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
@@ -957,55 +1215,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Люксор — коллекция Relax",
-          "src": "/uploads/luxor_adb0d9305d.avif",
-          "fallbackSrc": "/uploads/luxor_adb0d9305d.png",
+          "alt": "Люксор — верхние слои матраса",
+          "src": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_luxor_adb0d9305d.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_luxor_adb0d9305d.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_luxor_adb0d9305d.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_luxor_adb0d9305d.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/luxor_adb0d9305d.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/luxor_adb0d9305d.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Luxor_canonical_v1_04_site_f3953d2c1f.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_04_site_f3953d2c1f.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/luxor_adb0d9305d.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Luxor_canonical_v1_04_site_f3953d2c1f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — разрез угла матраса",
+          "src": "/uploads/RELAX_Luxor_canonical_v4_01_site_922b8e097f.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v4_01_site_922b8e097f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v4_01_site_922b8e097f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Luxor_canonical_v3_02_site_7931eba7ad.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v3_02_site_7931eba7ad.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v3_02_site_7931eba7ad.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/luxor_adb0d9305d.avif",
-      "imageAlt": "Люксор — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
+      "imageAlt": "Люксор — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Люксор — матрас целиком",
+        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
+        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Люксор — матрас целиком",
+        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
+        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Эта модель подойдёт тем, кому нравится мягкая поверхность, которая постепенно принимает форму тела. За это отвечает двухсантиметровый слой пены с эффектом памяти поверх пены Elax. Такая комбинация повторяется по обе стороны блока из 1000 пружин на спальное место. Чехол из трикотажа «Каустика» дополнен боковиной из искусственной замши.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Люксор — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Luxor_canonical_v4_03_site_884c608ed2.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v4_03_site_884c608ed2.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v4_03_site_884c608ed2.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Luxor_canonical_v3_07_site_b150a5c99c.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v3_07_site_b150a5c99c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v3_07_site_b150a5c99c.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Luxor_canonical_v4_04_site_e85314ce90.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v4_04_site_e85314ce90.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v4_04_site_e85314ce90.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Luxor_canonical_v4_05_site_26e37924d2.webp",
+          "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v4_05_site_26e37924d2.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Luxor_canonical_v4_05_site_26e37924d2.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
@@ -1050,55 +1394,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Галакси — коллекция Relax",
-          "src": "/uploads/galaksi_29d31b0292.avif",
-          "fallbackSrc": "/uploads/galaksi_29d31b0292.png",
+          "alt": "Галакси — верхние слои матраса",
+          "src": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_galaksi_29d31b0292.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_galaksi_29d31b0292.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_galaksi_29d31b0292.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_galaksi_29d31b0292.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/galaksi_29d31b0292.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/galaksi_29d31b0292.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Galaxi_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_04_site_cef9faffdf.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/galaksi_29d31b0292.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Galaxi_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — разрез угла матраса",
+          "src": "/uploads/RELAX_Galaxi_canonical_v4_01_site_9f52236789.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v4_01_site_9f52236789.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v4_01_site_9f52236789.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Galaxi_canonical_v3_02_site_a17472a273.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v3_02_site_a17472a273.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v3_02_site_a17472a273.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/galaksi_29d31b0292.avif",
-      "imageAlt": "Галакси — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
+      "imageAlt": "Галакси — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Галакси — матрас целиком",
+        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
+        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Галакси — матрас целиком",
+        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
+        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Мягкость поверхности задают два слоя пены с каждой стороны — Carbon Massage и Flexi. Под ними расположен блок из 1000 пружин на спальное место, по краю — усиленный периметр. Обе стороны ощущаются одинаково, а объёмная стёжка трикотажного чехла с пеной Flexi дополняет мягкую поверхность.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Галакси — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Galaxi_canonical_v4_03_site_93b8fcfe8b.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v4_03_site_93b8fcfe8b.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v4_03_site_93b8fcfe8b.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Galaxi_canonical_v3_07_site_db8a8d8f8f.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v3_07_site_db8a8d8f8f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v3_07_site_db8a8d8f8f.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Galaxi_canonical_v4_04_site_8024976feb.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v4_04_site_8024976feb.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v4_04_site_8024976feb.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Галакси — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Galaxi_canonical_v4_05_site_2549233907.webp",
+          "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v4_05_site_2549233907.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Galaxi_canonical_v4_05_site_2549233907.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
@@ -1144,55 +1574,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Дискавери — коллекция Relax",
-          "src": "/uploads/discovery_caf02c8839.avif",
-          "fallbackSrc": "/uploads/discovery_caf02c8839.png",
+          "alt": "Дискавери — верхние слои матраса",
+          "src": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_discovery_caf02c8839.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_discovery_caf02c8839.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_discovery_caf02c8839.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_discovery_caf02c8839.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/discovery_caf02c8839.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/discovery_caf02c8839.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Discovery_canonical_v1_04_site_f3953d2c1f.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_04_site_f3953d2c1f.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/discovery_caf02c8839.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Discovery_canonical_v1_04_site_f3953d2c1f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — разрез угла матраса",
+          "src": "/uploads/RELAX_Discovery_canonical_v4_01_site_85ecd6aca9.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v4_01_site_85ecd6aca9.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v4_01_site_85ecd6aca9.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Discovery_canonical_v3_02_site_8efcd02ad2.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v3_02_site_8efcd02ad2.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v3_02_site_8efcd02ad2.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/discovery_caf02c8839.avif",
-      "imageAlt": "Дискавери — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
+      "imageAlt": "Дискавери — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Дискавери — матрас целиком",
+        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
+        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Дискавери — матрас целиком",
+        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
+        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "У высокого двустороннего матраса плотная, упругая поверхность. По обе стороны блока из 1000 пружин на спальное место уложены форплит, пена Flexi и кокосовая койра. Слои повторяются зеркально, поэтому поверхность сохраняет привычное ощущение при перевороте. Край матраса усилен по периметру.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Дискавери — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Discovery_canonical_v4_03_site_e54872f406.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v4_03_site_e54872f406.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v4_03_site_e54872f406.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Discovery_canonical_v3_07_site_4be6921799.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v3_07_site_4be6921799.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v3_07_site_4be6921799.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Discovery_canonical_v4_04_site_6f9b908cf1.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v4_04_site_6f9b908cf1.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v4_04_site_6f9b908cf1.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Discovery_canonical_v4_05_site_29be213bfc.webp",
+          "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v4_05_site_29be213bfc.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Discovery_canonical_v4_05_site_29be213bfc.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
@@ -1236,262 +1752,82 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v1-04.png",
-          "src": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.png",
+          "alt": "RELAX_Davos_canonical-v3-05.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v1_04_eeb5daf824.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v1_04_eeb5daf824.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v1_04_eeb5daf824.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_RELAX_Davos_canonical_v1_04_eeb5daf824.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.png",
-              "width": 1890
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.avif",
-              "width": 1890
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.webp",
-              "width": 1890
+              "src": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
+              "width": 1600
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v3-05.png",
-          "src": "/uploads/RELAX_Davos_canonical_v3_05_0c191567dc.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_05_0c191567dc.png",
+          "alt": "Коллекция ДАВОС",
+          "src": "/uploads/RELAX_Davos_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_04_site_cef9faffdf.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v3_05_0c191567dc.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v3_05_0c191567dc.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v3_05_0c191567dc.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_RELAX_Davos_canonical_v3_05_0c191567dc.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v3_05_0c191567dc.png",
-              "width": 1913
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v3_05_0c191567dc.avif",
-              "width": 1913
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v3_05_0c191567dc.webp",
-              "width": 1913
+              "src": "/uploads/RELAX_Davos_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v4-01.png",
-          "src": "/uploads/RELAX_Davos_canonical_v4_01_cb1e8fa2b9.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
+          "alt": "RELAX_Davos_canonical-v4-01.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v4_01_site_ff783fdea1.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_01_site_ff783fdea1.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v4_01_cb1e8fa2b9.png",
-              "width": 2214
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v4_01_cb1e8fa2b9.avif",
-              "width": 2214
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v4_01_cb1e8fa2b9.webp",
-              "width": 2214
+              "src": "/uploads/RELAX_Davos_canonical_v4_01_site_ff783fdea1.webp",
+              "width": 1600
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v3-02.png",
-          "src": "/uploads/RELAX_Davos_canonical_v3_02_c7f307cbda.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_02_c7f307cbda.png",
+          "alt": "RELAX_Davos_canonical-v3-02.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v3_02_site_c04ef162e1.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_02_site_c04ef162e1.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v3_02_c7f307cbda.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v3_02_c7f307cbda.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v3_02_c7f307cbda.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_RELAX_Davos_canonical_v3_02_c7f307cbda.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v3_02_c7f307cbda.png",
-              "width": 5378
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v3_02_c7f307cbda.avif",
-              "width": 5378
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v3_02_c7f307cbda.webp",
-              "width": 5378
+              "src": "/uploads/RELAX_Davos_canonical_v3_02_site_c04ef162e1.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Davos_canonical_v1_04_eeb5daf824.avif",
-      "imageAlt": "RELAX_Davos_canonical-v1-04.png",
+      "imageUrl": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
+      "imageAlt": "RELAX_Davos_canonical-v3-05.webp",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "RELAX_Davos_canonical-v1-01.png",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_da219f0821.avif",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_da219f0821.png",
+        "alt": "RELAX_Davos_canonical-v1-01.webp",
+        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
         "sources": [
           {
-            "type": "image/png",
-            "src": "/uploads/thumbnail_RELAX_Davos_canonical_v1_01_da219f0821.png",
-            "width": 245
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/small_RELAX_Davos_canonical_v1_01_da219f0821.png",
-            "width": 500
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/medium_RELAX_Davos_canonical_v1_01_da219f0821.png",
-            "width": 750
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/large_RELAX_Davos_canonical_v1_01_da219f0821.png",
-            "width": 1000
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_da219f0821.png",
-            "width": 6463
-          },
-          {
-            "type": "image/avif",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_da219f0821.avif",
-            "width": 6463
-          },
-          {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_da219f0821.webp",
-            "width": 6463
+            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
+            "width": 1878
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "RELAX_Davos_canonical-v1-01.png",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_f520c463f2.avif",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_f520c463f2.png",
+        "alt": "RELAX_Davos_canonical-v1-01.webp",
+        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
         "sources": [
           {
-            "type": "image/png",
-            "src": "/uploads/thumbnail_RELAX_Davos_canonical_v1_01_f520c463f2.png",
-            "width": 156
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/small_RELAX_Davos_canonical_v1_01_f520c463f2.png",
-            "width": 500
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/medium_RELAX_Davos_canonical_v1_01_f520c463f2.png",
-            "width": 750
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/large_RELAX_Davos_canonical_v1_01_f520c463f2.png",
-            "width": 1000
-          },
-          {
-            "type": "image/png",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_f520c463f2.png",
-            "width": 6463
-          },
-          {
-            "type": "image/avif",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_f520c463f2.avif",
-            "width": 6463
-          },
-          {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_f520c463f2.webp",
-            "width": 6463
+            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
+            "width": 1440
           }
         ]
       },
@@ -1505,147 +1841,52 @@
       "pageCharacteristicsMedia": [
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v4-03.png",
-          "src": "/uploads/RELAX_Davos_canonical_v4_03_9a46d64dc7.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
+          "alt": "RELAX_Davos_canonical-v4-03.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v4_03_site_77c5925762.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_03_site_77c5925762.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v4_03_9a46d64dc7.png",
-              "width": 1167
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v4_03_9a46d64dc7.avif",
-              "width": 1167
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v4_03_9a46d64dc7.webp",
+              "src": "/uploads/RELAX_Davos_canonical_v4_03_site_77c5925762.webp",
               "width": 1167
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v3-07.png",
-          "src": "/uploads/RELAX_Davos_canonical_v3_07_f9121015ca.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_07_f9121015ca.png",
+          "alt": "RELAX_Davos_canonical-v3-07.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v3_07_site_0de17db822.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_07_site_0de17db822.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v3_07_f9121015ca.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v3_07_f9121015ca.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_RELAX_Davos_canonical_v3_07_f9121015ca.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v3_07_f9121015ca.png",
-              "width": 887
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v3_07_f9121015ca.avif",
-              "width": 887
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v3_07_f9121015ca.webp",
+              "src": "/uploads/RELAX_Davos_canonical_v3_07_site_0de17db822.webp",
               "width": 887
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v4-04.png",
-          "src": "/uploads/RELAX_Davos_canonical_v4_04_51db1f9985.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_04_51db1f9985.png",
+          "alt": "RELAX_Davos_canonical-v4-04.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v4_04_site_8b5bacf3ba.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_04_site_8b5bacf3ba.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v4_04_51db1f9985.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v4_04_51db1f9985.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v4_04_51db1f9985.png",
-              "width": 615
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v4_04_51db1f9985.avif",
-              "width": 615
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v4_04_51db1f9985.webp",
+              "src": "/uploads/RELAX_Davos_canonical_v4_04_site_8b5bacf3ba.webp",
               "width": 615
             }
           ]
         },
         {
           "type": "image",
-          "alt": "RELAX_Davos_canonical-v4-05.png",
-          "src": "/uploads/RELAX_Davos_canonical_v4_05_7f546de5dd.avif",
-          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_05_7f546de5dd.png",
+          "alt": "RELAX_Davos_canonical-v4-05.webp",
+          "src": "/uploads/RELAX_Davos_canonical_v4_05_site_f71ae75d84.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_canonical_v4_05_site_f71ae75d84.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_RELAX_Davos_canonical_v4_05_7f546de5dd.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_RELAX_Davos_canonical_v4_05_7f546de5dd.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/RELAX_Davos_canonical_v4_05_7f546de5dd.png",
-              "width": 560
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/RELAX_Davos_canonical_v4_05_7f546de5dd.avif",
-              "width": 560
-            },
-            {
               "type": "image/webp",
-              "src": "/uploads/RELAX_Davos_canonical_v4_05_7f546de5dd.webp",
+              "src": "/uploads/RELAX_Davos_canonical_v4_05_site_f71ae75d84.webp",
               "width": 560
             }
           ]
@@ -1696,55 +1937,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Давос Микс — коллекция Relax",
-          "src": "/uploads/davos_mix_cbba0a9e32.avif",
-          "fallbackSrc": "/uploads/davos_mix_cbba0a9e32.png",
+          "alt": "Давос Микс — верхние слои матраса",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_davos_mix_cbba0a9e32.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_davos_mix_cbba0a9e32.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_davos_mix_cbba0a9e32.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_davos_mix_cbba0a9e32.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/davos_mix_cbba0a9e32.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/davos_mix_cbba0a9e32.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_04_site_cef9faffdf.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/davos_mix_cbba0a9e32.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — разрез угла матраса",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v4_01_site_1fcccaa6a6.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v4_01_site_1fcccaa6a6.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v4_01_site_1fcccaa6a6.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v3_02_site_bb2faa18a6.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v3_02_site_bb2faa18a6.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v3_02_site_bb2faa18a6.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/davos_mix_cbba0a9e32.avif",
-      "imageAlt": "Давос Микс — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
+      "imageAlt": "Давос Микс — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Давос Микс — матрас целиком",
+        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Давос Микс — матрас целиком",
+        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "При перевороте упругая поверхность сменяется более жёсткой. На стороне с бельгийским латексом и тонким слоем кокосовой койры жёсткость составляет 7 из 10. На стороне с двухсантиметровым слоем койры — 9 из 10. В центре находится блок из 1000 пружин на спальное место.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Давос Микс — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v4_03_site_62ed78eb39.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v4_03_site_62ed78eb39.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v4_03_site_62ed78eb39.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v3_07_site_f9f8e8a125.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v3_07_site_f9f8e8a125.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v3_07_site_f9f8e8a125.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v4_04_site_1434f98564.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v4_04_site_1434f98564.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v4_04_site_1434f98564.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Davos_Mix_canonical_v4_05_site_5324a82686.webp",
+          "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v4_05_site_5324a82686.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Davos_Mix_canonical_v4_05_site_5324a82686.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
@@ -1791,55 +2118,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Элио — коллекция Relax",
-          "src": "/uploads/elio_d91de9f2ca.avif",
-          "fallbackSrc": "/uploads/elio_d91de9f2ca.png",
+          "alt": "Элио — верхние слои матраса",
+          "src": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_elio_d91de9f2ca.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_elio_d91de9f2ca.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_elio_d91de9f2ca.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_elio_d91de9f2ca.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/elio_d91de9f2ca.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/elio_d91de9f2ca.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Elio_canonical_v1_04_site_f3953d2c1f.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_04_site_f3953d2c1f.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/elio_d91de9f2ca.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Elio_canonical_v1_04_site_f3953d2c1f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — разрез угла матраса",
+          "src": "/uploads/RELAX_Elio_canonical_v4_01_site_fa7fad6226.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v4_01_site_fa7fad6226.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v4_01_site_fa7fad6226.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Elio_canonical_v3_02_site_ecba1c6ee9.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v3_02_site_ecba1c6ee9.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v3_02_site_ecba1c6ee9.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/elio_d91de9f2ca.avif",
-      "imageAlt": "Элио — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
+      "imageAlt": "Элио — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Элио — матрас целиком",
+        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
+        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Элио — матрас целиком",
+        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
+        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "У сторон разные верхние слои и разная жёсткость. Слой пены Carbon Massage даёт более мягкое ощущение — 5 из 10. На другой стороне бельгийский латекс лежит поверх кокосовой койры, и поверхность ощущается плотнее — 7 из 10. Трикотажный чехол «Каустика» дополнен боковиной из искусственной замши.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Элио — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Elio_canonical_v4_03_site_f21e1da6ec.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v4_03_site_f21e1da6ec.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v4_03_site_f21e1da6ec.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Elio_canonical_v3_07_site_3d38a236a7.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v3_07_site_3d38a236a7.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v3_07_site_3d38a236a7.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Elio_canonical_v4_04_site_447a36a2ae.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v4_04_site_447a36a2ae.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v4_04_site_447a36a2ae.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Elio_canonical_v4_05_site_7560521443.webp",
+          "fallbackSrc": "/uploads/RELAX_Elio_canonical_v4_05_site_7560521443.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Elio_canonical_v4_05_site_7560521443.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
@@ -1977,55 +2390,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Премьер Люкс — коллекция Relax",
-          "src": "/uploads/premier_lux_d2f5d4e27c.avif",
-          "fallbackSrc": "/uploads/premier_lux_d2f5d4e27c.png",
+          "alt": "Премьер Люкс — верхние слои матраса",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_premier_lux_d2f5d4e27c.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_premier_lux_d2f5d4e27c.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_premier_lux_d2f5d4e27c.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_premier_lux_d2f5d4e27c.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/premier_lux_d2f5d4e27c.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/premier_lux_d2f5d4e27c.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v1_04_site_cef9faffdf.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_04_site_cef9faffdf.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/premier_lux_d2f5d4e27c.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v1_04_site_cef9faffdf.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — разрез угла матраса",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v4_01_site_776de97cca.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v4_01_site_776de97cca.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v4_01_site_776de97cca.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v3_02_site_e28204b766.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v3_02_site_e28204b766.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v3_02_site_e28204b766.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/premier_lux_d2f5d4e27c.avif",
-      "imageAlt": "Премьер Люкс — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
+      "imageAlt": "Премьер Люкс — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Премьер Люкс — матрас целиком",
+        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
+        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Премьер Люкс — матрас целиком",
+        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
+        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Бельгийский латекс лежит ближе к поверхности с обеих сторон матраса. Он даёт упругое ощущение при касании, а слой кокосовой койры под ним добавляет плотности. В основе — 1000 пружин на спальное место и усиленный периметр. При перевороте ощущение жёсткости остаётся прежним.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v4_03_site_c06bab5e7c.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v4_03_site_c06bab5e7c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v4_03_site_c06bab5e7c.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v3_07_site_7c1d86f683.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v3_07_site_7c1d86f683.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v3_07_site_7c1d86f683.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v4_04_site_67bafac680.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v4_04_site_67bafac680.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v4_04_site_67bafac680.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Премьер Люкс — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Premier_Lux_canonical_v4_05_site_cbcac368f1.webp",
+          "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v4_05_site_cbcac368f1.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Premier_Lux_canonical_v4_05_site_cbcac368f1.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
@@ -2070,55 +2569,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Импринт — коллекция Relax",
-          "src": "/uploads/imprint_8388805d62.avif",
-          "fallbackSrc": "/uploads/imprint_8388805d62.png",
+          "alt": "Импринт — верхние слои матраса",
+          "src": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_imprint_8388805d62.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_imprint_8388805d62.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_imprint_8388805d62.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_imprint_8388805d62.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/imprint_8388805d62.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/imprint_8388805d62.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — угол матраса с логотипом",
+          "src": "/uploads/RELAX_Imprint_canonical_v1_04_site_f3953d2c1f.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_04_site_f3953d2c1f.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/imprint_8388805d62.webp",
-              "width": 1034
+              "src": "/uploads/RELAX_Imprint_canonical_v1_04_site_f3953d2c1f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — разрез угла матраса",
+          "src": "/uploads/RELAX_Imprint_canonical_v4_01_site_cb583a2947.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v4_01_site_cb583a2947.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v4_01_site_cb583a2947.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — слои матраса в разнесённом виде",
+          "src": "/uploads/RELAX_Imprint_canonical_v3_02_site_e61580003f.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v3_02_site_e61580003f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v3_02_site_e61580003f.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/imprint_8388805d62.avif",
-      "imageAlt": "Импринт — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
+      "imageAlt": "Импринт — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Импринт — матрас целиком",
+        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
+        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Импринт — матрас целиком",
+        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
+        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Пена с эффектом памяти постепенно принимает форму тела, а кокосовая койра под ней добавляет поверхности плотности. Такое сочетание есть с обеих сторон блока из 1000 пружин на спальное место. Матрас сохраняет среднюю жёсткость при перевороте. Периметр усилен, чехол выполнен из трикотажа «Каустика».",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Импринт — пружинный блок в разрезе",
+          "src": "/uploads/RELAX_Imprint_canonical_v4_03_site_2bca1d6614.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v4_03_site_2bca1d6614.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v4_03_site_2bca1d6614.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/RELAX_Imprint_canonical_v3_07_site_5996727bd9.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v3_07_site_5996727bd9.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v3_07_site_5996727bd9.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — чехол и наполнитель крупным планом",
+          "src": "/uploads/RELAX_Imprint_canonical_v4_04_site_351d2d9b81.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v4_04_site_351d2d9b81.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v4_04_site_351d2d9b81.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — пружинный блок крупным планом",
+          "src": "/uploads/RELAX_Imprint_canonical_v4_05_site_dbf4d2f65d.webp",
+          "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v4_05_site_dbf4d2f65d.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/RELAX_Imprint_canonical_v4_05_site_dbf4d2f65d.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
@@ -2716,55 +3301,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Лидер — коллекция Trend",
-          "src": "/uploads/lider_0a44c1d610.avif",
-          "fallbackSrc": "/uploads/lider_0a44c1d610.png",
+          "alt": "Лидер Грей Софт — верхние слои матраса",
+          "src": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_lider_0a44c1d610.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_lider_0a44c1d610.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_lider_0a44c1d610.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_lider_0a44c1d610.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/lider_0a44c1d610.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/lider_0a44c1d610.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — угол матраса с логотипом",
+          "src": "/uploads/TREND_Leader_canonical_v1_04_site_e50fc58f49.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_04_site_e50fc58f49.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/lider_0a44c1d610.webp",
-              "width": 1034
+              "src": "/uploads/TREND_Leader_canonical_v1_04_site_e50fc58f49.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — разрез угла матраса",
+          "src": "/uploads/TREND_Leader_canonical_v4_01_site_79881256ee.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v4_01_site_79881256ee.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v4_01_site_79881256ee.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — слои матраса в разнесённом виде",
+          "src": "/uploads/TREND_Leader_canonical_v3_02_site_256e08f0fa.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v3_02_site_256e08f0fa.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v3_02_site_256e08f0fa.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/lider_0a44c1d610.avif",
-      "imageAlt": "Лидер — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
+      "imageAlt": "Лидер Грей Софт — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Лидер Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
+        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Лидер Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
+        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Четыре сантиметра пены Flexi с каждой стороны смягчают поверхность, а слой кокосовой койры под ней придаёт ей упругость. Матрас можно переворачивать, сохраняя привычную жёсткость. В основе матраса — 700 пружин на спальное место. По краю конструкция усилена, а чехол выполнен из трикотажа Gray Soft с объёмной стёжкой.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — пружинный блок в разрезе",
+          "src": "/uploads/TREND_Leader_canonical_v4_03_site_9f9a59cb7f.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v4_03_site_9f9a59cb7f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v4_03_site_9f9a59cb7f.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/TREND_Leader_canonical_v3_07_site_397cdfbe6c.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v3_07_site_397cdfbe6c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v3_07_site_397cdfbe6c.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — чехол и наполнитель крупным планом",
+          "src": "/uploads/TREND_Leader_canonical_v4_04_site_1d2a549fd0.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v4_04_site_1d2a549fd0.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v4_04_site_1d2a549fd0.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — пружинный блок крупным планом",
+          "src": "/uploads/TREND_Leader_canonical_v4_05_site_c1da1a3a03.webp",
+          "fallbackSrc": "/uploads/TREND_Leader_canonical_v4_05_site_c1da1a3a03.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Leader_canonical_v4_05_site_c1da1a3a03.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
@@ -2809,55 +3480,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Гравити — коллекция Trend",
-          "src": "/uploads/gravity_bd49fb1798.avif",
-          "fallbackSrc": "/uploads/gravity_bd49fb1798.png",
+          "alt": "Гравити Грей Софт — верхние слои матраса",
+          "src": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_gravity_bd49fb1798.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_gravity_bd49fb1798.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_gravity_bd49fb1798.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_gravity_bd49fb1798.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/gravity_bd49fb1798.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/gravity_bd49fb1798.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — угол матраса с логотипом",
+          "src": "/uploads/TREND_Gravity_canonical_v1_04_site_e50fc58f49.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_04_site_e50fc58f49.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/gravity_bd49fb1798.webp",
-              "width": 1034
+              "src": "/uploads/TREND_Gravity_canonical_v1_04_site_e50fc58f49.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — разрез угла матраса",
+          "src": "/uploads/TREND_Gravity_canonical_v4_01_site_a52a4349ab.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v4_01_site_a52a4349ab.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v4_01_site_a52a4349ab.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — слои матраса в разнесённом виде",
+          "src": "/uploads/TREND_Gravity_canonical_v3_02_site_1e4aaa6fd3.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v3_02_site_1e4aaa6fd3.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v3_02_site_1e4aaa6fd3.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/gravity_bd49fb1798.avif",
-      "imageAlt": "Гравити — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
+      "imageAlt": "Гравити Грей Софт — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Гравити Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
+        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Гравити Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
+        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Эта модель подойдёт тем, кто предпочитает плотную поверхность. С каждой стороны блока из 700 пружин на спальное место лежат двухсантиметровые слои кокосовой койры и пены Flexi. Койра задаёт жёсткость, а пена и объёмная стёжка чехла Gray Soft смягчают первое касание.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — пружинный блок в разрезе",
+          "src": "/uploads/TREND_Gravity_canonical_v4_03_site_eeacdb3e8f.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v4_03_site_eeacdb3e8f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v4_03_site_eeacdb3e8f.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/TREND_Gravity_canonical_v3_07_site_60f3c0a577.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v3_07_site_60f3c0a577.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v3_07_site_60f3c0a577.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — чехол и наполнитель крупным планом",
+          "src": "/uploads/TREND_Gravity_canonical_v4_04_site_c0bae72204.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v4_04_site_c0bae72204.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v4_04_site_c0bae72204.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — пружинный блок крупным планом",
+          "src": "/uploads/TREND_Gravity_canonical_v4_05_site_9d71d110f1.webp",
+          "fallbackSrc": "/uploads/TREND_Gravity_canonical_v4_05_site_9d71d110f1.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Gravity_canonical_v4_05_site_9d71d110f1.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
@@ -2901,55 +3658,141 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Мэджик — коллекция Trend",
-          "src": "/uploads/magic_88318c046d.avif",
-          "fallbackSrc": "/uploads/magic_88318c046d.png",
+          "alt": "Мэджик Грей Софт — верхние слои матраса",
+          "src": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
           "sources": [
             {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_magic_88318c046d.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_magic_88318c046d.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_magic_88318c046d.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_magic_88318c046d.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/magic_88318c046d.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/magic_88318c046d.avif",
-              "width": 1034
-            },
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — угол матраса с логотипом",
+          "src": "/uploads/TREND_Magic_canonical_v1_04_site_e50fc58f49.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_04_site_e50fc58f49.webp",
+          "sources": [
             {
               "type": "image/webp",
-              "src": "/uploads/magic_88318c046d.webp",
-              "width": 1034
+              "src": "/uploads/TREND_Magic_canonical_v1_04_site_e50fc58f49.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — разрез угла матраса",
+          "src": "/uploads/TREND_Magic_canonical_v4_01_site_64e57722e6.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v4_01_site_64e57722e6.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v4_01_site_64e57722e6.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — слои матраса в разнесённом виде",
+          "src": "/uploads/TREND_Magic_canonical_v3_02_site_b16d0daa1c.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v3_02_site_b16d0daa1c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v3_02_site_b16d0daa1c.webp",
+              "width": 1600
             }
           ]
         }
       ],
-      "imageUrl": "/uploads/magic_88318c046d.avif",
-      "imageAlt": "Мэджик — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
+      "imageAlt": "Мэджик Грей Софт — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Мэджик Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
+        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Мэджик Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
+        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Бельгийский латекс делает поверхность упругой, а кокосовая койра под ним добавляет плотности. Под ними — пена Flexi и блок из 700 пружин на спальное место. Слои повторяются с обеих сторон, а объёмная стёжка трикотажа Gray Soft добавляет мягкости на поверхности.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — пружинный блок в разрезе",
+          "src": "/uploads/TREND_Magic_canonical_v4_03_site_cd142889fa.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v4_03_site_cd142889fa.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v4_03_site_cd142889fa.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/TREND_Magic_canonical_v3_07_site_e23ec10f0f.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v3_07_site_e23ec10f0f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v3_07_site_e23ec10f0f.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — чехол и наполнитель крупным планом",
+          "src": "/uploads/TREND_Magic_canonical_v4_04_site_17946f2f55.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v4_04_site_17946f2f55.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v4_04_site_17946f2f55.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Мэджик Грей Софт — пружинный блок крупным планом",
+          "src": "/uploads/TREND_Magic_canonical_v4_05_site_8a4a75b065.webp",
+          "fallbackSrc": "/uploads/TREND_Magic_canonical_v4_05_site_8a4a75b065.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Magic_canonical_v4_05_site_8a4a75b065.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
@@ -2984,14 +3827,144 @@
       "features": [
         "edgeSupport"
       ],
-      "gallery": [],
-      "imageUrl": "",
-      "imageAlt": "Коллекция Суприм Грей Софт",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — верхние слои матраса",
+          "src": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — угол матраса с логотипом",
+          "src": "/uploads/TREND_Supreme_canonical_v1_04_site_e50fc58f49.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_04_site_e50fc58f49.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v1_04_site_e50fc58f49.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — разрез угла матраса",
+          "src": "/uploads/TREND_Supreme_canonical_v4_01_site_e588641822.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v4_01_site_e588641822.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v4_01_site_e588641822.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — слои матраса в разнесённом виде",
+          "src": "/uploads/TREND_Supreme_canonical_v3_02_site_6f716dee6e.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v3_02_site_6f716dee6e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v3_02_site_6f716dee6e.webp",
+              "width": 1600
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
+      "imageAlt": "Суприм Грей Софт — верхние слои матраса",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Суприм Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
+        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
+            "width": 1920
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Суприм Грей Софт — матрас целиком",
+        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
+        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
+            "width": 1440
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Пружинный матрас средней жёсткости ощущается одинаково с обеих сторон. Над блоком из 700 пружин на спальное место и под ним повторяются слои пены Flexi Orto Medium и форплита. Трикотаж Gray Soft с объёмной стёжкой завершает конструкцию, а усиленный периметр делает край плотнее.",
-      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsMedia": [
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — пружинный блок в разрезе",
+          "src": "/uploads/TREND_Supreme_canonical_v4_03_site_e00dbc4627.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v4_03_site_e00dbc4627.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v4_03_site_e00dbc4627.webp",
+              "width": 1167
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — наполнитель рядом с пружинным блоком",
+          "src": "/uploads/TREND_Supreme_canonical_v3_07_site_9115e6d78e.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v3_07_site_9115e6d78e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v3_07_site_9115e6d78e.webp",
+              "width": 887
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — чехол и наполнитель крупным планом",
+          "src": "/uploads/TREND_Supreme_canonical_v4_04_site_9602cda342.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v4_04_site_9602cda342.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v4_04_site_9602cda342.webp",
+              "width": 615
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — пружинный блок крупным планом",
+          "src": "/uploads/TREND_Supreme_canonical_v4_05_site_90f9c7b8ac.webp",
+          "fallbackSrc": "/uploads/TREND_Supreme_canonical_v4_05_site_90f9c7b8ac.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/TREND_Supreme_canonical_v4_05_site_90f9c7b8ac.webp",
+              "width": 560
+            }
+          ]
+        }
+      ],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
