@@ -39,14 +39,6 @@
     768,
     1034
   ],
-  "/uploads/responsive/FLEXI_Evolution_canonical_v1_01_site_24aee2087b--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6--product-cover-desktop": [
-    1440,
-    1920
-  ],
   "/uploads/responsive/FLEXI_Evolution_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
     1600
@@ -98,14 +90,6 @@
   "/uploads/responsive/FLEXI_Evolution_canonical_v4_05_site_da3f3a47b4--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/FLEXI_Grand_canonical_v1_01_site_24aee2087b--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/FLEXI_Grand_canonical_v1_01_site_3739ab9de6--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/FLEXI_Grand_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
@@ -255,14 +239,6 @@
     768,
     1034
   ],
-  "/uploads/responsive/RELAX_Davos_canonical_v1_01_site_5f80f5e900--product-cover-desktop": [
-    1440,
-    1878
-  ],
-  "/uploads/responsive/RELAX_Davos_canonical_v1_01_site_a58220bf68--product-cover-mobile": [
-    900,
-    1440
-  ],
   "/uploads/responsive/RELAX_Davos_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
     1600
@@ -314,14 +290,6 @@
   "/uploads/responsive/RELAX_Davos_canonical_v4_05_site_f71ae75d84--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/RELAX_Davos_Mix_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
@@ -375,14 +343,6 @@
     512,
     560
   ],
-  "/uploads/responsive/RELAX_Discovery_canonical_v1_01_site_1b612ba863--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Discovery_canonical_v1_01_site_afc36b93ae--product-cover-desktop": [
-    1440,
-    1920
-  ],
   "/uploads/responsive/RELAX_Discovery_canonical_v1_04_site_f3953d2c1f--product-fullscreen": [
     1024,
     1600
@@ -434,14 +394,6 @@
   "/uploads/responsive/RELAX_Discovery_canonical_v4_05_site_29be213bfc--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/RELAX_Elio_canonical_v1_01_site_1b612ba863--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Elio_canonical_v1_01_site_afc36b93ae--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/RELAX_Elio_canonical_v1_04_site_f3953d2c1f--product-fullscreen": [
     1024,
@@ -495,14 +447,6 @@
     512,
     560
   ],
-  "/uploads/responsive/RELAX_Galaxi_canonical_v1_01_site_24aee2087b--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6--product-cover-desktop": [
-    1440,
-    1920
-  ],
   "/uploads/responsive/RELAX_Galaxi_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
     1600
@@ -554,14 +498,6 @@
   "/uploads/responsive/RELAX_Galaxi_canonical_v4_05_site_2549233907--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/RELAX_Imperio_canonical_v1_01_site_1b612ba863--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Imperio_canonical_v1_01_site_afc36b93ae--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/RELAX_Imperio_canonical_v1_04_site_f3953d2c1f--product-fullscreen": [
     1024,
@@ -615,14 +551,6 @@
     512,
     560
   ],
-  "/uploads/responsive/RELAX_Imprint_canonical_v1_01_site_1b612ba863--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Imprint_canonical_v1_01_site_afc36b93ae--product-cover-desktop": [
-    1440,
-    1920
-  ],
   "/uploads/responsive/RELAX_Imprint_canonical_v1_04_site_f3953d2c1f--product-fullscreen": [
     1024,
     1600
@@ -674,14 +602,6 @@
   "/uploads/responsive/RELAX_Imprint_canonical_v4_05_site_dbf4d2f65d--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/RELAX_Luxor_canonical_v1_01_site_1b612ba863--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Luxor_canonical_v1_01_site_afc36b93ae--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/RELAX_Luxor_canonical_v1_04_site_f3953d2c1f--product-fullscreen": [
     1024,
@@ -746,14 +666,6 @@
   "/uploads/responsive/relax_plus_e0c55db1b5--product-slider-wide": [
     768,
     1034
-  ],
-  "/uploads/responsive/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b--product-cover-mobile": [
-    900,
-    1440
-  ],
-  "/uploads/responsive/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6--product-cover-desktop": [
-    1440,
-    1920
   ],
   "/uploads/responsive/RELAX_Premier_Lux_canonical_v1_04_site_cef9faffdf--product-fullscreen": [
     1024,
@@ -831,14 +743,6 @@
     768,
     1034
   ],
-  "/uploads/responsive/TREND_Gravity_canonical_v1_01_site_006b359bb5--product-cover-desktop": [
-    1440,
-    1920
-  ],
-  "/uploads/responsive/TREND_Gravity_canonical_v1_01_site_296603959a--product-cover-mobile": [
-    900,
-    1440
-  ],
   "/uploads/responsive/TREND_Gravity_canonical_v1_04_site_e50fc58f49--product-fullscreen": [
     1024,
     1600
@@ -890,14 +794,6 @@
   "/uploads/responsive/TREND_Gravity_canonical_v4_05_site_9d71d110f1--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/TREND_Leader_canonical_v1_01_site_006b359bb5--product-cover-desktop": [
-    1440,
-    1920
-  ],
-  "/uploads/responsive/TREND_Leader_canonical_v1_01_site_296603959a--product-cover-mobile": [
-    900,
-    1440
   ],
   "/uploads/responsive/TREND_Leader_canonical_v1_04_site_e50fc58f49--product-fullscreen": [
     1024,
@@ -951,14 +847,6 @@
     512,
     560
   ],
-  "/uploads/responsive/TREND_Magic_canonical_v1_01_site_006b359bb5--product-cover-desktop": [
-    1440,
-    1920
-  ],
-  "/uploads/responsive/TREND_Magic_canonical_v1_01_site_296603959a--product-cover-mobile": [
-    900,
-    1440
-  ],
   "/uploads/responsive/TREND_Magic_canonical_v1_04_site_e50fc58f49--product-fullscreen": [
     1024,
     1600
@@ -1010,14 +898,6 @@
   "/uploads/responsive/TREND_Magic_canonical_v4_05_site_8a4a75b065--product-fullscreen-mobile": [
     512,
     560
-  ],
-  "/uploads/responsive/TREND_Supreme_canonical_v1_01_site_006b359bb5--product-cover-desktop": [
-    1440,
-    1920
-  ],
-  "/uploads/responsive/TREND_Supreme_canonical_v1_01_site_296603959a--product-cover-mobile": [
-    900,
-    1440
   ],
   "/uploads/responsive/TREND_Supreme_canonical_v1_04_site_e50fc58f49--product-fullscreen": [
     1024,

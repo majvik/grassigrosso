@@ -733,26 +733,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Эволюшен — матрас целиком",
-        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
-        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
+        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
+        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_3739ab9de6.webp",
-            "width": 1920
+            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Эволюшен — матрас целиком",
-        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
-        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
+        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
+        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_24aee2087b.webp",
-            "width": 1440
+            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
+            "width": 1800
           }
         ]
       },
@@ -911,26 +911,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Гранд — матрас целиком",
-        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
-        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
+        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
+        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_3739ab9de6.webp",
-            "width": 1920
+            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Гранд — матрас целиком",
-        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
-        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
+        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
+        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_24aee2087b.webp",
-            "width": 1440
+            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
+            "width": 1800
           }
         ]
       },
@@ -1092,26 +1092,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Империо — матрас целиком",
-        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
-        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
+        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
+        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_afc36b93ae.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Империо — матрас целиком",
-        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
-        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
+        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
+        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_1b612ba863.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
+            "width": 1800
           }
         ]
       },
@@ -1271,26 +1271,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Люксор — матрас целиком",
-        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
-        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
+        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
+        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_afc36b93ae.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Люксор — матрас целиком",
-        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
-        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
+        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
+        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_1b612ba863.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
+            "width": 1800
           }
         ]
       },
@@ -1450,26 +1450,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Галакси — матрас целиком",
-        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
-        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
+        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
+        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_3739ab9de6.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Галакси — матрас целиком",
-        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
-        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
+        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
+        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_24aee2087b.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
+            "width": 1800
           }
         ]
       },
@@ -1630,26 +1630,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Дискавери — матрас целиком",
-        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
-        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
+        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
+        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_afc36b93ae.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Дискавери — матрас целиком",
-        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
-        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
+        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
+        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_1b612ba863.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
+            "width": 1800
           }
         ]
       },
@@ -1808,26 +1808,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "RELAX_Davos_canonical-v1-01.webp",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
+        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_5f80f5e900.webp",
-            "width": 1878
+            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "RELAX_Davos_canonical-v1-01.webp",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
+        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_a58220bf68.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
+            "width": 1800
           }
         ]
       },
@@ -1993,26 +1993,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Давос Микс — матрас целиком",
-        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
+        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_3739ab9de6.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Давос Микс — матрас целиком",
-        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
+        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
+        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_24aee2087b.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
+            "width": 1800
           }
         ]
       },
@@ -2174,26 +2174,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Элио — матрас целиком",
-        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
-        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
+        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
+        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_afc36b93ae.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Элио — матрас целиком",
-        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
-        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
+        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
+        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_1b612ba863.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
+            "width": 1800
           }
         ]
       },
@@ -2446,26 +2446,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Премьер Люкс — матрас целиком",
-        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
-        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
+        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
+        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_3739ab9de6.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Премьер Люкс — матрас целиком",
-        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
-        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
+        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
+        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_24aee2087b.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
+            "width": 1800
           }
         ]
       },
@@ -2625,26 +2625,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Импринт — матрас целиком",
-        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
-        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
+        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
+        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_afc36b93ae.webp",
-            "width": 1920
+            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Импринт — матрас целиком",
-        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
-        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
+        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
+        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_1b612ba863.webp",
-            "width": 1440
+            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
+            "width": 1800
           }
         ]
       },
@@ -3357,26 +3357,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Лидер Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
-        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
+        "src": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
+        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Leader_canonical_v1_01_site_006b359bb5.webp",
-            "width": 1920
+            "src": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Лидер Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
-        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
+        "src": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
+        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Leader_canonical_v1_01_site_296603959a.webp",
-            "width": 1440
+            "src": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
+            "width": 1800
           }
         ]
       },
@@ -3536,26 +3536,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Гравити Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
-        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
+        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
+        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_006b359bb5.webp",
-            "width": 1920
+            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Гравити Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
-        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
+        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
+        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_296603959a.webp",
-            "width": 1440
+            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
+            "width": 1800
           }
         ]
       },
@@ -3714,26 +3714,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Мэджик Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
-        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
+        "src": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
+        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Magic_canonical_v1_01_site_006b359bb5.webp",
-            "width": 1920
+            "src": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Мэджик Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
-        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
+        "src": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
+        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Magic_canonical_v1_01_site_296603959a.webp",
-            "width": 1440
+            "src": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
+            "width": 1800
           }
         ]
       },
@@ -3886,26 +3886,26 @@
       "pageCoverDesktop": {
         "type": "image",
         "alt": "Суприм Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
-        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
+        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
+        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_006b359bb5.webp",
-            "width": 1920
+            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
+            "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
         "alt": "Суприм Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
-        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
+        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
+        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_296603959a.webp",
-            "width": 1440
+            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
+            "width": 1800
           }
         ]
       },
