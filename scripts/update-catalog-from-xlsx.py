@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Update local Strapi products from the client XLSX (requires openpyxl).
+"""Update local Strapi products from the client XLSX or CSV.
 
-Preview: python3 scripts/update-catalog-from-xlsx.py FILE.xlsx
+Preview: python3 scripts/update-catalog-from-xlsx.py FILE.csv
+CSV is the complete assortment and deactivates omitted products.
 Apply with local Strapi stopped: add --apply.
   Add --create-missing to create products listed in NEW_PRODUCT_SLUGS.
 """
 import argparse
+import csv
 import re
 import sqlite3
 from pathlib import Path
 
-from openpyxl import load_workbook
 
 DB = Path(__file__).resolve().parents[1] / "strapi-catalog/.tmp/data.db"
 OLD_SUFFIX = " OLD"
@@ -24,6 +25,8 @@ ALIASES = {
 NEW_PRODUCT_SLUGS = {
     "суприм грей софт": "supreme-grey-soft",
     "баланс кофморт": "balance-comfort",
+    "блисс": "bliss",
+    "баланс": "balance",
 }
 TYPES = {
     "пружинный": "пружинный",
@@ -85,23 +88,33 @@ def consistent_tags(values, mattress_type, firmness):
 
 
 def read_rows(filename):
-    workbook = load_workbook(filename, data_only=True, read_only=True)
-    try:
-        header, *rows = workbook["Каталог"].iter_rows(min_row=4, values_only=True)
-        headers = [str(value).split(" (не обязательно)")[0] for value in header]
-        required = {"Название", "Коллекция", "Тип матраса", "Высота, см", "Максимальная нагрузка, кг",
-                    "Жесткость", "Жесткость стороны 1 (1–10)", "Жесткость стороны 2 (1–10)",
-                    "Наполнители", "Особенности", "Теги", "Чехол", "Состав и слои"}
-        if not required <= set(headers):
-            raise ValueError(f"Отсутствуют столбцы: {sorted(required - set(headers))}")
-        products = [dict(zip(headers, row)) for row in rows]
-        products = [row for row in products if key(row["Название"])]
-        names = [key(row["Название"]) for row in products]
-        if not names or len(set(names)) != len(names):
-            raise ValueError("Таблица пустая или содержит повторяющиеся названия")
-        return products
-    finally:
-        workbook.close()
+    filename = Path(filename)
+    if filename.suffix.lower() == ".csv":
+        with filename.open(encoding="utf-8-sig", newline="") as stream:
+            reader = csv.reader(stream)
+            for _ in range(3):
+                next(reader, None)
+            header, *rows = reader
+    else:
+        from openpyxl import load_workbook
+
+        workbook = load_workbook(filename, data_only=True, read_only=True)
+        try:
+            header, *rows = workbook["Каталог"].iter_rows(min_row=4, values_only=True)
+        finally:
+            workbook.close()
+    headers = [str(value).split(" (не обязательно)")[0] for value in header]
+    required = {"Название", "Коллекция", "Тип матраса", "Высота, см", "Максимальная нагрузка, кг",
+                "Жесткость", "Жесткость стороны 1 (1–10)", "Жесткость стороны 2 (1–10)",
+                "Наполнители", "Особенности", "Теги", "Чехол", "Состав и слои"}
+    if not required <= set(headers):
+        raise ValueError(f"Отсутствуют столбцы: {sorted(required - set(headers))}")
+    products = [dict(zip(headers, (None if value == "" else value for value in row))) for row in rows]
+    products = [row for row in products if key(row.get("Название"))]
+    names = [key(row["Название"]) for row in products]
+    if not names or len(set(names)) != len(names):
+        raise ValueError("Таблица пустая или содержит повторяющиеся названия")
+    return products
 
 
 def lookup(db, table, value, field="name"):
@@ -133,15 +146,21 @@ def relation(db, product, field, target, ids, ordered=False, inverse=False):
         db.execute(f"INSERT INTO {table} ({columns}) VALUES ({placeholders})", values)
 
 
-def update_product(db, product, row):
-    height = float(row["Высота, см"])
-    load = float(row["Максимальная нагрузка, кг"])
+def update_product(db, product, row, *, authoritative=False):
+    current = db.execute("SELECT * FROM products WHERE id = ?", (product["id"],)).fetchone()
+    height = float(current["height_cm"] if authoritative and row["Высота, см"] is None else row["Высота, см"])
+    load = float(current["max_load_kg"] if authoritative and row["Максимальная нагрузка, кг"] is None else row["Максимальная нагрузка, кг"])
     if not 0 < height or not load.is_integer() or load <= 0:
         raise ValueError("Недопустимая высота или нагрузка")
-    firmness = key(row["Жесткость"]).replace(" ", "_")
-    sides = [row[f"Жесткость стороны {side} (1–10)"] for side in (1, 2)]
-    if any(value is not None and (int(value) != value or not 1 <= value <= 10) for value in sides):
-        raise ValueError("Жесткость стороны должна быть целым числом от 1 до 10")
+    firmness_label = row["Жесткость"]
+    firmness = key(firmness_label).replace(" ", "_") if firmness_label else current["firmness"]
+    sides = []
+    for side in (1, 2):
+        value = row[f"Жесткость стороны {side} (1–10)"]
+        score = float(value) if value is not None else (current[f"firmness_side_{side}"] if authoritative else None)
+        if score is not None and (int(score) != score or not 1 <= score <= 10):
+            raise ValueError("Жесткость стороны должна быть целым числом от 1 до 10")
+        sides.append(int(score) if score is not None else None)
     types = parts(row["Тип матраса"])
     type_keys = [key(value) for value in types]
     if not type_keys or any(value not in TYPES for value in type_keys):
@@ -179,6 +198,8 @@ def update_product(db, product, row):
         "sidedness": next(iter(normalized_sides), None) if construction else None,
         "height_range": height_enum,
     }
+    if authoritative:
+        data["is_active"] = 1
     if fillings:
         data["fillings"] = next((FILLINGS[key(value)] for value in fillings if key(value) in FILLINGS), None)
     cover = row["Чехол"]
@@ -195,14 +216,16 @@ def update_product(db, product, row):
     product_id = product["id"]
     for field, target, table, value, lookup_field in [
         ("collection", "collection", "collections", row["Коллекция"], "name"),
-        ("firmness_option", "firmness_option", "firmness_options", row["Жесткость"], "name"),
+        ("firmness_option", "firmness_option", "firmness_options", firmness_label, "name"),
         ("mattress_type_option", "mattress_type_option", "mattress_type_options", lookup_type, "name"),
         ("load_range_option", "load_range_option", "load_range_options", load_slug, "slug"),
         ("height_range_option", "height_range_option", "height_range_options", height_slug, "slug"),
     ]:
+        if authoritative and value is None:
+            continue
         relation(db, product_id, field, target, [lookup(db, table, value, lookup_field)])
     features = parts(row["Особенности"])
-    if firmness == "разная_жесткость_сторон" and not any(key(value) == key(row["Жесткость"]) for value in features):
+    if firmness_label and firmness == "разная_жесткость_сторон" and not any(key(value) == key(row["Жесткость"]) for value in features):
         features.append(row["Жесткость"])
     for field, target, table, values in [
         ("filling_options", "filling_option", "filling_options", fillings),
@@ -210,6 +233,8 @@ def update_product(db, product, row):
         ("tags", "tag", "tags", consistent_tags(parts(row["Теги"]), mattress_type, firmness)),
         ("sizes", "mattress_size", "mattress_sizes", parts(row.get("Размеры"))),
     ]:
+        if authoritative and not firmness_label and not values and field in ("features", "tags"):
+            continue
         if not values and field in ("filling_options", "sizes"):
             continue
         ids = [lookup(db, table, value) for value in values]
@@ -244,7 +269,7 @@ def create_product(db, name, slug):
     return {"id": cursor.lastrowid}
 
 
-def sync(db, rows, *, create_missing=False):
+def sync(db, rows, *, create_missing=False, authoritative=False):
     db.row_factory = sqlite3.Row
     products = list(db.execute("SELECT id, slug, name FROM products"))
     by_slug = {product["slug"]: product for product in products}
@@ -267,35 +292,43 @@ def sync(db, rows, *, create_missing=False):
         if len(matches) != 1 or product["id"] in matched:
             raise ValueError(f"Неоднозначное сопоставление: {row['Название']}")
         try:
-            update_product(db, product, row)
+            update_product(db, product, row, authoritative=authoritative)
         except (ValueError, TypeError) as error:
             raise ValueError(f"{row['Название']}: {error}") from error
         matched.add(product["id"])
     if not matched:
         raise ValueError("Ни один товар не сопоставлен с базой Strapi")
+    if authoritative and missing:
+        raise ValueError("Не сопоставлены товары: " + ", ".join(missing))
     old = [product for product in products if product["id"] not in matched]
     for product in old:
-        update_fields(db, product["id"], {"name": product["name"].removesuffix(OLD_SUFFIX) + OLD_SUFFIX})
+        fields = {"is_active": 0} if authoritative else {
+            "name": product["name"].removesuffix(OLD_SUFFIX) + OLD_SUFFIX,
+        }
+        update_fields(db, product["id"], fields)
     return len(matched), [product["slug"] for product in old], missing, created
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("workbook", type=Path)
+    parser.add_argument("--database", type=Path, default=DB)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--create-missing", action="store_true")
     args = parser.parse_args()
     rows = read_rows(args.workbook)
-    with sqlite3.connect(f"{DB.as_uri()}?mode=rw", uri=True) as db:
+    authoritative = args.workbook.suffix.lower() == ".csv"
+    with sqlite3.connect(f"{args.database.resolve().as_uri()}?mode=rw", uri=True) as db:
         db.execute("PRAGMA foreign_keys = ON")
         db.execute("BEGIN IMMEDIATE")
-        matched, old, missing, created = sync(db, rows, create_missing=args.create_missing)
+        matched, old, missing, created = sync(db, rows, create_missing=args.create_missing, authoritative=authoritative)
         if not args.apply:
             db.rollback()
-    print(f"{'Записано' if args.apply else 'Предпросмотр'}: {matched - len(created)} совпадений, {len(created)} новых, {len(old)} OLD")
+    excluded = "скрытых" if authoritative else "OLD"
+    print(f"{'Записано' if args.apply else 'Предпросмотр'}: {matched - len(created)} совпадений, {len(created)} новых, {len(old)} {excluded}")
     if created:
         print("Новые: " + ", ".join(created))
-    print("OLD: " + ", ".join(sorted(old)))
+    print(f"{excluded}: " + ", ".join(sorted(old)))
     if missing:
         print("Отсутствуют в Strapi: " + ", ".join(missing))
 

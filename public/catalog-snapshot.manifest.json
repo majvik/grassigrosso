@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-11-23T15:53:15.252Z",
-  "productCount": 45,
-  "productsSha256": "602d64ceec32d55a562a8bd457bc7ff081e0ffc1bbc0eb72d0460cc76c963127",
+  "syncedAt": "2026-12-06T10:55:06.336Z",
+  "productCount": 32,
+  "productsSha256": "d83b8f408a6bf5a79e5882605fb8303fd3d090abd08affa7c8d79764ed00a3db",
   "source": "strapi-catalog-feed"
 }

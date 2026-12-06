@@ -15,7 +15,9 @@ import { fileURLToPath } from 'node:url';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const strapiRoot = path.join(repoRoot, 'strapi-catalog');
-const sourceDb = path.join(strapiRoot, '.tmp', 'data.db');
+const sourceDb = process.argv[2]
+  ? path.resolve(process.argv[2])
+  : path.join(strapiRoot, '.tmp', 'data.db');
 const targetDb = path.join(strapiRoot, 'database', 'seed', 'data.db');
 const manifestPath = path.join(strapiRoot, 'database', 'seed', 'seed-manifest.json');
 

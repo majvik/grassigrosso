@@ -1,6 +1,130 @@
 {
   "items": [
     {
+      "name": "Ориент",
+      "slug": "orient",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "soft",
+      "firmnessSide1": 4,
+      "firmnessSide2": 4,
+      "mattressType": "spring",
+      "sidedness": "doubleSided",
+      "heightCm": 19,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "orthoFoam"
+      ],
+      "tags": [
+        "Пружинный",
+        "Мягкий"
+      ],
+      "isRecommended": true,
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/orient_2c3e41f94d.avif",
+          "alt": "Ориент — коллекция Classic",
+          "fallbackSrc": "/uploads/orient_2c3e41f94d.png"
+        }
+      ]
+    },
+    {
+      "name": "Ориент Плюс",
+      "slug": "orient-plus",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "dualFirmness",
+      "firmnessSide1": 6,
+      "firmnessSide2": 4,
+      "mattressType": "spring",
+      "heightCm": 20,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "coir",
+        "orthoFoam"
+      ],
+      "tags": [
+        "Пружинный",
+        "Разная жесткость сторон"
+      ],
+      "isRecommended": true,
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/orient_plus_833986e934.avif",
+          "alt": "Ориент Плюс — коллекция Classic",
+          "fallbackSrc": "/uploads/orient_plus_833986e934.png"
+        }
+      ],
+      "features": [
+        "dualFirmness"
+      ]
+    },
+    {
+      "name": "Аспект",
+      "slug": "aspect",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "medium",
+      "firmnessSide1": 5,
+      "firmnessSide2": 5,
+      "mattressType": "spring",
+      "sidedness": "doubleSided",
+      "heightCm": 20,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "coir",
+        "orthoFoam"
+      ],
+      "tags": [
+        "Пружинный",
+        "Средний"
+      ],
+      "isRecommended": true,
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/aspect_0b78cde0d6.avif",
+          "alt": "Аспект — коллекция Classic",
+          "fallbackSrc": "/uploads/aspect_0b78cde0d6.png"
+        }
+      ],
+      "features": [
+        "edgeSupport"
+      ]
+    },
+    {
       "name": "Орто Фоам",
       "slug": "ortofoam-standard",
       "collectionName": "Flexi",
@@ -83,6 +207,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 8,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 20,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
@@ -100,8 +225,8 @@
         "orthoFoam"
       ],
       "tags": [
-        "Беспружинный",
-        "Разная жесткость сторон"
+        "Разная жесткость сторон",
+        "Беспружинный"
       ],
       "gallery": [
         {
@@ -124,6 +249,7 @@
       "firmnessSide1": 4,
       "firmnessSide2": 6,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 21,
       "maxLoadKg": 160,
       "loadRange": "upTo160",
@@ -165,6 +291,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 7,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 23,
       "maxLoadKg": 180,
       "loadRange": "upTo180",
@@ -205,6 +332,7 @@
       "firmnessSide1": 8,
       "firmnessSide2": 8,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 24,
       "maxLoadKg": 180,
       "loadRange": "upTo180",
@@ -1065,6 +1193,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 7,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 18,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
@@ -1080,705 +1209,51 @@
       ]
     },
     {
-      "name": "Ориент OLD",
-      "slug": "orient",
+      "name": "Блисс",
+      "slug": "bliss",
       "collectionName": "Classic",
       "collectionSlug": "classic",
       "firmness": "medium",
-      "firmnessSide1": 4,
-      "firmnessSide2": 4,
+      "firmnessSide1": 5,
+      "firmnessSide2": 5,
       "mattressType": "spring",
-      "heightCm": 19,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/orient_2c3e41f94d.avif",
-          "alt": "Ориент — коллекция Classic",
-          "fallbackSrc": "/uploads/orient_2c3e41f94d.png"
-        }
-      ],
-      "features": [
-        "edgeSupport"
-      ]
-    },
-    {
-      "name": "Ориент Плюс OLD",
-      "slug": "orient-plus",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 4,
-      "firmnessSide2": 6,
-      "mattressType": "spring",
+      "sidedness": "doubleSided",
       "heightCm": 20,
       "maxLoadKg": 120,
       "loadRange": "upTo120",
       "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
+      "sizes": [],
       "fillings": [
         "coir",
         "orthoFoam"
       ],
       "tags": [
         "Пружинный",
-        "Разная жесткость сторон"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/orient_plus_833986e934.avif",
-          "alt": "Ориент Плюс — коллекция Classic",
-          "fallbackSrc": "/uploads/orient_plus_833986e934.png"
-        }
-      ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
+        "Средняя жесткость"
       ]
     },
     {
-      "name": "Аспект OLD",
-      "slug": "aspect",
+      "name": "Баланс",
+      "slug": "balance",
       "collectionName": "Classic",
       "collectionSlug": "classic",
       "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "spring",
-      "heightCm": 20,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/aspect_0b78cde0d6.avif",
-          "alt": "Аспект — коллекция Classic",
-          "fallbackSrc": "/uploads/aspect_0b78cde0d6.png"
-        }
-      ],
-      "features": [
-        "edgeSupport"
-      ]
-    },
-    {
-      "name": "Эвер Фоам 10 OLD",
-      "slug": "ever-foam-10",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 10,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/ever_foam_10_4db418ff47.avif",
-          "alt": "Эвер Фоам 10 — коллекция Classic",
-          "fallbackSrc": "/uploads/ever_foam_10_4db418ff47.png"
-        }
-      ]
-    },
-    {
-      "name": "Эвер Фоам 16 OLD",
-      "slug": "ever-foam-16",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 16,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/ever_foam_16_2fb4eb1cba.avif",
-          "alt": "Эвер Фоам 16 — коллекция Classic",
-          "fallbackSrc": "/uploads/ever_foam_16_2fb4eb1cba.png"
-        }
-      ]
-    },
-    {
-      "name": "Эвер Фоам 20 OLD",
-      "slug": "ever-foam-20",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 20,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/ever_foam_20_b1af34b875.avif",
-          "alt": "Эвер Фоам 20 — коллекция Classic",
-          "fallbackSrc": "/uploads/ever_foam_20_b1af34b875.png"
-        }
-      ]
-    },
-    {
-      "name": "Ларго OLD",
-      "slug": "largo",
-      "collectionName": "Relax",
-      "collectionSlug": "relax",
-      "firmness": "hard",
       "firmnessSide1": 7,
       "firmnessSide2": 7,
-      "mattressType": "spring",
-      "heightCm": 21,
+      "mattressType": "nospring",
+      "sidedness": "doubleSided",
+      "heightCm": 17,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
       "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
+      "sizes": [],
       "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "tags": [
-        "Пружинный",
-        "Жесткий"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/largo_bd4c921f15.avif",
-          "alt": "Ларго — коллекция Relax",
-          "fallbackSrc": "/uploads/largo_bd4c921f15.png"
-        }
-      ],
-      "features": [
-        "edgeSupport"
-      ]
-    },
-    {
-      "name": "Оригинал OLD",
-      "slug": "original",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "nanoFoam"
-      ],
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/original_aff309d5fc.avif",
-          "alt": "Оригинал — коллекция Trend",
-          "fallbackSrc": "/uploads/original_aff309d5fc.png"
-        }
-      ],
-      "features": [
-        "edgeSupport"
-      ]
-    },
-    {
-      "name": "Спейс OLD",
-      "slug": "space",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 5,
-      "firmnessSide2": 6,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "latex",
-        "nanoFoam"
-      ],
-      "tags": [
-        "Пружинный",
-        "Разная жесткость сторон"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/space_d3a4a357c4.avif",
-          "alt": "Спейс — коллекция Trend",
-          "fallbackSrc": "/uploads/space_d3a4a357c4.png"
-        }
-      ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
-      ]
-    },
-    {
-      "name": "Сенсо OLD",
-      "slug": "senso",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 6,
-      "firmnessSide2": 7,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 130,
-      "loadRange": "upTo160",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "latex"
-      ],
-      "tags": [
-        "Пружинный",
-        "Разная жесткость сторон"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/senso_a20c7ebe8c.avif",
-          "alt": "Сенсо — коллекция Trend",
-          "fallbackSrc": "/uploads/senso_a20c7ebe8c.png"
-        }
-      ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
-      ]
-    },
-    {
-      "name": "Флип Стандарт OLD",
-      "slug": "flip-standard",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 4,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/flip_standard_95327ae0cb.avif",
-          "alt": "Флип Стандарт — коллекция Топеры",
-          "fallbackSrc": "/uploads/flip_standard_95327ae0cb.png"
-        }
-      ]
-    },
-    {
-      "name": "Флип Плюс OLD",
-      "slug": "flip-plus",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/flip_plus_172f296634.avif",
-          "alt": "Флип Плюс — коллекция Топеры",
-          "fallbackSrc": "/uploads/flip_plus_172f296634.png"
-        }
-      ]
-    },
-    {
-      "name": "Эффект OLD",
-      "slug": "effect",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 4,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
+        "orthoFoam",
         "coir"
       ],
       "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/effect_2758decd3c.avif",
-          "alt": "Эффект — коллекция Топеры",
-          "fallbackSrc": "/uploads/effect_2758decd3c.png"
-        }
-      ]
-    },
-    {
-      "name": "Дуал OLD",
-      "slug": "dual",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/dual_f689094c66.avif",
-          "alt": "Дуал — коллекция Топеры",
-          "fallbackSrc": "/uploads/dual_f689094c66.png"
-        }
-      ]
-    },
-    {
-      "name": "Делюкс Мемори OLD",
-      "slug": "deluxe-memory",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 12,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "memoryEffect",
-        "orthoFoam"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/deluxe_memory_a643a05849.avif",
-          "alt": "Делюкс Мемори — коллекция Топеры",
-          "fallbackSrc": "/uploads/deluxe_memory_a643a05849.png"
-        }
-      ]
-    },
-    {
-      "name": "Делюкс Латекс OLD",
-      "slug": "deluxe-latex",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "latex"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/deluxe_latex_b5f31cac38.avif",
-          "alt": "Делюкс Латекс — коллекция Топеры",
-          "fallbackSrc": "/uploads/deluxe_latex_b5f31cac38.png"
-        }
-      ]
-    },
-    {
-      "name": "Софт OLD",
-      "slug": "soft-topper",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "memoryEffect"
-      ],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/soft_topper_d350ee9685.avif",
-          "alt": "Софт — коллекция Топеры",
-          "fallbackSrc": "/uploads/soft_topper_d350ee9685.png"
-        }
-      ]
-    },
-    {
-      "name": "Сенсетив OLD",
-      "slug": "sensitive",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [],
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "src": "/uploads/sensitive_8aa448ed87.avif",
-          "alt": "Сенсетив — коллекция Топеры",
-          "fallbackSrc": "/uploads/sensitive_8aa448ed87.png"
-        }
+        "Беспружинный",
+        "Средняя жесткость"
       ]
     }
   ],

@@ -1,6 +1,286 @@
 {
   "items": [
     {
+      "strapiDocumentId": "idwi3r5dfmnh7b8druhzvzgy",
+      "name": "Ориент",
+      "slug": "orient",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "soft",
+      "firmnessSide1": 4,
+      "firmnessSide2": 4,
+      "mattressType": "spring",
+      "sidedness": "doubleSided",
+      "heightCm": 19,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "orthoFoam"
+      ],
+      "features": [],
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Ориент — коллекция Classic",
+          "src": "/uploads/orient_2c3e41f94d.avif",
+          "fallbackSrc": "/uploads/orient_2c3e41f94d.png",
+          "sources": [
+            {
+              "type": "image/png",
+              "src": "/uploads/thumbnail_orient_2c3e41f94d.png",
+              "width": 156
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/small_orient_2c3e41f94d.png",
+              "width": 500
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/medium_orient_2c3e41f94d.png",
+              "width": 750
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/large_orient_2c3e41f94d.png",
+              "width": 1000
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/orient_2c3e41f94d.png",
+              "width": 1034
+            },
+            {
+              "type": "image/avif",
+              "src": "/uploads/orient_2c3e41f94d.avif",
+              "width": 1034
+            },
+            {
+              "type": "image/webp",
+              "src": "/uploads/orient_2c3e41f94d.webp",
+              "width": 1034
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/orient_2c3e41f94d.avif",
+      "imageAlt": "Ориент — коллекция Classic",
+      "pageCoverDesktop": null,
+      "pageCoverMobile": null,
+      "pageCoverLocation": null,
+      "pageDescription": "",
+      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
+      "pageMaterials": [],
+      "coverDescription": "Жаккард, стёганный на синтепоне",
+      "layersCatalog": "1. высокоэластичная пена \"flexi\" (20мм)\n2. термовойлок\n3. 500 пружин на одно спальное место (h – 140мм)\n4. войлок\n5. высокоэластичная пена flexi (20мм)\n6. еврокаркас",
+      "tags": [
+        "Пружинный",
+        "Мягкий"
+      ],
+      "isRecommended": true,
+      "isActive": true
+    },
+    {
+      "strapiDocumentId": "z8vbe3etuspz9hbev61r0muq",
+      "name": "Ориент Плюс",
+      "slug": "orient-plus",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "dualFirmness",
+      "firmnessSide1": 6,
+      "firmnessSide2": 4,
+      "mattressType": "spring",
+      "heightCm": 20,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "coir",
+        "orthoFoam"
+      ],
+      "features": [
+        "dualFirmness"
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Ориент Плюс — коллекция Classic",
+          "src": "/uploads/orient_plus_833986e934.avif",
+          "fallbackSrc": "/uploads/orient_plus_833986e934.png",
+          "sources": [
+            {
+              "type": "image/png",
+              "src": "/uploads/thumbnail_orient_plus_833986e934.png",
+              "width": 156
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/small_orient_plus_833986e934.png",
+              "width": 500
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/medium_orient_plus_833986e934.png",
+              "width": 750
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/large_orient_plus_833986e934.png",
+              "width": 1000
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/orient_plus_833986e934.png",
+              "width": 1034
+            },
+            {
+              "type": "image/avif",
+              "src": "/uploads/orient_plus_833986e934.avif",
+              "width": 1034
+            },
+            {
+              "type": "image/webp",
+              "src": "/uploads/orient_plus_833986e934.webp",
+              "width": 1034
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/orient_plus_833986e934.avif",
+      "imageAlt": "Ориент Плюс — коллекция Classic",
+      "pageCoverDesktop": null,
+      "pageCoverMobile": null,
+      "pageCoverLocation": null,
+      "pageDescription": "",
+      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
+      "pageMaterials": [],
+      "coverDescription": "Жаккард, стёганный на синтепоне",
+      "layersCatalog": "1. высокоэластичная пена \"flexi\"  (20мм)\n2. термовойлок\n3. 500 пружин на одно спальное место (h – 140мм)\n4. термовойлок\n5. кокосовая койра (10мм)\n6. высокоэластичная пена \"flexi\" (20мм)\n7. еврокаркас",
+      "tags": [
+        "Пружинный",
+        "Разная жесткость сторон"
+      ],
+      "isRecommended": true,
+      "isActive": true
+    },
+    {
+      "strapiDocumentId": "bamjeohn3lfgj3gp6rz0v3mk",
+      "name": "Аспект",
+      "slug": "aspect",
+      "collectionName": "Classic",
+      "collectionSlug": "classic",
+      "firmness": "medium",
+      "firmnessSide1": 5,
+      "firmnessSide2": 5,
+      "mattressType": "spring",
+      "sidedness": "doubleSided",
+      "heightCm": 20,
+      "maxLoadKg": 120,
+      "loadRange": "upTo120",
+      "heightRange": "mid",
+      "sizes": [
+        "140x190",
+        "140x200",
+        "160x190",
+        "160x200",
+        "180x190",
+        "180x200"
+      ],
+      "fillings": [
+        "coir",
+        "orthoFoam"
+      ],
+      "features": [
+        "edgeSupport"
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Аспект — коллекция Classic",
+          "src": "/uploads/aspect_0b78cde0d6.avif",
+          "fallbackSrc": "/uploads/aspect_0b78cde0d6.png",
+          "sources": [
+            {
+              "type": "image/png",
+              "src": "/uploads/thumbnail_aspect_0b78cde0d6.png",
+              "width": 156
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/small_aspect_0b78cde0d6.png",
+              "width": 500
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/medium_aspect_0b78cde0d6.png",
+              "width": 750
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/large_aspect_0b78cde0d6.png",
+              "width": 1000
+            },
+            {
+              "type": "image/png",
+              "src": "/uploads/aspect_0b78cde0d6.png",
+              "width": 1034
+            },
+            {
+              "type": "image/avif",
+              "src": "/uploads/aspect_0b78cde0d6.avif",
+              "width": 1034
+            },
+            {
+              "type": "image/webp",
+              "src": "/uploads/aspect_0b78cde0d6.webp",
+              "width": 1034
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/aspect_0b78cde0d6.avif",
+      "imageAlt": "Аспект — коллекция Classic",
+      "pageCoverDesktop": null,
+      "pageCoverMobile": null,
+      "pageCoverLocation": {
+        "place": "",
+        "coordinates": "",
+        "dateTime": "",
+        "sunPosition": ""
+      },
+      "pageDescription": "123",
+      "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
+      "pageMaterials": [],
+      "coverDescription": "Трикотаж, стёганный на холконе",
+      "layersCatalog": "1. высокоэластичная пена \"flexi\" (10мм)\n2. кокосовая койра (10мм)\n3. термовойлок\n4. 500 пружин на одно спальное место (h – 140мм)\n5. термовойлок\n6. кокосовая койра (10мм)\n7. высокоэластичная пена \"flexi\" (10мм)\n8. еврокаркас",
+      "tags": [
+        "Пружинный",
+        "Средний"
+      ],
+      "isRecommended": true,
+      "isActive": true
+    },
+    {
       "strapiDocumentId": "eccdrbwq43uwlx384oidf2bl",
       "name": "Орто Фоам",
       "slug": "ortofoam-standard",
@@ -78,6 +358,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Компактный беспружинный матрас высотой 16 см. В его основе 14 сантиметров пены Flexi, которые дают среднюю жёсткость с обеих сторон. Объёмная стёжка трикотажного чехла добавляет мягкости при касании. Модель подойдёт, если хочется сохранить спальное место невысоким.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\"  14 см",
@@ -166,6 +447,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Беспружинный матрас средней жёсткости подойдёт тем, кто предпочитает более высокое спальное место. Высота модели — 20 см, из них 18 см занимает пена Flexi. Обе стороны имеют одинаковую жёсткость, а трикотажный чехол с объёмной стёжкой дополнен боковиной из рогожки.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\"  18 см",
@@ -186,6 +468,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 8,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 20,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
@@ -257,12 +540,13 @@
       "pageCoverLocation": null,
       "pageDescription": "В основе матраса — 14 сантиметров пены Flexi и слои кокосовой койры. Дополнительный слой пены смягчает одну сторону до 7 из 10. Обратная сторона с койрой ближе к чехлу ощущается плотнее — 8 из 10. Это беспружинный матрас для тех, кто хочет выбирать между двумя близкими уровнями жёсткости.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
-      "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nпена \"flexi\"   14 см\nкокосовая койра 1 см",
+      "layersCatalog": "пена \"flexi\" 2 см\r\nкокосовая койра 1 см\r\nпена \"flexi\"   14 см\r\nкокосовая койра 1 см",
       "tags": [
-        "Беспружинный",
-        "Разная жесткость сторон"
+        "Разная жесткость сторон",
+        "Беспружинный"
       ],
       "isRecommended": false,
       "isActive": true
@@ -277,6 +561,7 @@
       "firmnessSide1": 4,
       "firmnessSide2": 6,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 21,
       "maxLoadKg": 160,
       "loadRange": "upTo160",
@@ -348,6 +633,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Чтобы сменить жёсткость, можно перевернуть матрас. На более мягкой стороне четыре сантиметра пены с эффектом памяти постепенно принимают форму тела — жёсткость 4 из 10. С другой стороны поверхность из пены Flexi Orto Medium ощущается упруже — 6 из 10. Конструкция беспружинная.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "memory foam 4 см\nпена \"flexi Orto Medium\" 14 см",
@@ -368,6 +654,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 7,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 23,
       "maxLoadKg": 180,
       "loadRange": "upTo180",
@@ -439,6 +726,7 @@
       "pageCoverLocation": null,
       "pageDescription": "В основе беспружинного матраса средней жёсткости — десять сантиметров пены Flexi. С обеих сторон её окружают слои бикоттона, пены Elax и пены с эффектом памяти. Верхний слой постепенно принимает форму тела, а симметричная конструкция сохраняет привычное ощущение после переворота.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
       "layersCatalog": "memory foam 2 см\nelax 3 см\nбикоттон 1 см\nпена \"flexi\" 10 см\nбикоттон 1 см\nelax 3 см\nmemory foam 2 см",
@@ -459,6 +747,7 @@
       "firmnessSide1": 8,
       "firmnessSide2": 8,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 24,
       "maxLoadKg": 180,
       "loadRange": "upTo180",
@@ -529,9 +818,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Этот матрас подойдёт тем, кто ищет жёсткую беспружинную модель. В его основе чередуются толстые слои кокосовой койры и пены Flexi, а ближе к чехлу с обеих сторон лежит пена Elax. Она смягчает первое касание, сохраняя плотное ощущение поверхности. Обе стороны имеют жёсткость 8 из 10.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "elax 3 см\nкокоссовая койра 3 см\nпена \"flexi\" 3 см\nкокос 3 см\nпена \"flexi\" 3 см\nкокоссовая койра 3 см\nelax 3 см",
+      "layersCatalog": "elax 3 см\r\nкокоссовая койра 3 см\r\nпена \"flexi\" 3 см\r\nкокос 3 см\r\nпена \"flexi\" 3 см\r\nкокоссовая койра 3 см\r\nelax 3 см",
       "tags": [
         "Беспружинный",
         "Жесткий"
@@ -623,9 +913,10 @@
       "pageCoverLocation": null,
       "pageDescription": "При перевороте матраса меняется ощущение поверхности. Сторона с пеной Elax и бикоттоном ощущается плотнее — 6 из 10. На другой стороне четыре сантиметра пены с эффектом памяти дают более мягкое обволакивающее ощущение — 4 из 10. Обе стороны опираются на блок из 1000 пружин на спальное место.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
-      "layersCatalog": "elax  3 см\nбикоттон 1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nmemory foam 4 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "elax  3 см\r\nбикоттон 1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nmemory foam 4 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Разная жесткость сторон"
@@ -715,9 +1006,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Эта модель подойдёт тем, кому нравится мягкая поверхность, которая постепенно принимает форму тела. За это отвечает двухсантиметровый слой пены с эффектом памяти поверх пены Elax. Такая комбинация повторяется по обе стороны блока из 1000 пружин на спальное место. Чехол из трикотажа «Каустика» дополнен боковиной из искусственной замши.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
-      "layersCatalog": "memory foam 2 см\nelax  3 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\n elax  3 см\nmemory foam 2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "memory foam 2 см\r\nelax  3 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\n elax  3 см\r\nmemory foam 2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Мягкий"
@@ -807,9 +1099,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Мягкость поверхности задают два слоя пены с каждой стороны — Carbon Massage и Flexi. Под ними расположен блок из 1000 пружин на спальное место, по краю — усиленный периметр. Обе стороны ощущаются одинаково, а объёмная стёжка трикотажного чехла с пеной Flexi дополняет мягкую поверхность.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "пена \"карбон массаж\" 3 см\nпена \"flexi\" 2 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nпена \"flexi\" 2 см\nпена \"карбон массаж\" 3 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "пена \"карбон массаж\" 3 см\r\nпена \"flexi\" 2 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nпена \"flexi\" 2 см\r\nпена \"карбон массаж\" 3 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Мягкий"
@@ -900,9 +1193,10 @@
       "pageCoverLocation": null,
       "pageDescription": "У высокого двустороннего матраса плотная, упругая поверхность. По обе стороны блока из 1000 пружин на спальное место уложены форплит, пена Flexi и кокосовая койра. Слои повторяются зеркально, поэтому поверхность сохраняет привычное ощущение при перевороте. Край матраса усилен по периметру.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
-      "layersCatalog": "форплит 2 см\nпена \"flexi\" 2 см\nкокосовая койра  1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра  1 см\nпена \"flexi\" 2 см\nфорплит 2 см\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "форплит 2 см\r\nпена \"flexi\" 2 см\r\nкокосовая койра  1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра  1 см\r\nпена \"flexi\" 2 см\r\nфорплит 2 см\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Средний"
@@ -1357,9 +1651,10 @@
           ]
         }
       ],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "кокосовая койра  2 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра  2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "кокосовая койра  2 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра  2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Жесткий"
@@ -1450,9 +1745,10 @@
       "pageCoverLocation": null,
       "pageDescription": "При перевороте упругая поверхность сменяется более жёсткой. На стороне с бельгийским латексом и тонким слоем кокосовой койры жёсткость составляет 7 из 10. На стороне с двухсантиметровым слоем койры — 9 из 10. В центре находится блок из 1000 пружин на спальное место.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "бельгийский латекс 2см\nкокосовая койра  1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра  2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "бельгийский латекс 2см\r\nкокосовая койра  1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра  2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Разная жесткость сторон"
@@ -1544,9 +1840,10 @@
       "pageCoverLocation": null,
       "pageDescription": "У сторон разные верхние слои и разная жёсткость. Слой пены Carbon Massage даёт более мягкое ощущение — 5 из 10. На другой стороне бельгийский латекс лежит поверх кокосовой койры, и поверхность ощущается плотнее — 7 из 10. Трикотажный чехол «Каустика» дополнен боковиной из искусственной замши.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
-      "layersCatalog": "пена \"карбон массаж\" 3 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nбельгийский латекс  2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "пена \"карбон массаж\" 3 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра 1 см\r\nбельгийский латекс  2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Разная жесткость сторон",
         "Пружинный"
@@ -1636,9 +1933,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Обе стороны матраса имеют одинаковую жёсткость. Пена Flexi смягчает поверхность, кокосовая койра под ней добавляет упругости, а в центре — блок из 1000 пружин на спальное место. Пена Flexi также входит в объёмную стёжку трикотажного чехла, поэтому мягкость ощущается уже при первом касании.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nпена \"flexi\" 2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "пена \"flexi\" 2 см\r\nкокосовая койра 1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра 1 см\r\nпена \"flexi\" 2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Средняя жесткость"
@@ -1728,9 +2026,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Бельгийский латекс лежит ближе к поверхности с обеих сторон матраса. Он даёт упругое ощущение при касании, а слой кокосовой койры под ним добавляет плотности. В основе — 1000 пружин на спальное место и усиленный периметр. При перевороте ощущение жёсткости остаётся прежним.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "премиальный трикотаж с объемной стёжкой на холконе и пеной \"flexi\"; боковина из искусственной замши",
-      "layersCatalog": "бельгийский латекс  2 см\nкокосовая койра 1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nбельгийский латекс  2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "бельгийский латекс  2 см\r\nкокосовая койра 1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра 1 см\r\nбельгийский латекс  2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Средняя жесткость"
@@ -1820,9 +2119,10 @@
       "pageCoverLocation": null,
       "pageDescription": "Пена с эффектом памяти постепенно принимает форму тела, а кокосовая койра под ней добавляет поверхности плотности. Такое сочетание есть с обеих сторон блока из 1000 пружин на спальное место. Матрас сохраняет среднюю жёсткость при перевороте. Периметр усилен, чехол выполнен из трикотажа «Каустика».",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж \"каустика\" с объемной стёжкой на холконе; боковина из искусственной замши",
-      "layersCatalog": "memory foam 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nmemory foam 2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
+      "layersCatalog": "memory foam 2 см\r\nкокосовая койра 1 см\r\nхлопковый войлок\r\n 1000 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра 1 см\r\nmemory foam 2 см\r\n\r\nтатами борт /ПВВ 50 кг м.куб/",
       "tags": [
         "Пружинный",
         "Средняя жесткость"
@@ -1913,6 +2213,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Чтобы изменить жёсткость поверхности, достаточно перевернуть матрас. Пена Flexi с дополнительным слоем кокосовой койры даёт более плотную сторону — 7 из 10. Сторона с пеной Flexi без койры мягче — 5 из 10. В основе — 1000 пружин на спальное место и усиленный периметр.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 1000 пружин на одно спальное место\nхлопковый войлок\nпена \"flexi\"   2 см\n\nеврокаркас /ППУ 8 см/",
@@ -2005,9 +2306,10 @@
       "pageCoverLocation": null,
       "pageDescription": "У матраса две заметно разные по жёсткости стороны. На стороне с пеной Flexi поверхность мягче — 4 из 10. На стороне с двухсантиметровым слоем кокосовой койры она плотнее — 7 из 10. Между ними — блок из 500 пружин на спальное место. Чтобы сменить ощущение, достаточно перевернуть матрас.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
-      "layersCatalog": "пена \"flexi\" 2 см \nхлопковый войлок\n 500 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 2 см \n\nеврокаркас /ППУ 8 см/",
+      "layersCatalog": "пена \"flexi\" 2 см \r\nхлопковый войлок\r\n 500 пружин на одно спальное место\r\nхлопковый войлок\r\nкокосовая койра 2 см \r\n\r\nеврокаркас /ППУ 8 см/",
       "tags": [
         "Пружинный",
         "Разная жесткость сторон"
@@ -2097,6 +2399,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Пена Flexi лежит с обеих сторон пружинного блока. На одной стороне под пеной добавлен сантиметр кокосовой койры, поэтому она ощущается плотнее — 6 из 10. Вторая сторона мягче — 4 из 10. Трикотажный чехол с объёмной стёжкой дополнен боковиной из рогожки.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 500 пружин на одно спальное место\nхлопковый войлок\nпена \"flexi\"   2 см\n\nеврокаркас /ППУ 8 см/",
@@ -2187,6 +2490,7 @@
       "pageCoverLocation": null,
       "pageDescription": "При перевороте матрас сохраняет среднюю жёсткость. По обе стороны блока из 500 пружин на спальное место повторяются два слоя — упругая кокосовая койра и пена Flexi ближе к чехлу. Поверхность слегка поддаётся при касании и остаётся одинаковой с обеих сторон.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 500 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nпена \"flexi\" 2 см\n\nеврокаркас /ППУ 8 см/",
@@ -2279,6 +2583,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Можно выбрать между двумя близкими уровнями жёсткости. Сторона с пеной Flexi и сантиметром кокосовой койры ощущается мягче — 6 из 10. На обратной стороне двухсантиметровый слой койры даёт более плотное ощущение — 7 из 10. Обе стороны опираются на блок из 500 пружин на спальное место.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nхлопковый войлок\n 500 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 2 см\n\nеврокаркас /ППУ 8 см/",
@@ -2368,6 +2673,7 @@
       "pageCoverLocation": null,
       "pageDescription": "С каждой стороны жёсткого пружинного матраса лежит двухсантиметровый слой кокосовой койры. Койра даёт плотное ощущение по всей поверхности, а объёмная стёжка трикотажного чехла смягчает касание. Обе стороны устроены одинаково, поэтому после переворота жёсткость останется прежней.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе; боковина из рогожки",
       "layersCatalog": "кокосовая койра 2 см\nхлопковый войлок\n 500 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 2 см\n\nеврокаркас /ППУ 8 см/",
@@ -2459,6 +2765,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Четыре сантиметра пены Flexi с каждой стороны смягчают поверхность, а слой кокосовой койры под ней придаёт ей упругость. Матрас можно переворачивать, сохраняя привычную жёсткость. В основе матраса — 700 пружин на спальное место. По краю конструкция усилена, а чехол выполнен из трикотажа Gray Soft с объёмной стёжкой.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
       "layersCatalog": "пена \"flexi\" 4 см\nкокосовая койра 1 см\nхлопковый войлок\n 700 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 1 см\nпена \"flexi\" 4 см\n\nтатами борт /ПВВ 50 кг м.куб/",
@@ -2551,6 +2858,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Эта модель подойдёт тем, кто предпочитает плотную поверхность. С каждой стороны блока из 700 пружин на спальное место лежат двухсантиметровые слои кокосовой койры и пены Flexi. Койра задаёт жёсткость, а пена и объёмная стёжка чехла Gray Soft смягчают первое касание.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
       "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 2 см\nхлопковый войлок\n700 пружин на одно спальное место\nхлопковый войлок\nкокосовая койра 2 см\nпена \"flexi\" 2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
@@ -2642,6 +2950,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Бельгийский латекс делает поверхность упругой, а кокосовая койра под ним добавляет плотности. Под ними — пена Flexi и блок из 700 пружин на спальное место. Слои повторяются с обеих сторон, а объёмная стёжка трикотажа Gray Soft добавляет мягкости на поверхности.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
       "layersCatalog": "бельгийский латекс 2 см\nкокосовая койра 1 см\nпена \"flexi\" 2 см\nхлопковый войлок\n 700 пружин на одно спальное место\nхлопковый войлок\nпена \"flexi\" 2 см\nкокосовая койра 1 см\nбельгийский латекс 2 см\n\nтатами борт /ПВВ 50 кг м.куб/",
@@ -2683,6 +2992,7 @@
       "pageCoverLocation": null,
       "pageDescription": "Пружинный матрас средней жёсткости ощущается одинаково с обеих сторон. Над блоком из 700 пружин на спальное место и под ним повторяются слои пены Flexi Orto Medium и форплита. Трикотаж Gray Soft с объёмной стёжкой завершает конструкцию, а усиленный периметр делает край плотнее.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж gray soft с объёмной стежкой на холконе",
       "layersCatalog": "пена \"flexi orto medium\" 3 см\nфорплит 2 см\nхлопковый войлок\n700 пружин на одно спальное место\nхлопковый войлок\nфорплит 2 см\nпена \"flexi orto medium\" 3 см\n\nтатами борт /ПВВ 50 кг м.куб/",
@@ -2703,6 +3013,7 @@
       "firmnessSide1": 7,
       "firmnessSide2": 7,
       "mattressType": "nospring",
+      "sidedness": "doubleSided",
       "heightCm": 18,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
@@ -2721,9 +3032,10 @@
       "pageCoverLocation": null,
       "pageDescription": "У беспружинного матраса высотой 18 см одинаковая жёсткость с обеих сторон. В центре — десятисантиметровый слой пены Flexi, по обе стороны от него лежат кокосовая койра и ещё по два сантиметра пены. Койра придаёт поверхности упругость, а верхние слои пены смягчают касание.",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
       "coverDescription": "трикотаж с объёмной стёжкой на холконе",
-      "layersCatalog": "пена \"flexi\" 2 см\nкокосовая койра 1 см\nпена \"flexi\"   10 см\nкокосовая койра 1 см\nпена \"flexi\"   2 см",
+      "layersCatalog": "пена \"flexi\" 2 см\r\nкокосовая койра 1 см\r\nпена \"flexi\"   10 см\r\nкокосовая койра 1 см\r\nпена \"flexi\"   2 см",
       "tags": [
         "Беспружинный",
         "Средняя жесткость"
@@ -2732,1613 +3044,81 @@
       "isActive": true
     },
     {
-      "strapiDocumentId": "idwi3r5dfmnh7b8druhzvzgy",
-      "name": "Ориент OLD",
-      "slug": "orient",
+      "strapiDocumentId": "a32158f17c3e82c26f99f925",
+      "name": "Блисс",
+      "slug": "bliss",
       "collectionName": "Classic",
       "collectionSlug": "classic",
       "firmness": "medium",
-      "firmnessSide1": 4,
-      "firmnessSide2": 4,
+      "firmnessSide1": 5,
+      "firmnessSide2": 5,
       "mattressType": "spring",
-      "heightCm": 19,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [
-        "edgeSupport"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Ориент — коллекция Classic",
-          "src": "/uploads/orient_2c3e41f94d.avif",
-          "fallbackSrc": "/uploads/orient_2c3e41f94d.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_orient_2c3e41f94d.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_orient_2c3e41f94d.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_orient_2c3e41f94d.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_orient_2c3e41f94d.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/orient_2c3e41f94d.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/orient_2c3e41f94d.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/orient_2c3e41f94d.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/orient_2c3e41f94d.avif",
-      "imageAlt": "Ориент — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (20мм)\n2. термовойлок\n3. 500 пружин на одно спальное место (h – 140мм)\n4. войлок\n5. высокоэластичная пена flexi (20мм)\n6. еврокаркас",
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "z8vbe3etuspz9hbev61r0muq",
-      "name": "Ориент Плюс OLD",
-      "slug": "orient-plus",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 4,
-      "firmnessSide2": 6,
-      "mattressType": "spring",
+      "sidedness": "doubleSided",
       "heightCm": 20,
       "maxLoadKg": 120,
       "loadRange": "upTo120",
       "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
+      "sizes": [],
       "fillings": [
         "coir",
         "orthoFoam"
       ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Ориент Плюс — коллекция Classic",
-          "src": "/uploads/orient_plus_833986e934.avif",
-          "fallbackSrc": "/uploads/orient_plus_833986e934.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_orient_plus_833986e934.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_orient_plus_833986e934.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_orient_plus_833986e934.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_orient_plus_833986e934.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/orient_plus_833986e934.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/orient_plus_833986e934.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/orient_plus_833986e934.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/orient_plus_833986e934.avif",
-      "imageAlt": "Ориент Плюс — коллекция Classic",
+      "features": [],
+      "gallery": [],
+      "imageUrl": "",
+      "imageAlt": "Коллекция Блисс",
       "pageCoverDesktop": null,
       "pageCoverMobile": null,
       "pageCoverLocation": null,
       "pageDescription": "",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\"  (20мм)\n2. термовойлок\n3. 500 пружин на одно спальное место (h – 140мм)\n4. термовойлок\n5. кокосовая койра (10мм)\n6. высокоэластичная пена \"flexi\" (20мм)\n7. еврокаркас",
+      "coverDescription": "",
+      "layersCatalog": "",
       "tags": [
         "Пружинный",
-        "Разная жесткость сторон"
+        "Средняя жесткость"
       ],
-      "isRecommended": true,
+      "isRecommended": false,
       "isActive": true
     },
     {
-      "strapiDocumentId": "bamjeohn3lfgj3gp6rz0v3mk",
-      "name": "Аспект OLD",
-      "slug": "aspect",
+      "strapiDocumentId": "e996765ef581e4325c47a8fe",
+      "name": "Баланс",
+      "slug": "balance",
       "collectionName": "Classic",
       "collectionSlug": "classic",
       "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "spring",
-      "heightCm": 20,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "features": [
-        "edgeSupport"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Аспект — коллекция Classic",
-          "src": "/uploads/aspect_0b78cde0d6.avif",
-          "fallbackSrc": "/uploads/aspect_0b78cde0d6.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_aspect_0b78cde0d6.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_aspect_0b78cde0d6.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_aspect_0b78cde0d6.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_aspect_0b78cde0d6.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/aspect_0b78cde0d6.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/aspect_0b78cde0d6.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/aspect_0b78cde0d6.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/aspect_0b78cde0d6.avif",
-      "imageAlt": "Аспект — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": {
-        "place": "",
-        "coordinates": "",
-        "dateTime": "",
-        "sunPosition": ""
-      },
-      "pageDescription": "123",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж, стёганный на холконе",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (10мм)\n2. кокосовая койра (10мм)\n3. термовойлок\n4. 500 пружин на одно спальное место (h – 140мм)\n5. термовойлок\n6. кокосовая койра (10мм)\n7. высокоэластичная пена \"flexi\" (10мм)\n8. еврокаркас",
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "csjpjazal9z1kftlc2i41kuz",
-      "name": "Эвер Фоам 10 OLD",
-      "slug": "ever-foam-10",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 10,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Эвер Фоам 10 — коллекция Classic",
-          "src": "/uploads/ever_foam_10_4db418ff47.avif",
-          "fallbackSrc": "/uploads/ever_foam_10_4db418ff47.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_ever_foam_10_4db418ff47.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_ever_foam_10_4db418ff47.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_ever_foam_10_4db418ff47.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_ever_foam_10_4db418ff47.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/ever_foam_10_4db418ff47.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/ever_foam_10_4db418ff47.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/ever_foam_10_4db418ff47.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/ever_foam_10_4db418ff47.avif",
-      "imageAlt": "Эвер Фоам 10 — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (80мм)",
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "a3zjaqvc7snuzb7jrjwhkugs",
-      "name": "Эвер Фоам 16 OLD",
-      "slug": "ever-foam-16",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 16,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Эвер Фоам 16 — коллекция Classic",
-          "src": "/uploads/ever_foam_16_2fb4eb1cba.avif",
-          "fallbackSrc": "/uploads/ever_foam_16_2fb4eb1cba.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_ever_foam_16_2fb4eb1cba.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_ever_foam_16_2fb4eb1cba.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_ever_foam_16_2fb4eb1cba.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_ever_foam_16_2fb4eb1cba.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/ever_foam_16_2fb4eb1cba.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/ever_foam_16_2fb4eb1cba.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/ever_foam_16_2fb4eb1cba.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/ever_foam_16_2fb4eb1cba.avif",
-      "imageAlt": "Эвер Фоам 16 — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (140мм)",
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "b70vxspdxswuln0wesb9xsxd",
-      "name": "Эвер Фоам 20 OLD",
-      "slug": "ever-foam-20",
-      "collectionName": "Classic",
-      "collectionSlug": "classic",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "nospring",
-      "heightCm": 20,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Эвер Фоам 20 — коллекция Classic",
-          "src": "/uploads/ever_foam_20_b1af34b875.avif",
-          "fallbackSrc": "/uploads/ever_foam_20_b1af34b875.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_ever_foam_20_b1af34b875.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_ever_foam_20_b1af34b875.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_ever_foam_20_b1af34b875.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_ever_foam_20_b1af34b875.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/ever_foam_20_b1af34b875.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/ever_foam_20_b1af34b875.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/ever_foam_20_b1af34b875.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/ever_foam_20_b1af34b875.avif",
-      "imageAlt": "Эвер Фоам 20 — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\"  (180мм)",
-      "tags": [
-        "Беспружинный",
-        "Средний"
-      ],
-      "isRecommended": true,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "r59671hosjoj6ujkqvp2k8o0",
-      "name": "Ларго OLD",
-      "slug": "largo",
-      "collectionName": "Relax",
-      "collectionSlug": "relax",
-      "firmness": "hard",
       "firmnessSide1": 7,
       "firmnessSide2": 7,
-      "mattressType": "spring",
-      "heightCm": 21,
+      "mattressType": "nospring",
+      "sidedness": "doubleSided",
+      "heightCm": 17,
       "maxLoadKg": 140,
       "loadRange": "upTo160",
       "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
+      "sizes": [],
       "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "features": [
-        "edgeSupport"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Ларго — коллекция Relax",
-          "src": "/uploads/largo_bd4c921f15.avif",
-          "fallbackSrc": "/uploads/largo_bd4c921f15.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_largo_bd4c921f15.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_largo_bd4c921f15.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_largo_bd4c921f15.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_largo_bd4c921f15.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/largo_bd4c921f15.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/largo_bd4c921f15.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/largo_bd4c921f15.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/largo_bd4c921f15.avif",
-      "imageAlt": "Ларго — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Премиальный трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (10мм)\n2. кокосовая койра (10мм)\n3. хлопковый войлок\n4. 1000 пружин на одно спальное место (h – 140мм)\n5. хлопковый войлок\n6. кокосовая койра (10мм)\n7. высокоэластичная пена \"flexi\" (10мм)\n8. татами борт",
-      "tags": [
-        "Пружинный",
-        "Жесткий"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "lnfb3x58fpn7hpff7b4edobn",
-      "name": "Оригинал OLD",
-      "slug": "original",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "medium",
-      "firmnessSide1": 5,
-      "firmnessSide2": 5,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "nanoFoam"
-      ],
-      "features": [
-        "edgeSupport"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Оригинал — коллекция Trend",
-          "src": "/uploads/original_aff309d5fc.avif",
-          "fallbackSrc": "/uploads/original_aff309d5fc.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_original_aff309d5fc.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_original_aff309d5fc.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_original_aff309d5fc.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_original_aff309d5fc.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/original_aff309d5fc.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/original_aff309d5fc.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/original_aff309d5fc.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/original_aff309d5fc.avif",
-      "imageAlt": "Оригинал — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Премиальный трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. пена повышенной плотности \"карбон массаж\" (30мм)\n2. хлопковый войлок\n3. 500 пружин на одно спальное место (h – 140 мм)\n4. хлопковый войлок\n5. пена повышенной плотности \"карбон массаж\" (30мм)\n6. еврокаркас",
-      "tags": [
-        "Пружинный",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "lwqpr7p88d3a54eos9tqytgr",
-      "name": "Спейс OLD",
-      "slug": "space",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 5,
-      "firmnessSide2": 6,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "latex",
-        "nanoFoam"
-      ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Спейс — коллекция Trend",
-          "src": "/uploads/space_d3a4a357c4.avif",
-          "fallbackSrc": "/uploads/space_d3a4a357c4.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_space_d3a4a357c4.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_space_d3a4a357c4.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_space_d3a4a357c4.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_space_d3a4a357c4.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/space_d3a4a357c4.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/space_d3a4a357c4.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/space_d3a4a357c4.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/space_d3a4a357c4.avif",
-      "imageAlt": "Спейс — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Премиальный трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. пена повышенной плотности \"карбон массаж\" (30мм)\n2. хлопковый войлок\n3. 500 пружин на одно спальное место (h – 140мм)\n4. хлопковый войлок\n5. кокосовая койра (10мм)\n6. neolatex (20мм)\n7. татами борт",
-      "tags": [
-        "Пружинный",
-        "Разная жесткость сторон"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "gpmmd9kafrqzkyku0larwzui",
-      "name": "Сенсо OLD",
-      "slug": "senso",
-      "collectionName": "Trend",
-      "collectionSlug": "trend",
-      "firmness": "dualFirmness",
-      "firmnessSide1": 6,
-      "firmnessSide2": 7,
-      "mattressType": "spring",
-      "heightCm": 22,
-      "maxLoadKg": 130,
-      "loadRange": "upTo160",
-      "heightRange": "mid",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "latex"
-      ],
-      "features": [
-        "edgeSupport",
-        "dualFirmness"
-      ],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Сенсо — коллекция Trend",
-          "src": "/uploads/senso_a20c7ebe8c.avif",
-          "fallbackSrc": "/uploads/senso_a20c7ebe8c.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_senso_a20c7ebe8c.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_senso_a20c7ebe8c.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_senso_a20c7ebe8c.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_senso_a20c7ebe8c.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/senso_a20c7ebe8c.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/senso_a20c7ebe8c.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/senso_a20c7ebe8c.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/senso_a20c7ebe8c.avif",
-      "imageAlt": "Сенсо — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Премиальный трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. neolatex (20мм)\n2. кокосовая койра (10мм)\n3. хлопковый войлок\n4. 500 пружин на одно спальное место (h – 140мм)\n5. хлопковый войлок\n6. кокосовая койра (20мм)\n7. татами борт",
-      "tags": [
-        "Пружинный",
-        "Разная жесткость сторон"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "hbw1oze5ewgql7g142g0t4i8",
-      "name": "Флип Стандарт OLD",
-      "slug": "flip-standard",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 4,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Флип Стандарт — коллекция Топеры",
-          "src": "/uploads/flip_standard_95327ae0cb.avif",
-          "fallbackSrc": "/uploads/flip_standard_95327ae0cb.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_flip_standard_95327ae0cb.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_flip_standard_95327ae0cb.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_flip_standard_95327ae0cb.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_flip_standard_95327ae0cb.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/flip_standard_95327ae0cb.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/flip_standard_95327ae0cb.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/flip_standard_95327ae0cb.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/flip_standard_95327ae0cb.avif",
-      "imageAlt": "Флип Стандарт — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (30мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "ginm27nklb11yt2ibu61i1n0",
-      "name": "Флип Плюс OLD",
-      "slug": "flip-plus",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Флип Плюс — коллекция Топеры",
-          "src": "/uploads/flip_plus_172f296634.avif",
-          "fallbackSrc": "/uploads/flip_plus_172f296634.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_flip_plus_172f296634.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_flip_plus_172f296634.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_flip_plus_172f296634.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_flip_plus_172f296634.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/flip_plus_172f296634.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/flip_plus_172f296634.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/flip_plus_172f296634.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/flip_plus_172f296634.avif",
-      "imageAlt": "Флип Плюс — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Жаккард, стёганный на синтепоне",
-      "layersCatalog": "1. высокоэластичная пена \"flexi\" (50мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "znt4lokzd8h64e07k60rnlwd",
-      "name": "Эффект OLD",
-      "slug": "effect",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 4,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
+        "orthoFoam",
         "coir"
       ],
       "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Эффект — коллекция Топеры",
-          "src": "/uploads/effect_2758decd3c.avif",
-          "fallbackSrc": "/uploads/effect_2758decd3c.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_effect_2758decd3c.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_effect_2758decd3c.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_effect_2758decd3c.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_effect_2758decd3c.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/effect_2758decd3c.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/effect_2758decd3c.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/effect_2758decd3c.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/effect_2758decd3c.avif",
-      "imageAlt": "Эффект — коллекция Топеры",
+      "gallery": [],
+      "imageUrl": "",
+      "imageAlt": "Коллекция Баланс",
       "pageCoverDesktop": null,
       "pageCoverMobile": null,
       "pageCoverLocation": null,
       "pageDescription": "",
       "pageCharacteristicsMedia": [],
+      "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. кокосовая койра (20мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "evqqabi5romlkvvecxvfaoek",
-      "name": "Дуал OLD",
-      "slug": "dual",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "coir",
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Дуал — коллекция Топеры",
-          "src": "/uploads/dual_f689094c66.avif",
-          "fallbackSrc": "/uploads/dual_f689094c66.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_dual_f689094c66.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_dual_f689094c66.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_dual_f689094c66.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_dual_f689094c66.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/dual_f689094c66.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/dual_f689094c66.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/dual_f689094c66.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/dual_f689094c66.avif",
-      "imageAlt": "Дуал — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. кокосовая койра (20мм)\n2. высокоэластичная пена \"flexi\"  (20мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "agzd9zz5tlzs68ezunjho5x1",
-      "name": "Делюкс Мемори OLD",
-      "slug": "deluxe-memory",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 12,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "memoryEffect",
-        "orthoFoam"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Делюкс Мемори — коллекция Топеры",
-          "src": "/uploads/deluxe_memory_a643a05849.avif",
-          "fallbackSrc": "/uploads/deluxe_memory_a643a05849.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_deluxe_memory_a643a05849.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_deluxe_memory_a643a05849.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_deluxe_memory_a643a05849.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_deluxe_memory_a643a05849.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/deluxe_memory_a643a05849.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/deluxe_memory_a643a05849.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/deluxe_memory_a643a05849.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/deluxe_memory_a643a05849.avif",
-      "imageAlt": "Делюкс Мемори — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. пена с эффектом памяти \"memory foam\" (40мм)\n2. высокоэластичная пена \"flexi\" (50мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "ij6xuwick09rg49g4xna8jl9",
-      "name": "Делюкс Латекс OLD",
-      "slug": "deluxe-latex",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "latex"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Делюкс Латекс — коллекция Топеры",
-          "src": "/uploads/deluxe_latex_b5f31cac38.avif",
-          "fallbackSrc": "/uploads/deluxe_latex_b5f31cac38.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_deluxe_latex_b5f31cac38.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_deluxe_latex_b5f31cac38.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_deluxe_latex_b5f31cac38.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_deluxe_latex_b5f31cac38.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/deluxe_latex_b5f31cac38.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/deluxe_latex_b5f31cac38.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/deluxe_latex_b5f31cac38.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/deluxe_latex_b5f31cac38.avif",
-      "imageAlt": "Делюкс Латекс — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. neolatex (40мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "mlurebsgi52ncangnl1cjoqu",
-      "name": "Софт OLD",
-      "slug": "soft-topper",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [
-        "memoryEffect"
-      ],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Софт — коллекция Топеры",
-          "src": "/uploads/soft_topper_d350ee9685.avif",
-          "fallbackSrc": "/uploads/soft_topper_d350ee9685.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_soft_topper_d350ee9685.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_soft_topper_d350ee9685.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_soft_topper_d350ee9685.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_soft_topper_d350ee9685.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/soft_topper_d350ee9685.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/soft_topper_d350ee9685.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/soft_topper_d350ee9685.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/soft_topper_d350ee9685.avif",
-      "imageAlt": "Софт — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
-      "layersCatalog": "1. пена с эффектом памяти \"memory foam\" (40мм)",
-      "tags": [
-        "Топер",
-        "Средний"
-      ],
-      "isRecommended": false,
-      "isActive": true
-    },
-    {
-      "strapiDocumentId": "ni4wgz8bkxxja8wsc8edg9fo",
-      "name": "Сенсетив OLD",
-      "slug": "sensitive",
-      "collectionName": "",
-      "collectionSlug": "topper",
-      "firmness": "medium",
-      "firmnessSide1": null,
-      "firmnessSide2": null,
-      "mattressType": "topper",
-      "heightCm": 6,
-      "maxLoadKg": 120,
-      "loadRange": "upTo120",
-      "heightRange": "low",
-      "sizes": [
-        "140x190",
-        "140x200",
-        "160x190",
-        "160x200",
-        "180x190",
-        "180x200"
-      ],
-      "fillings": [],
-      "features": [],
-      "gallery": [
-        {
-          "type": "image",
-          "alt": "Сенсетив — коллекция Топеры",
-          "src": "/uploads/sensitive_8aa448ed87.avif",
-          "fallbackSrc": "/uploads/sensitive_8aa448ed87.png",
-          "sources": [
-            {
-              "type": "image/png",
-              "src": "/uploads/thumbnail_sensitive_8aa448ed87.png",
-              "width": 156
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/small_sensitive_8aa448ed87.png",
-              "width": 500
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/medium_sensitive_8aa448ed87.png",
-              "width": 750
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/large_sensitive_8aa448ed87.png",
-              "width": 1000
-            },
-            {
-              "type": "image/png",
-              "src": "/uploads/sensitive_8aa448ed87.png",
-              "width": 1034
-            },
-            {
-              "type": "image/avif",
-              "src": "/uploads/sensitive_8aa448ed87.avif",
-              "width": 1034
-            },
-            {
-              "type": "image/webp",
-              "src": "/uploads/sensitive_8aa448ed87.webp",
-              "width": 1034
-            }
-          ]
-        }
-      ],
-      "imageUrl": "/uploads/sensitive_8aa448ed87.avif",
-      "imageAlt": "Сенсетив — коллекция Топеры",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
-      "pageCoverLocation": null,
-      "pageDescription": "",
-      "pageCharacteristicsMedia": [],
-      "pageMaterials": [],
-      "coverDescription": "Трикотаж с объёмной стежкой на холконе",
+      "coverDescription": "",
       "layersCatalog": "",
       "tags": [
-        "Топер",
-        "Средний"
+        "Беспружинный",
+        "Средняя жесткость"
       ],
       "isRecommended": false,
       "isActive": true

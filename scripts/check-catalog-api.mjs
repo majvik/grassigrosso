@@ -10,6 +10,7 @@ const publicDir = path.join(rootDir, 'public')
 
 const baseUrl = String(process.env.CATALOG_API_BASE_URL || 'http://127.0.0.1:3000').replace(/\/+$/, '')
 const failures = []
+const expectedProductCount = 32
 let catalogFilterSlugSets = null
 
 const requiredFilterGroups = [
@@ -129,17 +130,16 @@ if (filters) {
   }
 }
 
-function checkOldProductsLast(path, items) {
-  const firstOld = items.findIndex((product) => product.name?.endsWith(' OLD'))
-  if (firstOld <= 0 || items.slice(firstOld).some((product) => !product.name?.endsWith(' OLD'))) {
-    failures.push(`${path}: products marked OLD must follow all current products`)
+function checkPublishedAssortment(path, items) {
+  if (items.length !== expectedProductCount || items.some((product) => product.name?.endsWith(' OLD'))) {
+    failures.push(`${path}: expected the ${expectedProductCount} published catalog products without OLD entries`)
   }
 }
 
 const products = await readJson('/api/catalog/products')
 if (products) {
   const items = assertList('/api/catalog/products', products.items, 'items')
-  checkOldProductsLast('/api/catalog/products', items)
+  checkPublishedAssortment('/api/catalog/products', items)
   for (const product of items) {
     if (/[\r\n]/.test(product.coverDescription || '')) {
       failures.push(`/api/catalog/products: ${product.slug} has a line break in coverDescription`)
@@ -296,7 +296,7 @@ if (products) {
 const listingProducts = await readJson('/api/catalog/products?view=listing')
 if (listingProducts) {
   const listingItems = assertList('/api/catalog/products?view=listing', listingProducts.items, 'items')
-  checkOldProductsLast('/api/catalog/products?view=listing', listingItems)
+  checkPublishedAssortment('/api/catalog/products?view=listing', listingItems)
   if (listingProducts.view !== 'listing') {
     failures.push('/api/catalog/products?view=listing: missing view=listing marker')
   }
@@ -355,8 +355,8 @@ if (!fs.existsSync(snapshotManifestPath)) {
 } else {
   try {
     const manifest = JSON.parse(fs.readFileSync(snapshotManifestPath, 'utf8'))
-    if (!Number.isFinite(manifest.productCount) || manifest.productCount < 40) {
-      failures.push(`catalog snapshot manifest: expected productCount >= 40, got ${manifest.productCount ?? '(missing)'}`)
+    if (manifest.productCount !== expectedProductCount) {
+      failures.push(`catalog snapshot manifest: expected productCount = ${expectedProductCount}, got ${manifest.productCount ?? '(missing)'}`)
     }
     if (!manifest.productsSha256 || typeof manifest.productsSha256 !== 'string') {
       failures.push('catalog snapshot manifest: missing productsSha256')

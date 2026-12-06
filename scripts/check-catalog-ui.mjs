@@ -8,10 +8,10 @@ import { shouldRunBrowserSmoke } from './lib/catalog-smoke-env.mjs'
 
 const baseUrl = String(process.env.CATALOG_UI_BASE_URL || 'http://127.0.0.1:5174').replace(/\/+$/, '')
 const runBrowser = shouldRunBrowserSmoke(baseUrl)
-const EXPECTED_PRODUCT_COUNT = 45
+const EXPECTED_PRODUCT_COUNT = 32
 const MIN_INITIAL_CARDS = 6
 const MAX_INITIAL_CARDS = 12
-const EXPECTED_CLASSIC_FILTER_COUNT = '6'
+const EXPECTED_CLASSIC_FILTER_COUNT = '5'
 const EXPECTED_SIZE_SLUGS = [
   '140x190',
   '140x200',
@@ -99,7 +99,7 @@ try {
   }))()`)
   if (await evaluate(`[...document.querySelectorAll('.catalogue-new-card')]
     .some((card) => card.dataset.productName?.endsWith(' OLD'))`)) {
-    failures.push('OLD products must stay behind the current products, even when recommended')
+    failures.push('Excluded products must be hidden')
   }
   if (initial.url !== '/catalog') failures.push(`expected /catalog, got ${initial.url}`)
   if (initial.results !== String(EXPECTED_PRODUCT_COUNT)) {
@@ -140,9 +140,9 @@ try {
   await evaluate(`document.querySelector('.catalogue-new-reset')?.click()`)
   await waitFor(evaluate, 'catalog filters reset after Davos media check', `document.querySelector('.catalogue-new-results strong')?.textContent?.trim() === '${EXPECTED_PRODUCT_COUNT}'`)
 
-  for (const [type, count] of [['spring', 27], ['doubleSided', 20]]) {
+  for (const [type, count] of [['spring', 24], ['doubleSided', 29]]) {
     await evaluate(`document.querySelector('.catalogue-new-chip[data-filter-group="type"][data-value="${type}"]')?.click()`)
-    await waitFor(evaluate, `construction filter ${type} includes the double-sided spring products`,
+    await waitFor(evaluate, `construction filter ${type} returns the expected assortment`,
       `document.querySelector('.catalogue-new-results strong')?.textContent?.trim() === '${count}'`)
     await evaluate(`document.querySelector('.catalogue-new-reset')?.click()`)
     await waitFor(evaluate, 'construction filter reset',
@@ -246,8 +246,8 @@ try {
       : false
   })()`, 30000)
   if (!aspectMedia) failures.push('Aspect must use the neutral SVG cover and a real cover-fit slider image')
-  await waitFor(evaluate, 'absent workbook product displays OLD in the title',
-    `document.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === 'Аспект OLD'`)
+  await waitFor(evaluate, 'returning product uses the updated title',
+    `document.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === 'Аспект'`)
 
   for (const slug of ['orient', 'orient-plus']) {
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
@@ -358,7 +358,7 @@ try {
 
   for (const [slug, name, type] of [
     ['supreme-grey-soft', 'Суприм Грей Софт', 'Пружинный, Двусторонний'],
-    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный'],
+    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный, Двусторонний'],
   ]) {
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
     await waitFor(evaluate, `${slug} opens with its Strapi characteristics and placeholder`, `(() => {
