@@ -32,6 +32,12 @@ expectAttribute('page_cover_desktop', { type: 'media', multiple: false })
 expectAttribute('page_cover_mobile', { type: 'media', multiple: false })
 expectAttribute('page_description', { type: 'text' })
 expectAttribute('page_characteristics_media', { type: 'media', multiple: true })
+expectAttribute('page_characteristics_viewer_enabled', {
+  type: 'boolean',
+  default: false,
+  required: true,
+  displayName: 'Включить просмотрщик изображений характеристик',
+})
 expectAttribute('page_cover_location', { type: 'component', repeatable: false, component: 'catalog.product-cover-location' })
 expectAttribute('page_materials', { type: 'component', repeatable: true, component: 'catalog.product-material-slide' })
 
@@ -76,6 +82,7 @@ const orderedPageFields = [
   'layers_catalog',
   'cover_description',
   'page_characteristics_media',
+  'page_characteristics_viewer_enabled',
   'page_materials',
 ]
 let previousIndex = -1

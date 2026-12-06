@@ -116,6 +116,7 @@ export type CatalogProduct = {
   } | null
   pageDescription?: string | null
   pageCharacteristicsMedia?: CatalogProductMediaItem[]
+  pageCharacteristicsViewerEnabled?: boolean
   pageMaterials?: Array<{
     image: CatalogProductMediaItem
     title?: string | null

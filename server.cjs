@@ -250,6 +250,7 @@ function slimCatalogProductsForListing(items) {
       pageCoverLocation,
       pageDescription,
       pageCharacteristicsMedia,
+      pageCharacteristicsViewerEnabled,
       pageMaterials,
       strapiDocumentId,
       isActive,

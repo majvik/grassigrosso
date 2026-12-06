@@ -21,6 +21,7 @@ const PRODUCT_PAGE_EDIT_ORDER = [
   'layers_catalog',
   'cover_description',
   'page_characteristics_media',
+  'page_characteristics_viewer_enabled',
   'page_materials',
 ];
 
@@ -36,6 +37,7 @@ const PRODUCT_PAGE_EDIT_ROWS = [
   [{ name: 'sizes', size: 12 }],
   [{ name: 'layers_catalog', size: 6 }, { name: 'cover_description', size: 6 }],
   [{ name: 'page_characteristics_media', size: 12 }],
+  [{ name: 'page_characteristics_viewer_enabled', size: 12 }],
   [{ name: 'page_materials', size: 12 }],
 ];
 

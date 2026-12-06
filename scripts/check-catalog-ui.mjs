@@ -263,6 +263,19 @@ try {
     if (!mediaFallback) failures.push(`${slug} did not render its saved Strapi media`)
   }
 
+  const { identifier: enableCharacteristicsViewerFixture } = await send('Page.addScriptToEvaluateOnNewDocument', {
+    source: `(() => {
+      const fetchProductFeed = window.fetch.bind(window)
+      window.fetch = async (input, options) => {
+        const response = await fetchProductFeed(input, options)
+        if (input !== '/api/catalog/products' || !response.ok) return response
+        const feed = await response.json()
+        const product = feed.items.find((item) => item.slug === 'davos')
+        if (product) product.pageCharacteristicsViewerEnabled = true
+        return Response.json(feed)
+      }
+    })()`,
+  })
   await send('Page.navigate', { url: `${baseUrl}/catalog?product=davos` })
   const clearedDavos = await waitFor(evaluate, 'Davos uses the saved gallery and cover', `(() => {
     const slider = document.querySelector('picture[data-media-slot="product-slider"] img')
@@ -305,6 +318,18 @@ try {
     await evaluate(`document.querySelector('[aria-label="Закрыть галерею"]')?.click()`)
   }
   await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false })
+
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: enableCharacteristicsViewerFixture })
+  await send('Page.navigate', { url: `${baseUrl}/catalog?product=davos` })
+  await waitFor(evaluate, 'disabled characteristics viewer keeps images without opening a dialog', `(() => {
+    const images = [...document.querySelectorAll('[data-product-info-band] picture[data-media-slot="product-characteristics"] img')]
+    if (images.length !== 4) return false
+    images[0].click()
+    return !images.some((image) => image.closest('button'))
+      && !document.querySelector('[data-product-fullscreen-gallery]')
+  })()`)
+  await evaluate(`document.querySelector('[data-product-slider-gallery-trigger]')?.click()`)
+  await waitFor(evaluate, 'main slider still opens the fullscreen gallery', `Boolean(document.querySelector('[data-product-fullscreen-gallery]'))`)
 
   await send('Page.navigate', { url: `${baseUrl}/catalog?product=orient` })
   await waitFor(evaluate, 'legacy compatibility product restored for remaining checks', `Boolean(document.querySelector('.catalogue-new-shared-product[data-product-editorial]:not([hidden])'))`, 30000)

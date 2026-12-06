@@ -460,18 +460,23 @@ export function ProductPagePrototype() {
               <figure className={styles.characteristicsMedia} data-media-count={characteristicsMedia.length}>
                 {characteristicsMedia.map((item, index) => {
                   const galleryItems = characteristicsMedia.filter((entry) => Boolean(entry.src))
+                  const key = item.fallbackSrc || item.src || `characteristics-placeholder-${index}`
+                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" />
+                  if (product?.pageCharacteristicsViewerEnabled !== true) {
+                    return <div className={styles.characteristicsMediaItem} key={key}>{media}</div>
+                  }
                   return (
                     <button
                       type="button"
-                      className={styles.characteristicsMediaButton}
+                      className={`${styles.characteristicsMediaItem} ${styles.characteristicsMediaButton}`}
                       data-product-characteristics-gallery-trigger
                       aria-label={`Открыть изображение характеристики ${index + 1} во весь экран`}
-                      key={item.fallbackSrc || item.src || `characteristics-placeholder-${index}`}
+                      key={key}
                       onClick={() => {
                         if (galleryItems.length) openFullscreenGallery(galleryItems, index)
                       }}
                     >
-                      <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" />
+                      {media}
                     </button>
                   )
                 })}

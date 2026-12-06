@@ -224,6 +224,12 @@
         "images"
       ]
     },
+    "page_characteristics_viewer_enabled": {
+      "displayName": "Включить просмотрщик изображений характеристик",
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
     "page_materials": {
       "displayName": "Слайдер материалов страницы товара",
       "type": "component",

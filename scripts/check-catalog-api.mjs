@@ -207,6 +207,9 @@ if (products) {
     if ('bentoGallery' in product) {
       failures.push(`/api/catalog/products: ${product.slug || '(unknown)'} must not expose legacy bentoGallery`)
     }
+    if (typeof product.pageCharacteristicsViewerEnabled !== 'boolean') {
+      failures.push(`/api/catalog/products: ${product.slug || '(unknown)'} pageCharacteristicsViewerEnabled must be a boolean`)
+    }
     if (!Array.isArray(product.pageCharacteristicsMedia)) {
       failures.push(`/api/catalog/products: ${product.slug || '(unknown)'} pageCharacteristicsMedia must be an array`)
     }
@@ -302,6 +305,9 @@ if (listingProducts) {
       failures.push(
         `/api/catalog/products?view=listing: ${product.slug || '(unknown)'} gallery must have at most 1 item`,
       )
+    }
+    if (Object.hasOwn(product, 'pageCharacteristicsViewerEnabled')) {
+      failures.push(`/api/catalog/products?view=listing: ${product.slug || '(unknown)'} must omit the product page viewer setting`)
     }
     if (Object.hasOwn(product, 'strapiDocumentId') || Object.hasOwn(product, 'isActive')) {
       failures.push(`/api/catalog/products?view=listing: ${product.slug || '(unknown)'} must omit full-feed identity and activity fields`)

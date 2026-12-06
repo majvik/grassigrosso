@@ -1392,6 +1392,9 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     media: Schema.Attribute.Media<'images'>;
     name: Schema.Attribute.String & Schema.Attribute.Required;
     page_characteristics_media: Schema.Attribute.Media<'images', true>;
+    page_characteristics_viewer_enabled: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<false>;
     page_cover_desktop: Schema.Attribute.Media<'images' | 'files'>;
     page_cover_location: Schema.Attribute.Component<
       'catalog.product-cover-location',

@@ -253,6 +253,7 @@ module.exports = {
       } : null,
       pageDescription: String(row.page_description || '').trim(),
       pageCharacteristicsMedia,
+      pageCharacteristicsViewerEnabled: row.page_characteristics_viewer_enabled === true,
       pageMaterials,
       coverDescription: String(row.cover_description || '').replace(/\s+/g, ' ').trim(),
       layersCatalog: String(row.layers_catalog || '').trim(),

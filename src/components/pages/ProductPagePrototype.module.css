@@ -437,7 +437,7 @@
   object-position: center;
 }
 
-.characteristicsMediaButton {
+.characteristicsMediaItem {
   display: block;
   width: 100%;
   height: 100%;
@@ -448,6 +448,9 @@
   border: 0;
   border-radius: clamp(14px, 1.5vw, 24px);
   background: transparent;
+}
+
+.characteristicsMediaButton {
   cursor: pointer;
 }
 
@@ -456,9 +459,9 @@
   outline-offset: -3px;
 }
 
-.characteristicsMediaButton picture,
-.characteristicsMediaButton img,
-.characteristicsMediaButton video {
+.characteristicsMediaItem picture,
+.characteristicsMediaItem img,
+.characteristicsMediaItem video {
   border-radius: inherit;
 }
 

@@ -232,6 +232,10 @@ module.exports = {
         .filter(Boolean);
 
     const productRepo = strapi.db.query('api::product.product');
+    await productRepo.updateMany({
+      where: { page_characteristics_viewer_enabled: { $null: true } },
+      data: { page_characteristics_viewer_enabled: false },
+    });
     const products = await productRepo.findMany({
       populate: {
         firmness_option: true,
