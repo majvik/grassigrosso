@@ -33,6 +33,23 @@ try {
   const {cdp}=session
   await cdp.send('Network.enable')
   await cdp.send('Network.setBlockedURLs',{urls:['https://*','http://mc.yandex.*']})
+  // Read actual alpha from the shader's next rendered frame, not a CSS proxy.
+  await cdp.send('Page.addScriptToEvaluateOnNewDocument',{source:`(()=>{
+    const draw=WebGLRenderingContext.prototype.drawArrays;
+    WebGLRenderingContext.prototype.drawArrays=function(...args){
+      const result=draw.apply(this,args),probe=window.__glassProbe;
+      if(probe && this.canvas.matches('[data-product-cover-blur]')){
+        const gl=this,w=gl.drawingBufferWidth,h=gl.drawingBufferHeight;
+        const alpha=(x,y)=>{const a=new Uint8Array(4);gl.readPixels(Math.round(x*(w-1)),Math.round((1-y)*(h-1)),1,1,gl.RGBA,gl.UNSIGNED_BYTE,a);return a[3]/255};
+        const program=gl.getParameter(gl.CURRENT_PROGRAM);
+        const pointer=Array.from(gl.getUniform(program,gl.getUniformLocation(program,'u_pointer')));
+        window.__glassResult={pointer,near:alpha(probe.x,probe.y),far:alpha(1-probe.x,1-probe.y)};
+        delete window.__glassProbe;
+      }
+      return result;
+    };
+  })()`})
+
   for (const width of [320,390,768,1280,1900]) {
     await cdp.send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false})
     for (const [slug,expectedTitle] of [['balance','Balance'],['balance-comfort','Balance Comfort'],['aspect',bySlug.aspect.name]]) {
@@ -40,6 +57,7 @@ try {
       let ready=false
       for(let i=0;i<350 && !ready;i++){await delay(60);ready=await cdp.evaluate(`location.search===${JSON.stringify('?product='+slug)} && !!document.querySelector('[data-product-cover-image]')`).catch(()=>false)}
       assert(ready,slug+' React route did not mount')
+      await cdp.evaluate("window.scrollTo({top:0,behavior:'instant'})")
       const d=await cdp.evaluate(`(async()=>{
         await document.fonts.ready; await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
         const hero=document.querySelector('[data-product-cover-image]'), title=hero.querySelector('[data-product-cover-title]'), pin=hero.querySelector('[data-product-cover-location]'), text=title?.querySelector('text')
@@ -56,10 +74,28 @@ try {
         for(let i=0;i<100;i++){if(await cdp.evaluate("document.querySelector('[data-product-cover-blur]')?.dataset.coverFluidReady==='true'"))break;await delay(60)}
         assert(await cdp.evaluate("document.querySelector('[data-product-cover-blur]')?.dataset.coverFluidReady==='true'"),'WebGL field ready on desktop')
         assert.equal(d.effect.background,'rgba(0, 0, 0, 0)','no colour overlay')
-        const changed=await cdp.evaluate(`(async()=>{const p=document.querySelector('[data-product-cover-blur]'),a=p.dataset.fluidFrame;await new Promise(r=>setTimeout(r,350));return a!==p.dataset.fluidFrame})()`);assert(changed,'WebGL field must animate')
+        const changed=await cdp.evaluate(`(async()=>{const p=document.querySelector('[data-product-cover-blur]'),a=p.dataset.fluidFrame;for(let i=0;i<60&&a===p.dataset.fluidFrame;i++)await new Promise(r=>setTimeout(r,50));return a!==p.dataset.fluidFrame})()`);assert(changed,'WebGL field must animate')
         assert.equal(d.effect.pointer,'none','overlay must not block controls')
         assert(!d.effect.titleFilter.includes('blur('),'title must be sharp')
         assert.equal(d.effect.otherEffects,1,'effect only in hero')
+        // Move the real pointer to opposite quadrants. The blur must be
+        // centered there and not remain spread over the opposite quadrant.
+        await cdp.evaluate("document.querySelector('[data-product-cover-image]').scrollIntoView({block:'start',behavior:'instant'})")
+        for(const [x,y] of [[.22,.25],[.78,.65],[.50,.50]]){
+          const [l,t,r,b]=await cdp.evaluate("(()=>{const b=document.querySelector('[data-product-cover-image]').getBoundingClientRect();return [b.left,b.top,b.right,b.bottom]})()")
+          const hit=`!!document.elementFromPoint(${l+(r-l)*x},${t+(b-t)*y})?.closest('[data-product-cover-image]')`
+          for(let i=0;i<100 && !await cdp.evaluate(hit);i++)await delay(60)
+          assert(await cdp.evaluate(hit),'hero pointer target blocked')
+          await cdp.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:l+(r-l)*x,y:t+(b-t)*y})
+          await delay(140)
+          const measured=await cdp.evaluate(`(async()=>{window.__glassResult=null;window.__glassProbe={x:${x},y:${y}};for(let i=0;i<60&&!window.__glassResult;i++)await new Promise(r=>setTimeout(r,25));return window.__glassResult})()`)
+          assert(measured,'shader frame was not sampled')
+          assert(Math.abs(measured.pointer[0]-x)<.015 && Math.abs(measured.pointer[1]-(1-y))<.015,`cursor not followed at ${x},${y}: ${JSON.stringify(measured)}`)
+          assert(measured.near>.30,`glass must be visible at cursor ${JSON.stringify(measured)}`)
+          if(x!==.5)assert(measured.far<.12,`opposite quadrant must remain sharp ${JSON.stringify(measured)}`)
+          console.log('glass pointer',width,x,y,JSON.stringify(measured))
+        }
+
       } else {
         assert.equal(d.effect.present,false,'false or missing switch must not blur')
         assert(!d.effect.photoFilter.includes('blur('),'unselected image must remain sharp')

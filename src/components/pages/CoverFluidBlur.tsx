@@ -26,16 +26,19 @@ float fbm(vec2 p){return .57*noise(p)+.29*noise(p*2.07+3.1)+.14*noise(p*4.13-2.7
 void main(){
   vec2 p=vec2(v_uv.x*u_aspect,v_uv.y), m=vec2(u_pointer.x*u_aspect,u_pointer.y);
   float t=u_time*.16;
-  vec2 mouseShift=(u_pointer-.5)*vec2(.65,.48);
-  vec2 q=p*1.35+mouseShift+vec2(t*.31,-t*.19);
+  // The entire fluid field lives in cursor-relative coordinates. Its soft
+  // boundary can deform, but its centre follows the cursor every frame.
+  vec2 local=p-m;
+  vec2 q=local*1.35+vec2(t*.31,-t*.19);
   vec2 flow=vec2(fbm(q+vec2(0.,t*.38)),fbm(q+vec2(4.7,-t*.26)))-.5;
-  float near=exp(-dot(p-m,p-m)*2.1);
-  vec2 warp=p+(flow*1.15)+(p-m)*near*.18+mouseShift;
+  vec2 warp=local+flow*.52;
   float n=fbm(warp*1.65+vec2(t*.43,-t*.27));
   float swell=.5+.5*sin(warp.x*3.05+warp.y*3.6+flow.x*5.2+t);
-  float field=smoothstep(.20,.78,mix(n,swell,.43));
-  // More coverage, less intensity. The continuous opacity and radius are driven
-  // by the same fluid field; this is not a discrete travelling blur rectangle.
+  float fluid=smoothstep(.20,.78,mix(n,swell,.43));
+  float distanceToCursor=length(local/vec2(1.05,.68)+flow*.18);
+  float envelope=1.-smoothstep(.20,1.,distanceToCursor);
+  float field=envelope*mix(.56,1.,fluid);
+  // Broad, soft, colourless glass while the distant photo remains sharp.
   float radius=1.5+5.8*field;
   vec2 uv=v_uv*u_uvScale+u_uvOffset+flow*u_pixel*field*2.2;
   vec2 s=u_pixel*radius;
@@ -88,7 +91,7 @@ export function CoverFluidBlur() {
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.clearColor(0,0,0,0)
     const reduce=window.matchMedia('(prefers-reduced-motion: reduce)')
-    const target={x:.5,y:.5}, current={x:.5,y:.5}
+    const current={x:.5,y:.5}
     let source='',imageW=0,imageH=0,raf=0,visible=true,last=0,time=0,frame=0,lost=false
     const upload=()=>{
       if(!photo.complete||!photo.naturalWidth||!photo.currentSrc||lost)return false
@@ -117,20 +120,19 @@ export function CoverFluidBlur() {
     const tick=(now:number)=>{
       raf=0;if(!visible||document.hidden||lost||reduce.matches){last=0;return}
       if(!last||now-last>=1000/30){const dt=last?Math.min((now-last)/1000,.1):0;last=now;time+=dt
-        const step=1-Math.exp(-dt*3.3);current.x+=(target.x-current.x)*step;current.y+=(target.y-current.y)*step;paint()}
+        paint()}
       raf=requestAnimationFrame(tick)
     }
     const sync=()=>{if(reduce.matches){if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;paint()}
       else if(visible&&!document.hidden&&!lost&&!raf)raf=requestAnimationFrame(tick)}
-    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;const b=host.getBoundingClientRect();target.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));target.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
-    const reset=()=>{target.x=target.y=.5}
+    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
     const onLoad=()=>{source='';paint();sync()}
     const onLost=(e:Event)=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);raf=0;delete view.dataset.coverFluidReady}
     const observer=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{rootMargin:'100px'});observer.observe(host)
     const resize=new ResizeObserver(()=>{paint();sync()});resize.observe(host)
-    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true});host.addEventListener('pointerleave',reset)
+    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true});host.addEventListener('pointerenter',pointer,{passive:true})
     view.addEventListener('webglcontextlost',onLost);reduce.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);paint();sync()
-    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer);host.removeEventListener('pointerleave',reset);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
+    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer);host.removeEventListener('pointerenter',pointer);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
   }, [desktop])
   if(!desktop)return null
   return <canvas ref={canvas} className={styles.coverBlurVeil} data-product-cover-blur aria-hidden="true" />
