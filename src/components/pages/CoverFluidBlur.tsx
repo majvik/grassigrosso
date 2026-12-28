@@ -92,7 +92,8 @@ export function CoverFluidBlur() {
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.clearColor(0,0,0,0)
     const reduce=window.matchMedia('(prefers-reduced-motion: reduce)')
     const current={x:.5,y:.5}
-    let hovering=false
+    const pointerHoldMs=1200
+    let holdUntil=0
     let source='',imageW=0,imageH=0,raf=0,visible=true,last=0,time=0,frame=0,lost=false
     const upload=()=>{
       if(!photo.complete||!photo.naturalWidth||!photo.currentSrc||lost)return false
@@ -121,9 +122,9 @@ export function CoverFluidBlur() {
     const tick=(now:number)=>{
       raf=0;if(!visible||document.hidden||lost||reduce.matches){last=0;return}
       if(!last||now-last>=1000/30){const dt=last?Math.min((now-last)/1000,.1):0;last=now;time+=dt
-        if(!hovering){
-          // Slow autonomous travel when idle, with a continuous transition
-          // from the last pointer position instead of a snap to centre.
+        if(now>=holdUntil){
+          // Slow autonomous travel even when a stationary mouse is over
+          // the hero; release continuously from the last captured position.
           const step=1-Math.exp(-dt*.85)
           current.x+=(.5+.24*Math.cos(time*.17)-current.x)*step
           current.y+=(.5+.18*Math.sin(time*.23)-current.y)*step
@@ -131,10 +132,10 @@ export function CoverFluidBlur() {
         paint()}
       raf=requestAnimationFrame(tick)
     }
-    const sync=()=>{if(reduce.matches){if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;paint()}
+    const sync=()=>{if(reduce.matches){if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;holdUntil=0;paint()}
       else if(visible&&!document.hidden&&!lost&&!raf)raf=requestAnimationFrame(tick)}
-    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;hovering=true;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
-    const leave=()=>{hovering=false}
+    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;holdUntil=performance.now()+pointerHoldMs;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
+    const leave=()=>{holdUntil=0}
     const onLoad=()=>{source='';paint();sync()}
     const onLost=(e:Event)=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);raf=0;delete view.dataset.coverFluidReady}
     const observer=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{rootMargin:'100px'});observer.observe(host)
