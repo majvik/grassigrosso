@@ -95,6 +95,19 @@ try {
           if(x!==.5)assert(measured.far<.12,`opposite quadrant must remain sharp ${JSON.stringify(measured)}`)
           console.log('glass pointer',width,x,y,JSON.stringify(measured))
         }
+        // Leave the hero: the centre should drift continuously, not freeze or jump.
+        const end=await cdp.evaluate("document.querySelector('[data-product-cover-image]').getBoundingClientRect().bottom")
+        assert(end<896,'test needs an outside pointer position')
+        await cdp.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:width/2,y:Math.ceil(end)+2})
+        const sample=()=>cdp.evaluate(`(async()=>{window.__glassResult=null;window.__glassProbe={x:.5,y:.5};for(let i=0;i<60&&!window.__glassResult;i++)await new Promise(r=>setTimeout(r,25));return window.__glassResult?.pointer})()`)
+        const initial=await sample()
+        await delay(1100)
+        const drifted=await sample()
+        assert(initial && drifted,'idle field frames did not render')
+        const travel=Math.hypot(initial[0]-drifted[0],initial[1]-drifted[1])
+        assert(travel>.018 && travel<.25,`idle glass must drift smoothly, distance=${travel}`)
+        console.log('glass idle drift',width,travel)
+
 
       } else {
         assert.equal(d.effect.present,false,'false or missing switch must not blur')

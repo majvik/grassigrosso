@@ -92,6 +92,7 @@ export function CoverFluidBlur() {
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.clearColor(0,0,0,0)
     const reduce=window.matchMedia('(prefers-reduced-motion: reduce)')
     const current={x:.5,y:.5}
+    let hovering=false
     let source='',imageW=0,imageH=0,raf=0,visible=true,last=0,time=0,frame=0,lost=false
     const upload=()=>{
       if(!photo.complete||!photo.naturalWidth||!photo.currentSrc||lost)return false
@@ -120,19 +121,27 @@ export function CoverFluidBlur() {
     const tick=(now:number)=>{
       raf=0;if(!visible||document.hidden||lost||reduce.matches){last=0;return}
       if(!last||now-last>=1000/30){const dt=last?Math.min((now-last)/1000,.1):0;last=now;time+=dt
+        if(!hovering){
+          // Slow autonomous travel when idle, with a continuous transition
+          // from the last pointer position instead of a snap to centre.
+          const step=1-Math.exp(-dt*.85)
+          current.x+=(.5+.24*Math.cos(time*.17)-current.x)*step
+          current.y+=(.5+.18*Math.sin(time*.23)-current.y)*step
+        }
         paint()}
       raf=requestAnimationFrame(tick)
     }
     const sync=()=>{if(reduce.matches){if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;paint()}
       else if(visible&&!document.hidden&&!lost&&!raf)raf=requestAnimationFrame(tick)}
-    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
+    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;hovering=true;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
+    const leave=()=>{hovering=false}
     const onLoad=()=>{source='';paint();sync()}
     const onLost=(e:Event)=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);raf=0;delete view.dataset.coverFluidReady}
     const observer=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{rootMargin:'100px'});observer.observe(host)
     const resize=new ResizeObserver(()=>{paint();sync()});resize.observe(host)
-    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true});host.addEventListener('pointerenter',pointer,{passive:true})
+    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true});host.addEventListener('pointerenter',pointer,{passive:true});host.addEventListener('pointerleave',leave)
     view.addEventListener('webglcontextlost',onLost);reduce.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);paint();sync()
-    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer);host.removeEventListener('pointerenter',pointer);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
+    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer);host.removeEventListener('pointerenter',pointer);host.removeEventListener('pointerleave',leave);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
   }, [desktop])
   if(!desktop)return null
   return <canvas ref={canvas} className={styles.coverBlurVeil} data-product-cover-blur aria-hidden="true" />
