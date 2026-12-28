@@ -55,6 +55,13 @@ medusa-commerce/node_modules/
 # Local-only helper docs
 LOCAL_DOWNLOAD_LINKS.md
 
+# Private operational notes, handoffs and plans are local only.
+# Keep versioned source data/contracts consumed by scripts available.
+/docs/*
+!/docs/catalog-import/
+!/docs/commerce/
+!/docs/pages-cms/
+
 # Local client document analysis
 /client-documents/
 

@@ -1,0 +1,3860 @@
+{
+  "version": 1,
+  "models": {
+    "e996765ef581e4325c47a8fe": {
+      "slug": "balance",
+      "cover": {
+        "path": "assets/balance/balance-hero-r03.png",
+        "sha256": "95bf2eacf83159039ff0eefb3f21fde4a59da9021aa24a7e267deb25f24d7f48",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/balance/balance-gallery-01-corner.webp",
+          "sha256": "bf779b4818061ff97797a962a16b7fcb1b5c4108a97c126453921ee3fbe89f8c",
+          "focus": 68,
+          "type": "corner"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/balance/balance-ref-03.webp",
+          "sha256": "54d993c891300a30a684313cf8b3a3dae9e2058623a9feda1004d22b01205eb3",
+          "titleDigest": "87cd14853c68679ba158239aeb9e56fe71e618fe9f378a36fbc6498c00c218c1",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-04.webp",
+          "sha256": "4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
+          "titleDigest": "d53e3cd045461aa7fe3c7115a84d6e18e114be3e80eb4cae591b5d83a88b9042",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-05.webp",
+          "sha256": "a6078ce234c8a8553e49cb52e6c82bac5b6a59cc338e1974454f4ef182eb2e18",
+          "titleDigest": "e191d082c1f4ad4de40f97185cde5164f3e1694ff7bf46dad5391d794993b1c6",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-06.webp",
+          "sha256": "e7c880339ab4625350d74c1664b0ab1b80da1390f563023fd71adf57b4aaf50d",
+          "titleDigest": "20ea7b17a8070491ee45f1fc223ec94d96fcfbe447d64e466da19f718993baf2",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/balance/balance-ref-07.webp",
+          "sha256": "d28df94957ad87c174d38e64d282a555734798a881ad15ce01bec5e9720f71a7",
+          "titleDigest": "2572ebcdb3d2c106c3726eaa571b597e53c106ca269adcbb7223a18aa81996d6",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-08.webp",
+          "sha256": "58a03190234ebfb65a61efe2c2e1dab0182deafd53cf4674df5cbcfb6660c3d8",
+          "titleDigest": "addacf614a2f6ac330acf35d8d4df8ae057885d91cb63a69e9669a55fd55b27c",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-09.webp",
+          "sha256": "69f058a7f858f42bc3ff00cfaa0a05ab1eae7e00d79724a995479364b03d2dd8",
+          "titleDigest": "8869da68c5111bc1b6a829a598e3b438209c97400c79c68ae02493c2f47292ce",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance/balance-ref-10.webp",
+          "sha256": "b96bc5c79ed2e237f5ec64d4d311d7988323d4b9b717ad9e102cdecef603c599",
+          "titleDigest": "fe00ffa1f92e4da7cd0b6ed366a0cd3f3a1ed40088108a78b11f2b74ed5baebf",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-jacquard.webp",
+          "sha256": "a86de49d9dc8fdf6d1b596296a35618da596ff36bf54420e8ab83b45c370cc4d",
+          "id": "jacquard",
+          "textDigest": "adb9157da885b7b06da2e8804891f1887dbb1fb889e1b60dfddec94220330aef"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "9fd9324442f67377a52edf37c828cb508aa9d6a55b862e818d41f0a9835b0f89",
+        "titleDigest": "6b3bc35a054f637e3d76ae2af266eda4385e851b0529828dccc93f4dcb8ebc44"
+      }
+    },
+    "a32158f17c3e82c26f99f925": {
+      "slug": "bliss",
+      "cover": {
+        "path": "assets/bliss/bliss-hero-r03.png",
+        "sha256": "3675bc329007d68122d5e4752477f262b7070303c9702498420ab1a695496420",
+        "focus": 42,
+        "dimensions": [
+          1664,
+          936
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/bliss/bliss-label-r03.png",
+          "sha256": "13e98f82d3e2a6de46c7109ad6c78da3be09609894d1b67a1bd41389a43f3994"
+        }
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-03.webp",
+          "sha256": "8d24f9f571285ec8f9e077983c0edb1015ff457987ff586a12b52bf48dda7b23",
+          "titleDigest": "9046838a4ceadd57d05c6e560510843406594e3a028663ec95f97e8040ba8ec4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-04.webp",
+          "sha256": "4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
+          "titleDigest": "1e1df9603f1e1f1ab4841ec983ea6840d3f15bfec35c56e2847919c280a7325a",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-05.webp",
+          "sha256": "cf20b0e3f6e544b7fc6a5c0acf7eb8fbdc6a5ed9c2a91e1c627c2c4fd54449f8",
+          "titleDigest": "20654d487957e2da4a3cbc28a6614f59f23cc517343f8f432b6401b8b581a412",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-06.webp",
+          "sha256": "09b762a2bde22c621843aed0e6cbc7cbfdd6c19ffabca98d66197c547169bbae",
+          "titleDigest": "09978b128970e58a0c4b863e26fff963e0a7a6e01ce50da88de735ce3178bf72",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-07.webp",
+          "sha256": "4d53d64ee905e4a17b681a8cbedf31080efea213f911499f84a47b5e2ef262f2",
+          "titleDigest": "3455dbc758d0e68cae9a052b2857c0ac5e90b0a97583146294246756b63e68f6",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-08.webp",
+          "sha256": "114355070d6d320a30ed48b0f4f411fa932019ff02851f76d8584b7ab8201673",
+          "titleDigest": "b7e5bad6f34af1bfd56a2ba22b248bd825f80c12318cf805c5c50ae50090288a",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-09.webp",
+          "sha256": "037b19f3149cac9a9cb8a0f475a5f07165de359412ba98318d09a3523326c34e",
+          "titleDigest": "ec2be7075022c1b9d091a28bd6c3fdde3b282b15f3d9470db6846b6be23b88f4",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/bliss/bliss-ref-10.webp",
+          "sha256": "dfef066c4460cc67ffdc01cf652a7eef23defff06afe036c60cb9b4d462b6fc1",
+          "titleDigest": "17902599e2da64a9fc841205b9d9f866c1ef98914471abb3f07990ae5e728a0a",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-jacquard.webp",
+          "sha256": "a86de49d9dc8fdf6d1b596296a35618da596ff36bf54420e8ab83b45c370cc4d",
+          "id": "jacquard",
+          "textDigest": "adb9157da885b7b06da2e8804891f1887dbb1fb889e1b60dfddec94220330aef"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "1c6474d23378664c56d868b2f4c731272aa4c5caed5e6a854a572cfca3e90276",
+        "titleDigest": "18972085c9231ae8564c83c3db41e85082945c2678c71d037f6b2a0654878711"
+      }
+    },
+    "idwi3r5dfmnh7b8druhzvzgy": {
+      "slug": "orient",
+      "cover": {
+        "path": "assets/orient/orient-hero-r03.png",
+        "sha256": "469de5480838d084b29329983529bfcb35084913e68ee2d69553a6bf13a86179",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/orient/orient-ref-03.webp",
+          "sha256": "4f790a2c02bb1a628e4eed8270fac6da17d72ae3ab1d0965f31dd7c93b488465",
+          "titleDigest": "022f38d1a44f49501c1ad5ebba9390a931d66a1f6d3500b05d93fdb34dbea46c",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-04.webp",
+          "sha256": "4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
+          "titleDigest": "1d7ff372de8d5d5a29911d6384f8bad8e267b6cf15d77b0838345ba31d9d5e70",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-05.webp",
+          "sha256": "30d3b85acab8c56bf61cde017c78a82ddde9523e935ec97c47c180186b300ffd",
+          "titleDigest": "c7d00915365b5f19209fee3cd1e35a8051d3b74db0f7f38185ff05f422a8c670",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-06.webp",
+          "sha256": "99384434f529e549ae173cfe02e8b40eb8ca62590d4f6f8f5a84fc7f14702ec2",
+          "titleDigest": "68fac6a2827c83c73d808b84d5eb5fcd7df34e40bcaf8951cb4bdf739756a562",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/orient/orient-ref-07.webp",
+          "sha256": "d3f9ed759e11b2a4a55b5b0a9646e4ecb3224e6a2e655f245e43ec620cb8fd1f",
+          "titleDigest": "29e493b44ea4f2e6a2d6266530aaa4d64b7644e3c1c18cd7541ce6c8bb409b30",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-08.webp",
+          "sha256": "77fa673a6afa54f104a8647bdae4b099c46894b655b416e3fd73b57554937534",
+          "titleDigest": "f257258f35b9c2b56728f6ed6b53dc192c68bd919354d76cb8f2036614f00d14",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-09.webp",
+          "sha256": "0a57546060cafcf33f4223091b072e2fd984eb572176be55cd6acc67af392763",
+          "titleDigest": "781c6b9be3bbe4ff74ce2e9021c18209a3e57aa2ecdfcaa4a947739991ec2750",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient/orient-ref-10.webp",
+          "sha256": "7df3b7466771bfa8b7d8626e2eaf23d1535ab2322c5f70c11cd59eff714d5f2e",
+          "titleDigest": "f81f77c1beba0b5636d80c5eecf4dee79d8b61f1327eccb07f8b53de0f2d344a",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "sha256": "953ff0899708b28cde1cc1edc69e9a0f401e5f880c059ef1a5afa207e0207a0d",
+          "id": "flexi",
+          "textDigest": "a3331ed2fd8dfe697b1a7e1a4d70dfe9044a019276f6c8c19c5534fed996614f"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-thermal.webp",
+          "sha256": "056148456437151dad569b9fdb2430ce59600ae568eb0bc1413d597cdeaf9a85",
+          "id": "thermal-felt",
+          "textDigest": "59668c798deaa8c16ae497ae8fc7dc5a26cce1f127d16a56968cbbc5a185a0c7"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-jacquard.webp",
+          "sha256": "a86de49d9dc8fdf6d1b596296a35618da596ff36bf54420e8ab83b45c370cc4d",
+          "id": "jacquard",
+          "textDigest": "adb9157da885b7b06da2e8804891f1887dbb1fb889e1b60dfddec94220330aef"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "6b1305a9b42d0b63b2d7196d27b552ca1ba635803f17cce20fa262dd7cdc7c43",
+        "titleDigest": "8e1b9e2f1982290ba28ac4673664c5b403807498120c253fb8e21e0265d780a1"
+      }
+    },
+    "z8vbe3etuspz9hbev61r0muq": {
+      "slug": "orient-plus",
+      "cover": {
+        "path": "assets/orient-plus/orient-plus-hero-r02.png",
+        "sha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19",
+        "focus": 42,
+        "dimensions": [
+          1664,
+          936
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-03.webp",
+          "sha256": "e96cabfdf3811e7650209bbc4f0e11a1e60985a41d50cd9ac06ee2895aebdb65",
+          "titleDigest": "716de923801547dccaeb3fafa4a5a9253be09fbba2ab5dadf9b3569874aef38b",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-04.webp",
+          "sha256": "4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
+          "titleDigest": "28abb280a6663cc1d07b6cabd8d53e759af39e80b7a17c89a4dfa942e686f063",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-05.webp",
+          "sha256": "f4b10814fe86ce59c63ce9e0316bfa86f47e4cb992649a32fe3c07a17779e084",
+          "titleDigest": "ce4fc87baeba6d81d0b3eff42d8c7f94a1b0f6f6e41d4a948287e62abf09635c",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-06.webp",
+          "sha256": "22f9cdb69b8eae841ca59d2b0e4d09e7b374b76ccef4a86bfe7c2cb02edfdf8d",
+          "titleDigest": "eadb790c4fb75e69181c52e86817247585d39a60204a439ddee430e7fe988bd5",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-07.webp",
+          "sha256": "196ed07c93e586a0b91a552e156de3c94453ca17aa11348b3a72eb8069b44d06",
+          "titleDigest": "267906b052490b1ec2a5888050faff537f6a7f2c05ef24514d0e47e04c1628aa",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-08.webp",
+          "sha256": "55db8bfb4473b01415d3e7516a18633475168bee9a92470ec7174c1a69ec5782",
+          "titleDigest": "ba7f0a74e0691c706c5857fbf03b3c08632e0dd655dcc71dcf25563bdb050ff5",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-09.webp",
+          "sha256": "b31258936910301e7647712f44a2f07048fa1bbbe309206f33d44f019a979a18",
+          "titleDigest": "0f132f3519c16d9e6e1c8ee5d841f6f6011c961f693ea7b5701276330ad4dc0f",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/orient-plus/orient-plus-ref-10.webp",
+          "sha256": "8488e9135450ba6d17133a3653885d3d5d80f80c07310f8a95bee8c4579a8b3f",
+          "titleDigest": "83c14c89150a769f141f6e817ba52395ad43bb52bed33007b0fcabf0abb336ef",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "sha256": "953ff0899708b28cde1cc1edc69e9a0f401e5f880c059ef1a5afa207e0207a0d",
+          "id": "flexi",
+          "textDigest": "a3331ed2fd8dfe697b1a7e1a4d70dfe9044a019276f6c8c19c5534fed996614f"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-thermal.webp",
+          "sha256": "056148456437151dad569b9fdb2430ce59600ae568eb0bc1413d597cdeaf9a85",
+          "id": "thermal-felt",
+          "textDigest": "59668c798deaa8c16ae497ae8fc7dc5a26cce1f127d16a56968cbbc5a185a0c7"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-jacquard.webp",
+          "sha256": "a86de49d9dc8fdf6d1b596296a35618da596ff36bf54420e8ab83b45c370cc4d",
+          "id": "jacquard",
+          "textDigest": "adb9157da885b7b06da2e8804891f1887dbb1fb889e1b60dfddec94220330aef"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "90cc104e9ba0049bd6815e0486fefcb67150a3ac0a56aeb0c64149396cbdeea2",
+        "titleDigest": "95cbef8448787108dd23a5fbfd252b760cd8ff136333aee7c628bd29bc7d7d78"
+      }
+    },
+    "7f610421c5c90d1f309cdefa": {
+      "slug": "balance-comfort",
+      "cover": {
+        "path": "assets/balance-comfort/balance-comfort-hero-r03.png",
+        "sha256": "c9de285297b50deb8c88f739b1a73810eaf5e3ae8c2c22154c8014fe8e091680",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/balance-comfort/balance-comfort-gallery-01-corner.webp",
+          "sha256": "f4bbd6907d3d739e3be4a6d4845296aa340b20248ed70f7d9c0c7e95b52eeb26",
+          "focus": 65,
+          "type": "corner"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-02.webp",
+          "sha256": "147791add3482922ab36e10db4a9f05893529131ebfb47bc3f39a877b2c78931",
+          "titleDigest": "a62d611cd6a2b4e1f401d9b73a41b90496fd708848e9ba5a6a306b60e148187e",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-01.webp",
+          "sha256": "1b5262df2a33d7060348960689e14fd66b29df439455f368d0da1268327c33d8",
+          "titleDigest": "1d506f9fe61714751bffac77f77528ee1498fec02112e59a181cc3910a25026a",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-03.webp",
+          "sha256": "2f7d32eff30f9d66230690d91157cce7e0b0fe72478b8996ffa46880984e00d4",
+          "titleDigest": "938304d36fb3c60f92691cd9dee4aa75799f934961113c028d08d54c9e3df5a8",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-04.webp",
+          "sha256": "113cac9cbfeeab477dfe92b0666279b45ef58e36af22c772e05028fa41c62850",
+          "titleDigest": "f8f207492f32f206488e9a262e60ddbc0279aaa3abdc7430be3ffa65853a5b75",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-05.webp",
+          "sha256": "133123fc79b6882564f8503dc7a453c3080917a81d26248b301276974eaafe3d",
+          "titleDigest": "771d06c8f3f6227a10ced2789f341f3a670e2d8f911a818df812737294eba253",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-06.webp",
+          "sha256": "f9e550e7e7f132098e936a52d64c6ed11dae66aa5aee1a161f4289c2f5719a5b",
+          "titleDigest": "fba07eb91c272fdd3d8f58b5be7d052588577dd1fc16cb62c2ec862674ec8a11",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/balance-comfort/balance-comfort-ref-07.webp",
+          "sha256": "2370bb60c18bc63d35ac765201a6804b7e08e0b2eb7582276e49e1de68eb2665",
+          "titleDigest": "3c16f36c6ba9409e521d9f1d08794b32fec5b0b1c30330eb7bae8927f0fe39f9",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "sha256": "953ff0899708b28cde1cc1edc69e9a0f401e5f880c059ef1a5afa207e0207a0d",
+          "id": "flexi",
+          "textDigest": "a3331ed2fd8dfe697b1a7e1a4d70dfe9044a019276f6c8c19c5534fed996614f"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "e738a48d743db5722f19fcf8d5d8d5973ae4a3f9b790593ccd1654858c5f13bc",
+        "titleDigest": "bb6bbc07f12cdd5ba67e42526436e88ea9d58fe397c9750719a5253e83637321"
+      }
+    },
+    "nr6dz83tzwo7seolygjacfap": {
+      "slug": "grand",
+      "cover": {
+        "path": "assets/grand/grand-hero-r04.png",
+        "sha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0",
+        "focus": 42,
+        "dimensions": [
+          2240,
+          1260
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/grand/grand-gallery-03-medium.png",
+          "sha256": "183d2a88831e6ff26f6de246589ae28dd65d3c8e0a2575d2ba74c8d42882d9a8",
+          "focus": 50,
+          "type": "medium"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/grand/grand-ref-03.webp",
+          "sha256": "bac6741fb1c7e21b705fe4f936bb414319663c34c9ef4a51a8fdea2f97a9262b",
+          "titleDigest": "d770941f651f9f73193f23024ec0fef56d163b63df9cedf41f998099ad140764",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-04.webp",
+          "sha256": "8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
+          "titleDigest": "a0c55c73c7ac1cd0e8ea099501bbc8800bacb27e60e53b497ccc3adb65789827",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-05.webp",
+          "sha256": "01a44d37186a89c365e055c05250d50eb03c666a90135513e15b08618deac633",
+          "titleDigest": "4772ecdfeb00e0534800c56d40219cc0ab2c9809f55123569a0a754cf3d60204",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-06.webp",
+          "sha256": "b13391cef5ed5342cdb59044136ce5946e92c8874682cdd70da6257ac3f27dd6",
+          "titleDigest": "5459ba30e20f0b1ad6f39246df74049c5e22ecd319be101e6e9ca9ef2a633465",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/grand/grand-ref-07.webp",
+          "sha256": "6e9f31230a2c8b4b4775cb2dbb27e060a5c0d28b49b0938ab4e5412e56f76aa5",
+          "titleDigest": "1a67103e4c2c7d2e904c426eaa3b43e619239352efc53fa07f0df43abf9b0e62",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-08.webp",
+          "sha256": "759b2c335803255a81e069beed85797de518bc79cac719ef6a8781b11e04c358",
+          "titleDigest": "07e20f639fca7c55921cd404e4a4e96feb8c729dc786c815295805788ab6e7ec",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-09.webp",
+          "sha256": "a70a574329e9fe5a167b0cbe80f881c5e8a89b1171c1b10c4721fcdc9b61c4dd",
+          "titleDigest": "9a02b2b510c70cac54af5a4840391da4dbb07ae16c6da4a13d923d420b353d6f",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/grand/grand-ref-10.webp",
+          "sha256": "b33ab8dfd66f39f31316464c7ada87cdaf3d1202962204001605e430369aefa5",
+          "titleDigest": "57dc3bb5d343987ac70f487194e7c8fa332ebee34ce0b2c03823f1dbcd0a1a0d",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-material-elax.webp",
+          "sha256": "a878cf2c9af1cfa4aa8159583efd0d20974926519bc75239988f3f131b7b1ffb",
+          "id": "elax",
+          "textDigest": "9917c239837b7190e20492817f9d75d0b3930d90be3404adaa7cd1951e4c691c"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "sha256": "d7170d3ab5b3eb8fed1652dd6e90fbcef35c0a592725001065208f7e25902b75",
+          "id": "flexi",
+          "textDigest": "e0322851c923515520529c771a22d9f6327dc91fa970f3b829588c370c7fbcdb"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "01c98a451f395c874dbd1262723bb845cc3e00cdd19c15e2cc157217ce0eb94a",
+        "titleDigest": "1716d7296c5883652acd7f2113d335094ee274b92a8f5b0a59e093140ca1f8a9"
+      }
+    },
+    "eccdrbwq43uwlx384oidf2bl": {
+      "slug": "ortofoam-standard",
+      "cover": {
+        "path": "assets/ortofoam-standard/ortofoam-standard-hero-r01.png",
+        "sha256": "8c3b99906374d066723587dfaed30981de42cb07f4b1ef4fa269c44bcace5b92",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/orto-foam-16/orto-foam-16-wide-r02.png",
+          "sha256": "e3e4ffe7a5cb9d22347bdc2b45e8db091506b30f686eb9ccb7fbf1f5d5c47149",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/ortofoam-standard/ortofoam-standard-ref-01.webp",
+          "sha256": "d1fa8228609d84e9b8943c7521d00037cdee197a229436b254e14d34f4de6678",
+          "titleDigest": "791b912fed5438910fbc7531011cd325e08055a8a81456625346c9e62394c905",
+          "dimensions": [
+            1034,
+            1034
+          ]
+        }
+      ],
+      "cutaways": [],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "sha256": "d7170d3ab5b3eb8fed1652dd6e90fbcef35c0a592725001065208f7e25902b75",
+          "id": "flexi",
+          "textDigest": "e0322851c923515520529c771a22d9f6327dc91fa970f3b829588c370c7fbcdb"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "99e786ed7f3c5cf0cf92fea9d2c17ab03281a78f2648ac071cb73659aa58cc3a",
+        "titleDigest": "ea7e7f18294e2af4a640556aa30b4edd2d381ed616ab3a25b3524d6e49f0c81a"
+      }
+    },
+    "fni720x5u2s9393dwc2p6ok6": {
+      "slug": "ortofoam-plus",
+      "cover": {
+        "path": "assets/ortofoam-plus/ortofoam-plus-hero-r02.png",
+        "sha256": "e37a1ef20cae6071011fabfb18b687e31e6b4669532df80d4849e0246138b07f",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/ortofoam-plus/ortofoam-plus-label-r01.png",
+          "sha256": "db0a5f60e820b8cd3fe6fa0f35d7274d15ad77ee7b0f08e0ff54ac08cec8d97c"
+        }
+      },
+      "interiors": [
+        {
+          "path": "assets/ortofoam-plus/ortofoam-plus-gallery-02-wide.webp",
+          "sha256": "77c42ea646db9e9e7ac0ec8f8511cca020a01a67756505a72c735af5b048e4a7",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/ortofoam-plus/ortofoam-plus-ref-01.webp",
+          "sha256": "d8982766fe987148536684599aca9dd516d3dcd47f79f3379f2cec851cd407c5",
+          "titleDigest": "6baba6e240b6094f812881a2f284d96eace2d4561bd584a0958155591788cfa0",
+          "dimensions": [
+            1034,
+            1034
+          ]
+        }
+      ],
+      "cutaways": [],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "sha256": "d7170d3ab5b3eb8fed1652dd6e90fbcef35c0a592725001065208f7e25902b75",
+          "id": "flexi",
+          "textDigest": "e0322851c923515520529c771a22d9f6327dc91fa970f3b829588c370c7fbcdb"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "3ce92400bf09c318f89d88b0a229efdd8760ade126bd25c0edd8fa886b3b71d5",
+        "titleDigest": "f110e1754d95c66c3c438d0983ddc8fc8631a3deb0501f7788933939090ab7bf"
+      }
+    },
+    "gwp2ztuz21c0dmush31jkvjl": {
+      "slug": "sky-foam",
+      "cover": {
+        "path": "assets/sky-foam/sky-foam-hero-r01.png",
+        "sha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-02.webp",
+          "sha256": "1338574b9ccc7fa866e6f2d999de5ebfa683d42452bbc46420d070e6c4dd7958",
+          "titleDigest": "dc7d250f53f5ce8262ef85a402b5554bc7064c52bfe4923f3edda0faf795cdbd",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-01.webp",
+          "sha256": "2227262bf31d6cd2cf4a27f85a5d1bcb2d762cd22b43d3e7e16e43a3257226f3",
+          "titleDigest": "3ae21a09600752969fdecef3657e2adac01e528550b4f508989c3fda67c786bb",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-03.webp",
+          "sha256": "1e5910bd0f8f662e5e1744d4b307f21b09c53217e9f8fdcbe9e53897b1dd22af",
+          "titleDigest": "776e53122f686390007d9d518db9f56213e9cb5bdb5dedcab7a8cc2a7828a163",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-04.webp",
+          "sha256": "b970ae15632e0daa4852236364627a184cc8ce2c391510879ea1396d589fb468",
+          "titleDigest": "7ee3b655b728e752ddb74a6f8cb5f0bb5ad9223418bfdc32251cc8ca322058b1",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-05.webp",
+          "sha256": "c03afc8635e5cac8ad60b0e4e39fc1eb6869a2802896bb9f600df67ebdc8f2ae",
+          "titleDigest": "b295281fe86a344897be5e42f2a080208d1f5b3537eeecfd9d0cb6e69a3aa4b9",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-06.webp",
+          "sha256": "fa171a2d778f267e7948b4bf55e6162936144e149a44f5c9a33501a633298278",
+          "titleDigest": "09513e3665f20fa09d8a0a5a34d3662994df1cdd07cdd147f1965f5ba286451c",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/sky-foam/sky-foam-ref-07.webp",
+          "sha256": "e46acf74b4137e2d36f1eb8934c85350dcb3e9f247e752a23f72e9cd933bb24b",
+          "titleDigest": "d8f4ef5c834db41ee8c7b7b057a850fa3b09ebe26a4ecf2dc491e98f9c33c35a",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "sha256": "b10718b70a50fc5d711229253ef895e363524e45fca00729733682014b56501b",
+          "id": "memory",
+          "textDigest": "face8cfe7fb736278d5f65a28b3c0ebcc83395bc43a5269047637df022edce37"
+        },
+        {
+          "path": "materials-r01/assets/grassi-orto-medium-violet-338.webp",
+          "sha256": "b3e60e10f1cd0e6a9e1a539c8d6922f3e7a85f6472b2d1e226a406fc60f1cf71",
+          "id": "orto",
+          "textDigest": "ac0ed64285c17ade3035141e07b2405953cca00ce47761000a18128b2dbe4b62"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "238e0a2d8024c6324698cced109ef30dbd0db7ceed9709d61bdf9df68d7acd7b",
+        "titleDigest": "15fbef5f7182709718e32f3fd17b345ecca93cf313c4ad99eef066f0e68097e1"
+      }
+    },
+    "pgq7dru1vxa1og4tiejb08nj": {
+      "slug": "hard-format",
+      "cover": {
+        "path": "assets/hard-format/hard-format-hero-r02.png",
+        "sha256": "47af15ac53f37d723ccdbc553877aff8ac13a3442a5840e9e0ce06467a5c7aa3",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/hard-format/hard-format-label-r01.png",
+          "sha256": "8c498cb403244cf83d4a7559ba35c40a69e0ce94ea0e1ee860c7d630f2882a15"
+        }
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-02.webp",
+          "sha256": "f36a3c7f56e9264abccca274276c895521595b3872cb98e7a0bd825058e30676",
+          "titleDigest": "4955b4ce0923db4a18bcf59594b584d13c762a877a8e32c861503f1fd62a3e44",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-01.webp",
+          "sha256": "80845b37c7efa916634d34e72ca316b2e907af34e95e25d699885ad9f9c68482",
+          "titleDigest": "2dacb2951996c8586a23955f54b1d401dfb85eed9c75fd7f5d9b7a117795ec8f",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-03.webp",
+          "sha256": "06f292bc42751d00793b319ee3805933c2c4c439a4fc4ece212dd9620a07ea6b",
+          "titleDigest": "5cf6425b0f53b42ff2904803ba220e80e2bf40d7fcc21b073d06ad458fcb9088",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-04.webp",
+          "sha256": "ab8cf64077de7479ca4caef7b157c60ad53c97b611e14bcb0988ac8a7e1bcb9f",
+          "titleDigest": "0eb7242f625e288a9c8d5776db6a078ef3fb57e15c39a55b27418a410ff90b61",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-05.webp",
+          "sha256": "5f283bfcc987ca2d21cd9e5f168a8e205998ec3d8082293e63358358fd0fd494",
+          "titleDigest": "3a43fc090d132260ed50c45553deccd9523e9c4c408983cc55db88c64f1a5346",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-06.webp",
+          "sha256": "2045c6e0b36fce88649a12845b718243d1b68a2b96c59a5650725375667935ea",
+          "titleDigest": "28fd6081508b756deeac940c3b7faeb7d13b8d108961e1b8e643c865f3274f38",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/hard-format/hard-format-ref-07.webp",
+          "sha256": "b8462352c737e443bd19d622d5289abce06d209faca0374786bb6673d987d04f",
+          "titleDigest": "cf4ec71892e2eaa50d64fea32c6996ba4f353632b4f38ae73268307e24882ee3",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "sha256": "953ff0899708b28cde1cc1edc69e9a0f401e5f880c059ef1a5afa207e0207a0d",
+          "id": "flexi",
+          "textDigest": "a3331ed2fd8dfe697b1a7e1a4d70dfe9044a019276f6c8c19c5534fed996614f"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "85161c509977a00a1b0b04dcd7c271557bac53b3e37c602445ac04a70af4c07d",
+        "titleDigest": "82db62f3de269c7beb45b47e13a1c2acbe50aa3ba588eb82f187177495f673f5"
+      }
+    },
+    "n8bh382mzxw6n7trsk3xxzq8": {
+      "slug": "evolution",
+      "cover": {
+        "path": "assets/evolution/evolution-hero-r01.png",
+        "sha256": "c832abf061bf3968c788494a2aa46c4c239140c389a5576b1848980cd6d0ce9a",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/evolution/evolution-gallery-04-wide.webp",
+          "sha256": "71108eb3732cc7feda24aa9a826079ec0064f5cde03b3385f5c0d5f96c6bec06",
+          "focus": 50,
+          "type": "wide"
+        },
+        {
+          "path": "assets/evolution/evolution-gallery-03-medium.webp",
+          "sha256": "93651cf382ef42e05fbbccf372665d4887886a5c650d98bb4e07fb9ff29951fe",
+          "focus": 50,
+          "type": "medium"
+        },
+        {
+          "path": "assets/evolution/evolution-gallery-02-corner.webp",
+          "sha256": "a0611d26a1d742e1c16c9616d04d7b43dcbfe3da6093934f9a2e0abd94555ffb",
+          "focus": 54,
+          "type": "corner"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-03.webp",
+          "sha256": "54ac4aec6ba36975d35d1929c93f09a0b607d9563776f44ee570e204eab4688f",
+          "titleDigest": "7d39ed74f5b0675ce791a8e0dc46adc9acce4f96842b27c68a17ece5173e226a",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-04.webp",
+          "sha256": "8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
+          "titleDigest": "d6dde83f48f5e63116537fe13285332999b8bfa9c3bbec41c6afb1aef7751d02",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-05.webp",
+          "sha256": "d3e126a55d2f383f2dd8a030f67c6148d82f09b2519112366f663fde81bae077",
+          "titleDigest": "d4a3b9a239622c84806d32a936804e0347d84f3e36a72295ac601bcd35273581",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-06.webp",
+          "sha256": "554513af094f2159f8a04afcf3646038aabbaefa698922291185156af3d63979",
+          "titleDigest": "68d3d53c1d28e285b9107431df884060b37e095b94e15006159217a2350a0da0",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-07.webp",
+          "sha256": "39ca2c9a40e97a66420e606b71ce48008f4d8f411d2de37835d5f82086f68b06",
+          "titleDigest": "8b40245393274abccf6f6315c485f75a0966a3369d569bb3c02bc097a33e37bd",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-08.webp",
+          "sha256": "e72a3189bdb7e02faf6ba01d7ee9cb1c30fa2398de7c6356bb46feec34e7eca2",
+          "titleDigest": "2de4e5fb4cbfe02350523431bdcedaa4066f30ce36a1e1a56a588b410fc54580",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-09.webp",
+          "sha256": "b81eae82096654511fb55d1cc65c6df4790efb4218ac69d6ed06fa0823088e1f",
+          "titleDigest": "e1cad5a49d2e23c37d039ce0ad6805ad5a1f507fdc99d186848045a625d00503",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/evolution/evolution-ref-10.webp",
+          "sha256": "cb79d76e66ec63ee915c10ca5ce3b9be159de0045edfe0b61bdc9b982551a7f3",
+          "titleDigest": "a7658d97a1dac9f16fcf5d081e7a51d67f2b003a988beae0a2a163b72315c7e6",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "sha256": "b10718b70a50fc5d711229253ef895e363524e45fca00729733682014b56501b",
+          "id": "memory",
+          "textDigest": "face8cfe7fb736278d5f65a28b3c0ebcc83395bc43a5269047637df022edce37"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-elax.webp",
+          "sha256": "a878cf2c9af1cfa4aa8159583efd0d20974926519bc75239988f3f131b7b1ffb",
+          "id": "elax",
+          "textDigest": "9917c239837b7190e20492817f9d75d0b3930d90be3404adaa7cd1951e4c691c"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-bicotton.webp",
+          "sha256": "5063b7678c29f78614fba94983e7309ef7bcb261af164eab3e2bd737d6dbcb04",
+          "id": "bicotton",
+          "textDigest": "1646f962e2213dcd4631d1aeb593f874ace4f91ad93c101c610ce319d698c7b1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "sha256": "953ff0899708b28cde1cc1edc69e9a0f401e5f880c059ef1a5afa207e0207a0d",
+          "id": "flexi",
+          "textDigest": "a3331ed2fd8dfe697b1a7e1a4d70dfe9044a019276f6c8c19c5534fed996614f"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "9c39c6bda728f7d814db909664018d7e2ae161f5a703d7ae417fbc2cd67878bc",
+        "titleDigest": "767500bdc0dac6ac0a35331b55cd13af95f221e0326677009fb39d9c095b02f9"
+      }
+    },
+    "fl7z85pbvsd17087xrirunn5": {
+      "slug": "galaksi",
+      "cover": {
+        "path": "assets/galaksi/galaksi-hero-r01.png",
+        "sha256": "3d939ecee38e2a2d739917ed5f62da62d64f001d8732b3e2afec1735244cc8b3",
+        "focus": 42,
+        "dimensions": [
+          2240,
+          1260
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/galaksi/galaksi-label-r02.png",
+          "sha256": "7b67a4a3f2614e928fd1b25b94cc8c62842705d51e633ecad1cb55b65caf24d4"
+        }
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-03.webp",
+          "sha256": "b3e5d01659bde2ce8b555a5cf98256aecf389b68b37fe046246ac7ebd90ef0e1",
+          "titleDigest": "bc35408f882902bcaec2b84d6fbb0664d43727a8a3f5f8ac0d2779de392fd9ce",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-04.webp",
+          "sha256": "8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
+          "titleDigest": "bfdcaa6e550882cdb4ee5a454ea99368243bd0faba672483bbb37657dd0e3f5c",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-05.webp",
+          "sha256": "44bff058d0b47ed2a291d08bbac1e15217d0d90832f344eb521a4d7801f98305",
+          "titleDigest": "aa21e06ee9a938ae9967c91ce0932188cf477b4d1a71adc064f64ca3990c8235",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-06.webp",
+          "sha256": "0cba92457346d11027c0238a9d2ccad720d0ca753b638c851900865d06d46f79",
+          "titleDigest": "5b154ea97532c071c103417219e288f69d49f8c58430ceffb9bcdd3b551208b7",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-07.webp",
+          "sha256": "6b8c887fa5d5bdd739da2173a0af70ba9d3c9799893a7390a7943e0af6cc25aa",
+          "titleDigest": "3f4ad74d6e6b2c3bfea481d4111116890a3c04e768303110a462c0d4ed21ccbb",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-08.webp",
+          "sha256": "d6ff7bc33da5f12a6a50c0ee8a5c3275f723f2727f1681d105c198005184126d",
+          "titleDigest": "8c7156735786111ee164ea8d22d8392bffcd9608ec240ac56befc21d005bcb06",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-09.webp",
+          "sha256": "3dd2b47c75c4f489b08de5cf3612f4b7c98040e46b22f315393464aeb78fe12a",
+          "titleDigest": "90139f01d158a0a5386d78136d6791ffb5b8b73907f7165b234140f87b9d3e10",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/galaksi/galaksi-ref-10.webp",
+          "sha256": "0880d7c0935edff085bad4c8a2406f682d1e9d4b54629714224125121476ff6c",
+          "titleDigest": "80d0c0cebd2a529debe1f83eac9e844fa688a87671292b75bf32bcccd2fd7ffd",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-carbon-massage-350.webp",
+          "sha256": "248d03aaf4b2fd8c91cf724ae09d7d33f1dc38eb32b38748469f9f2c57db0cce",
+          "id": "carbon",
+          "textDigest": "e4e02b032876fccfa8f1414941e2feaae0d1a0564daad489d6e0bcd00439b586"
+        },
+        {
+          "path": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "sha256": "d7170d3ab5b3eb8fed1652dd6e90fbcef35c0a592725001065208f7e25902b75",
+          "id": "flexi",
+          "textDigest": "e0322851c923515520529c771a22d9f6327dc91fa970f3b829588c370c7fbcdb"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "6a8a04808017adeb843d34adf1afd5b92f0d46e5ea61b5cc0ebd04c43e516acb",
+        "titleDigest": "3fcb4964a0c20d6814d0b23b98e0b07d0464520cb012d2e8d52ff37624fe383c"
+      }
+    },
+    "z1fhmenv18ji0s1dpsi8gvhd": {
+      "slug": "davos",
+      "cover": {
+        "path": "assets/davos/davos-hero-r01.png",
+        "sha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac",
+        "focus": 42,
+        "dimensions": [
+          1824,
+          1026
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/davos/davos-gallery-02-top.png",
+          "sha256": "2b4f0a5e078392d606a1d7f0bc6cb22508a500c7c21673168d3756d71c7013b3",
+          "focus": 65,
+          "type": "top"
+        },
+        {
+          "path": "assets/davos/davos-gallery-01-corner.webp",
+          "sha256": "8ee7f6950103eb898abe2af836fa18de7e4a55e7f0c6d51a66517dcb37d55e6d",
+          "focus": 58,
+          "type": "corner"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/davos/davos-ref-03.webp",
+          "sha256": "2fda4faf51e6461104a3258846664454785ae062a90a8861c027b709423f20cf",
+          "titleDigest": "dcfa4f016a64d69ff18ef3c17d6d58a26253c82db03a0abc21ceb0edf4338c83",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-04.webp",
+          "sha256": "8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
+          "titleDigest": "5de299737e6f327bb7e01e1ec56424331cb86f5136a7b1eb7afb253b4ac0bab4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-05.webp",
+          "sha256": "3cd5dd247828a683ad68554de52e7c8de10d35898ddd2a55b866aa22aa352e00",
+          "titleDigest": "30bb7bc586286e98eee93367525a486107d6c976c17fdea8496dd04e4d0f17ec",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-06.webp",
+          "sha256": "596ecf77fbbb5bb1b09e75d9f41d8a5a3d4eae52585d00a5f1bf02cbda35549e",
+          "titleDigest": "467a7fc946ad7082c826ffb407ac550e84bd7b4f04b20998fc71d1f983466c3f",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/davos/davos-ref-07.webp",
+          "sha256": "15f5c534cdcc394a387eda7c56b4c7561394a2238a48c635959afef1e26db14a",
+          "titleDigest": "0f040eb9ffad86cbbea36419ab8ae554f8d9b57fb83c264c8e6d050466ae7421",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-08.webp",
+          "sha256": "04a4d4e6535ed7aaf87761c37b8edb235a6fb159c8ff608ae0de9fe3f99ebf83",
+          "titleDigest": "b7a803848018d1530c695d04d64df5c27831da2c2b5c65cea3b781df63684c92",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-09.webp",
+          "sha256": "6976ada6347f7c9be20fb2bb7fffe588f4ac26b53fa70316f388105877dfb5e7",
+          "titleDigest": "62be7a16b4feda49e2dae27edf4bf5c79488cb49cf94110838036cbc8693615a",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos/davos-ref-10.webp",
+          "sha256": "3d4fd1d5f9a1c789f5189b680241682745995f511758779d20d7c26577bb61f3",
+          "titleDigest": "5b39370d7d7630aeb20c7a0ebd55fcdc14aa93e34df9a479c9c971c457bb6499",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "fdf7c3834435ce23c24420ca5db89789839b32a7eac18da5e234f790afec3501",
+        "titleDigest": "59c173784d6e0b0af84d33f1e6767029621ad74e491b4621aaa5091a9b6a6ebb"
+      }
+    },
+    "s3k70cbxrlg1knj6cn6jujcw": {
+      "slug": "davos-mix",
+      "cover": {
+        "path": "assets/davos-mix/davos-mix-hero-r01.png",
+        "sha256": "f7d6c51af51fb601443cc3ae67025f1f3c340f56f9df2823ad04a14b356fccd9",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/davos-mix/davos-mix-label-r02.png",
+          "sha256": "84bae45943ea611630b5d48759152748fe5322dd0e23e6e7a8bd31113b46be2f"
+        }
+      },
+      "interiors": [
+        {
+          "path": "assets/davos-mix/davos-mix-gallery-02-corner.webp",
+          "sha256": "b09e56cf3539f453dcfea7722ded83ad27328e24ac0e6569aa7403e99795bc73",
+          "focus": 65,
+          "type": "corner"
+        },
+        {
+          "path": "assets/davos-mix/davos-mix-gallery-12-top.webp",
+          "sha256": "780c1dd98162a84d996e2b74b364a41fffcf070593bfaecddf1f735a5dac8679",
+          "focus": 50,
+          "type": "top"
+        },
+        {
+          "path": "assets/davos-mix/davos-mix-gallery-07-side.webp",
+          "sha256": "cf6db10193959430d7f5b076b697c4025e29df258b77de4802e60c6177f07b60",
+          "focus": 38,
+          "type": "side"
+        },
+        {
+          "path": "assets/davos-mix/davos-mix-gallery-16-wide.png",
+          "sha256": "86c5a8c7a308a99f92f0e04ecd048a07635df569140f26390601034c7bb593de",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-03.webp",
+          "sha256": "eae36717422b7d0c03ee72d7d69479220c433bfbe2a3f1e69166a5880711ff8c",
+          "titleDigest": "0b0941296556f931146d8f048620cfb75f6cff0f8f0b038d3f7159d44dfc375f",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-04.webp",
+          "sha256": "8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
+          "titleDigest": "b96310c826f4be8819208b3e0555adf4aebca7b2ece07732e536370b81e1ebed",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-05.webp",
+          "sha256": "98f96af3120c9b935a02a4f1c2c9240903d6283b73cfc8bfb8eb5551c6bc9e6e",
+          "titleDigest": "3f3e29ff81dc582353599d78613b315be72ee87b5cb34cf7a2d6b47bbb2216f2",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-06.webp",
+          "sha256": "497f2d77e8e8e830566b20bb43def3e656ef642b0992c634cb372d3574a9592d",
+          "titleDigest": "df2e63f0be2613ae13de76c40764573802a8801d845f57148d164ec8906de7b7",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-07.webp",
+          "sha256": "b897e7deb351ccccc3277f7366fee8c0b34239efd2718454a3dedf844b3eb94c",
+          "titleDigest": "5def0632f0ded0a74b5272f2f23d11b2bef2f51d08048f0462331516bbead561",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-08.webp",
+          "sha256": "bb5ed6370d6bb61082b9014ab68065589564a41ba135d62c9950c8f90e442bdb",
+          "titleDigest": "4e35911cda8dc0631d7d7b158ce23dd9a4e4cbb5c2071bfac33080b894eb3f98",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-09.webp",
+          "sha256": "20cbc670424c2388d99cb968e4bbbbab238abf0ce227c3e69aeb6cd183fc4de9",
+          "titleDigest": "4befaa171045adeaa1506ccdedc55d336abb313f8590e0c4f1f0334c04f5cfdc",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/davos-mix/davos-mix-ref-10.webp",
+          "sha256": "ab6e6a98a0f0c07a1b14113df2bc6767ac53d7a99738c79c5a4f0698f8c74f85",
+          "titleDigest": "493914c86449544791df6c1c2392b95546f8bc38e4b2ef4f7f598e07e014d61a",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "sha256": "0ecf486ed31ff0a9ee2c18feff422800748648b21282a1340e0e3a61ff0c76ca",
+          "id": "latex",
+          "textDigest": "0b7ab7df9cf38d3e6fb18c679682821746e25c807670cd7e1261d1b9f6dd2a84"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "696a6fa0fc80b2fd983632587b9525f0ebcab725085302994129c68c3822a7e5",
+        "titleDigest": "d39e9aab0fc33f35742921d2c0b14a39f0d0dace87fffb8521b32536d90daa57"
+      }
+    },
+    "z5ozppncye1hpojg8qf7hiva": {
+      "slug": "discovery",
+      "cover": {
+        "path": "assets/discovery/discovery-hero-r01.png",
+        "sha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13",
+        "focus": 42,
+        "dimensions": [
+          2240,
+          1260
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/discovery/discovery-gallery-414-wide.png",
+          "sha256": "3791af8959e0e19808ff4b22094d7c030e2b4d477a5c9c7d23c197b0352ca7ee",
+          "focus": 50,
+          "type": "wide"
+        },
+        {
+          "path": "assets/discovery/discovery-gallery-204-corner.png",
+          "sha256": "3c28a7bcf805a2e851f02d42b9ac197c48747cd9fef9c00cfd73c9eb74ce3b1f",
+          "focus": 58,
+          "type": "corner"
+        },
+        {
+          "path": "assets/discovery/discovery-gallery-1566-top.png",
+          "sha256": "b493e61ad7141a0217bc878e23498d59f530156e8a885d8ed78318c296f9c463",
+          "focus": 50,
+          "type": "top"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-02.webp",
+          "sha256": "93ce8c43cb52f05745332a4bfdb02eac1d93a18e2555244ba4a7f7d87388d467",
+          "titleDigest": "d5d6714d426929a702e3f1125136e8966897d27e0ffe68a9a940be0b3aedb9b4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-01.webp",
+          "sha256": "a27308f16efd9705ce372f9b91aafa4731963dc93e4b0cb0fd391948e0d7312b",
+          "titleDigest": "4ffd9d1926956702f4d9cc8d037dfec336114ced613fbb09f1ef3d6903d8fdf4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-03.webp",
+          "sha256": "c58eb9e78fdf3d2237995fa06f5c10e9e38de959bc20da1cc5e5509c3c2d00fb",
+          "titleDigest": "49210ca78f0802ff85ccd8c006551eb2f3f40d4a1a58945c9625578e8577a938",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-v1-04.jpg",
+          "sha256": "d22b712102fa58c5ca5eb420c280fd4d58650a12954f55f33dd6b2601976f790",
+          "titleDigest": "dc0a77287a0b3119ec4ba035b6a54c54cb95d9adb08fd588f54098a1575a98fe",
+          "dimensions": [
+            640,
+            640
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-v2-03.jpg",
+          "sha256": "f135723df21a051e99c54f1b8909dea1bdef07fe7eed6f0e86a54873fba45292",
+          "titleDigest": "e3c48c31c5f1de5dd65b3506e71518afec7d7e34ef982cb7a38ab2485915aad8",
+          "dimensions": [
+            640,
+            640
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-04.webp",
+          "sha256": "84e7756c20f67155d5197fcd9c417d6f2f4cca90358b6d916310d3b97253ad44",
+          "titleDigest": "95f3a29907d721360940b8d8ca11f6d02176c231dc7aaf7c2ecd7380df39a93a",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-05.webp",
+          "sha256": "9dce09d7b1f4bbee2c952dee1c2f93dd135169c603f5dec40a2c22009829107b",
+          "titleDigest": "9f5f46f56df90a4d79aa9862b9512210576dbded9dec7737f29a4817c8706cdc",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-06.webp",
+          "sha256": "5cebb5b3ad76b0894aa9f6c411358c11f82ce417334f0db6747e19ca943313b2",
+          "titleDigest": "274146a5f23dee7c32d9b55b7bb7b059d626a17461f04481fa4c3c8e2ac97a20",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/discovery/discovery-ref-07.webp",
+          "sha256": "97c7199c3f0c870a6189788311c9338315b38310125aee4206976e8d9a4006ae",
+          "titleDigest": "518a68db2c2aa37b792347ddec87b287af9c17f899fef2d9cda778348ddd4987",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-material-forplit.webp",
+          "sha256": "0414381c1cdfae5feb7bdf62f18e366a4d4ca549a3d8ec8c1f85f746786ab610",
+          "id": "forplit",
+          "textDigest": "e053843556e756cb6c724aa358d24190c0f4f8debba9ace63977bf11733902a4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "sha256": "d7170d3ab5b3eb8fed1652dd6e90fbcef35c0a592725001065208f7e25902b75",
+          "id": "flexi",
+          "textDigest": "e0322851c923515520529c771a22d9f6327dc91fa970f3b829588c370c7fbcdb"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "sha256": "43ea786b3b56df0b81059cd1423ef3e3d68bc9b658c1c08d5beb877639381ee4",
+          "id": "caustic",
+          "textDigest": "f6a67ecb304d4c588bf00de68602a907b04409a1193c2f6c224a733feded2ad1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "study",
+        "linesDigest": "0ae5c88b8eb63580cecb9ca2f19119eb181d97ec07965e46157eb6a849e2800b",
+        "titleDigest": "f12dac4ba59065a3ec69fcd4f85561568dab8c713fa5ce9dac8898dc14a16400"
+      }
+    },
+    "kbigzzreeegvtrfot8cztl50": {
+      "slug": "imperio",
+      "cover": {
+        "path": "assets/imperio/imperio-hero-r01.png",
+        "sha256": "b26b0e9732464543764c7d95416e23770605c585d41a2bc0d21053cbd16e7544",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/imperio/imperio-label-r02.png",
+          "sha256": "bd0d1f4dcae8e875849b7ddf54cd947aa35389640f344540ab2d505804513dab"
+        }
+      },
+      "interiors": [
+        {
+          "path": "assets/imperio/imperio-gallery-02-side.webp",
+          "sha256": "23e17eaa242fba6ee9c9cb1880b2ba395277a3c3b3ac60f5aaf4a448b568211d",
+          "focus": 26,
+          "type": "side"
+        },
+        {
+          "path": "assets/imperio/imperio-gallery-01-medium.webp",
+          "sha256": "f8fd8094e6ebdcd9ae989a2d792d790e00fab8c05b2a1b4ddf389481b0a2fcdc",
+          "focus": 52,
+          "type": "medium"
+        },
+        {
+          "path": "assets/imperio/imperio-gallery-06-wide.webp",
+          "sha256": "b57afe4c590e98241a9ae1050899bcf57737672c19e958c59b92cee6079a5d84",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-03.webp",
+          "sha256": "94ade7b082e64a072fd2167647053bca1b6b3fd179701b2de94d7d7eba48810c",
+          "titleDigest": "2e52b3bd9d013bd7919e91914eb3eb8806b0f7bbd140b7495735cdcf1659e2b7",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-04.webp",
+          "sha256": "39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
+          "titleDigest": "0394a0e2ce305cb01df9109dd24d8f5c703a23bb3aa684d6466bc84831dbe077",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-05.webp",
+          "sha256": "a2871b73dbbf3e75a029306c50be3ee0a5b57f6e2d9aca5bbffdd2c657e0d2ea",
+          "titleDigest": "0c123629c1da67cbb6ef256eee3015ffb667c4d904525f2dbcd6d1aeda250727",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-06.webp",
+          "sha256": "825d7160daab4106f92829a36aba4b35dae14b43a814988e4ff6c9fb278ab139",
+          "titleDigest": "3e9632999e52c226efbffceeca1ee3df17be3b3c10977eac95cabba946051624",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-07.webp",
+          "sha256": "6c2e09d459355e22987844b81f6ec6c5cb5ed51fba7ab31a69562a0140212eff",
+          "titleDigest": "67c81eb59cad732ea0c6c8399ecd90645e363f06c2bc1b6a280cdbf19332a639",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-08.webp",
+          "sha256": "adbeda7cc8786770b40e8511beb58a5db99ed35658950c0670a632b27125935a",
+          "titleDigest": "1d72d93eaa90b7a9211691f0cac35925ad3eede6192205627d0581f70b17443d",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-09.webp",
+          "sha256": "fdf31efdf7ec196ccaea9ca5f67f729465c480a2df1a488961a67cf2ddee1f0a",
+          "titleDigest": "23105dfb0e4b3424e1898487f1b97655421b75aa85610e5844daf859bab62712",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/imperio/imperio-ref-10.webp",
+          "sha256": "8054c629dc95d2054ccc08891bc648c48564e1479e2018b34fa29ce1219c9d7e",
+          "titleDigest": "9daf2b1d39204c6c424f59f50fe773036d060a8ba3cd832de6411334b385aaf5",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-material-elax.webp",
+          "sha256": "a878cf2c9af1cfa4aa8159583efd0d20974926519bc75239988f3f131b7b1ffb",
+          "id": "elax",
+          "textDigest": "9917c239837b7190e20492817f9d75d0b3930d90be3404adaa7cd1951e4c691c"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-bicotton.webp",
+          "sha256": "5063b7678c29f78614fba94983e7309ef7bcb261af164eab3e2bd737d6dbcb04",
+          "id": "bicotton",
+          "textDigest": "1646f962e2213dcd4631d1aeb593f874ace4f91ad93c101c610ce319d698c7b1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "sha256": "b10718b70a50fc5d711229253ef895e363524e45fca00729733682014b56501b",
+          "id": "memory",
+          "textDigest": "face8cfe7fb736278d5f65a28b3c0ebcc83395bc43a5269047637df022edce37"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "sha256": "43ea786b3b56df0b81059cd1423ef3e3d68bc9b658c1c08d5beb877639381ee4",
+          "id": "caustic",
+          "textDigest": "f6a67ecb304d4c588bf00de68602a907b04409a1193c2f6c224a733feded2ad1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "c1afda55262f6a245fe42fd2ed4bb2354d114d61b553c52a08604308a66ae40e",
+        "titleDigest": "9cbc47e4cce82d9faf4220f13c1c424f021967d30072757e3a7f92c6ee4dbc1f"
+      }
+    },
+    "crpfge1saaezmxwe32vwee2j": {
+      "slug": "imprint",
+      "cover": {
+        "path": "assets/imprint/imprint-hero-r01.png",
+        "sha256": "2028dff5cae401791cdf7210677b1e805d7fd1ddce5b8e43c589cb55e3248ca5",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/imprint/imprint-label-r01.png",
+          "sha256": "d7e17deaa1da91a03157bf4e4858b33042e944cb1592d92dbb4ca15949abf818"
+        }
+      },
+      "interiors": [
+        {
+          "path": "assets/imprint/imprint-gallery-01-side.webp",
+          "sha256": "22a1fc71ab4f460eb582651a9d0e65e7c3fd4228e0bb66dc09acbc7e1bee200a",
+          "focus": 30,
+          "type": "side"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-03.webp",
+          "sha256": "f18b91fcba1349a82f0f7faf8ec2b5fcc26fd356ac9c4301b74630d238d8f52f",
+          "titleDigest": "f3ebb35d6d35423b4a942bc422a60d339bcf6f09cbdea0ae77c58478abb037a4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-04.webp",
+          "sha256": "39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
+          "titleDigest": "71ccd0a6c6213a84e904b456a52a5305dd737696e90ae9f5977b320f9e45ae06",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-05.webp",
+          "sha256": "ddec65500632d9de48b26bbf1cfed74dec2e588dd956f5ce1dd1730193f3b1ee",
+          "titleDigest": "609e2a56822e381a13ca685a81c5cf8e5a2a6478e85cb9506afcde62852bea49",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-06.webp",
+          "sha256": "8acc5f10269f8e9ee98eb6a4204ee138485f529a037263878e9b5134c6d81622",
+          "titleDigest": "e4b8db9aecb38998f13974c326cb27e3688caea3fdd2a0d1fe35fe1633aa5e4f",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-07.webp",
+          "sha256": "3664820bc18817abe1dc6d30964b71fdcdea1bec93dff15e970b0d27d8faae6e",
+          "titleDigest": "942ed6611d6a5767bf4d8b1f055c0122340af376a49fc2bcac9aed136d9965fc",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-08.webp",
+          "sha256": "c70e9f779b97cc03a8f3c50dd0cea5f9b9e5bba7deccf1fa7b2b9347ecb76597",
+          "titleDigest": "881932fa8beb26ad67d99813c051fe1a5f4ae65bf55ff668d7ebe2f79d9b55bf",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-09.webp",
+          "sha256": "d409e0c56719980984b2334721d93538ec23f9e9ab70beb18ea29d0295b48cf6",
+          "titleDigest": "5a2b2640e1ec96da6e8298e858fb9ea60d82c07bdefacf24539cd53c16019631",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/imprint/imprint-ref-10.webp",
+          "sha256": "cd05e0cfa9cc1779562f5fa9eb74f32abed77076d5e71aeb42165a3f3ab1fac2",
+          "titleDigest": "9c017f21a078961f947d4a77d9f3fd27e821e3c6f6162aa7baff23cac9935f03",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "sha256": "b10718b70a50fc5d711229253ef895e363524e45fca00729733682014b56501b",
+          "id": "memory",
+          "textDigest": "face8cfe7fb736278d5f65a28b3c0ebcc83395bc43a5269047637df022edce37"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "sha256": "43ea786b3b56df0b81059cd1423ef3e3d68bc9b658c1c08d5beb877639381ee4",
+          "id": "caustic",
+          "textDigest": "f6a67ecb304d4c588bf00de68602a907b04409a1193c2f6c224a733feded2ad1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "848366ca80957376e82b8fc613688b11b0b85de2279471286ccd7a1a681567d5",
+        "titleDigest": "1d0610cdac8612daa50378ee63f748972f8c528be50600ce3107003c351462ea"
+      }
+    },
+    "kpw8k1rzc2q66hihdb3vmvv2": {
+      "slug": "luxor",
+      "cover": {
+        "path": "assets/luxor/luxor-hero-r01.png",
+        "sha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9",
+        "focus": 42,
+        "dimensions": [
+          1520,
+          855
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/luxor/luxor-gallery-04-medium.png",
+          "sha256": "f92618781e97e677f26a27ff311f3341c92c29a93983bdbfab0ee0b74f9899fc",
+          "focus": 50,
+          "type": "medium"
+        },
+        {
+          "path": "assets/luxor/luxor-gallery-06-wide.png",
+          "sha256": "2fb6e349d0f06a0611fd5ee8a22b8a786650a23a56e698be08e67907976b4d60",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-03.webp",
+          "sha256": "a17d5d3dabef9ffb90590f4fec1d615868501c07856aaf94160c71a6e5caf5a5",
+          "titleDigest": "ec55a7d50f3c2f4af512b722312dd7849bf879263f6b4214e03508ab18b012c4",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-04.webp",
+          "sha256": "39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
+          "titleDigest": "6b9ec4feb07c1edad8250f4cb279257d1084f18a2e679f3fdcf5d43dc2448bea",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-05.webp",
+          "sha256": "1414090bc8965d58c019f30bc07d75bbce92ca8db1f50de37e8889f4c67db69e",
+          "titleDigest": "ee53dd5fc63832f0218022bad12d258ad0e7ce2ea1c2d4337004d365af830687",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-06.webp",
+          "sha256": "ad4da45d1a3a01ad0c63d47f4936e6dbf15c84871040a56aae0bcc7621e65504",
+          "titleDigest": "49dae84b517d85f29950d8ce205483e80aeee2f06cc00e2ea0112b79676eff44",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-07.webp",
+          "sha256": "04c613952417d35e00970539c19adc731760a2e1749b4d2926521cff53a11f86",
+          "titleDigest": "07d2e81f1571e9dfc97b12373294c1aaf59eb6b655d726594d0f2be6340843ce",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-08.webp",
+          "sha256": "2142276c475058362097633a8f98512acda0afa3a1066a3d3b800df56005a2ce",
+          "titleDigest": "c61a7db141757584d6dba46183fdf535534737a9774bc76fd7da44a5b9e1f05a",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-09.webp",
+          "sha256": "3848dfcd2f375108f5088b1ffbfe7e0ccbf883de56e0cf2ed5ca190339c31513",
+          "titleDigest": "9770e88591497032caa265900d9782c55253f7280f7955ebd63ba483d2983d5c",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/luxor/luxor-ref-10.webp",
+          "sha256": "5d4f9fcd6867e2567a4036510c7ae8e3c71ab90de08ba0bce868c3344cb3a659",
+          "titleDigest": "353aa9086cdabb4ea4880cb08bb8cce7d08c454ab55bcc8a32560b357276928f",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "sha256": "b10718b70a50fc5d711229253ef895e363524e45fca00729733682014b56501b",
+          "id": "memory",
+          "textDigest": "face8cfe7fb736278d5f65a28b3c0ebcc83395bc43a5269047637df022edce37"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-elax.webp",
+          "sha256": "a878cf2c9af1cfa4aa8159583efd0d20974926519bc75239988f3f131b7b1ffb",
+          "id": "elax",
+          "textDigest": "9917c239837b7190e20492817f9d75d0b3930d90be3404adaa7cd1951e4c691c"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "sha256": "43ea786b3b56df0b81059cd1423ef3e3d68bc9b658c1c08d5beb877639381ee4",
+          "id": "caustic",
+          "textDigest": "f6a67ecb304d4c588bf00de68602a907b04409a1193c2f6c224a733feded2ad1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "cf666343d6d2abf0c5efdc55e4df4a8a27219367e46e56179495e598c55ad7e1",
+        "titleDigest": "5fd2d685c8c66ec805938c7a45a7dd92c93043409df94fb081238804354fe240"
+      }
+    },
+    "fqjpd0h6m714fu67uwio4l2t": {
+      "slug": "premier-lux",
+      "cover": {
+        "path": "assets/premier-lux/premier-lux-hero-r01.png",
+        "sha256": "d8a9890244019467f4e746a19f64a7d2cdb593ed13e99155c25731e2f8a82e44",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/premier-lux/premier-lux-label-r01.png",
+          "sha256": "78382e9c788acd9af5c1c1266802d09c04f2a94336b96e3bc6a29381eba97831"
+        }
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-02.webp",
+          "sha256": "188d1025c114448f876f1be61bfd5dcd536e52643a3ca0ee72f09a0ce277fd13",
+          "titleDigest": "7995cb3dd617059ad4b51bf34d9a61026c13bfcfd710cd96207332248eb9f3fc",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-01.webp",
+          "sha256": "c6a3817537ac5287d0e3a64f2bfcaf84821ec9c2d530bdcee38a9eb7a1830871",
+          "titleDigest": "0b4e2ec9a0069c330e1b020705e16143cc7aa814f62bfabac72acac9dffc164f",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-03.webp",
+          "sha256": "81b2f4f19a809832abe3ad89ef6925967973d98d9d7bba5a69549279c0313f09",
+          "titleDigest": "b5d83c969a69ccc932257d39ae45cf7390a9f02f13778c7d3e2c1eab73566e5d",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-04.webp",
+          "sha256": "715abfc0890948dc6ca9a4003280ade4a7d77daddb98443d791fa113cfb79cb6",
+          "titleDigest": "d3f542c39fd3b2ce0860dd6196f20392574e8477b7688285a48b8141fb9ab630",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-05.webp",
+          "sha256": "39a1092510e1bba4ee39cb1e1db1f88db14079ab37309128ef10e2f50a33ee06",
+          "titleDigest": "b3ac612c4f7d9821f9bbbd4d7df77f50df0750c19d106941da24b55ed62bb6bd",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-06.webp",
+          "sha256": "580e3b94eb7d4c2ef0e4945059343ab3afe509145b2f18a13299c1bde120b01e",
+          "titleDigest": "3e0c70b43a9e651f93d4e13d7237d05aa533d37549178fe429c8b923e375e92c",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/premier-lux/premier-lux-ref-07.webp",
+          "sha256": "27d13e58a215b79b7e86c2efdc8911dc96d4c61dfc8f0249b8788862f036e824",
+          "titleDigest": "7e229b999f6bb8d9dbcd6bed6c137d60d302360fa80eaf0b028827cbc450f7e0",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "sha256": "0ecf486ed31ff0a9ee2c18feff422800748648b21282a1340e0e3a61ff0c76ca",
+          "id": "latex",
+          "textDigest": "0b7ab7df9cf38d3e6fb18c679682821746e25c807670cd7e1261d1b9f6dd2a84"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-premium.webp",
+          "sha256": "a73e49bb626039487e68913c4e3ffd6ae07073796885df9ee4f91d9175ae9686",
+          "id": "premium",
+          "textDigest": "2c3cc72dcc8062fd56147a71125deb84c24a3dd0b141d5b3c623ac6c5697fbc4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "477bb9b02960a6b2288941cba290964af2e31c0248c149be729326950162d40c",
+        "titleDigest": "d517001a38e94829ac8f12fa7cf7a9d7aea5a1d440c181ae611209c1610e37c1"
+      }
+    },
+    "rtwp1rpzc5tgauevifa7tqt1": {
+      "slug": "relax-plus",
+      "cover": {
+        "path": "assets/relax-plus/relax-plus-hero-r01.png",
+        "sha256": "6803e0af8f598d1e99b47b829bc29bd8b6cac0dc70fe09a349611e6a6f2a4003",
+        "focus": 81,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/relax-plus/relax-plus-gallery-02-side.webp",
+          "sha256": "0a3b4be8800b55c1ba0fc24e494037cb3300d95090da676be3c15fa0b525dccc",
+          "focus": 32,
+          "type": "side"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-03.webp",
+          "sha256": "ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "titleDigest": "f97cefe196e898bb03d90a415fa4098ff7cad9fd84cc89402ae9c33327271de1",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-04.webp",
+          "sha256": "0e944f479c2ef361e09227c294be61b6ea85328e12291254b1741eae53c515fc",
+          "titleDigest": "d3dbcb47543469f474dbac29415b6028e024e5407c1abc5053677aed666ebb46",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-05.webp",
+          "sha256": "16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
+          "titleDigest": "1ee4ee95d9d411979dcfabcc6516a519e6e7212fe79e44d2393cce97661c1bff",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-06.webp",
+          "sha256": "d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
+          "titleDigest": "e22bcfa306660eb79938dcf36184c765d615c4ea8aa96039120659a9cc2cf817",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-07.webp",
+          "sha256": "c6d4003b90fb1cf760a9eb8d3d3f8268daf76cf62bdbab2f590b978f1200308d",
+          "titleDigest": "e90c05ab74fe879a4ecc46b1125bfc116ab14a46e67d0cf98034d9b066c2b0db",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-08.webp",
+          "sha256": "e536f9aa084608fc9b5cee68a8fe3fc277da8d6173c31bdb1764a26784d9db12",
+          "titleDigest": "fc44a78bee4cf6354a74ad0725c7e0f31853dee46181bd6868d54060b6fdb143",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/relax-plus/relax-plus-ref-09.webp",
+          "sha256": "0775fe417800697130d3202588cbdc91414a8155240a94360b6524c3c0fb58fd",
+          "titleDigest": "cf905b5019ea7ba651fdf1200bf3f1e7b2af4e6484e301ef67b1d1dc592d2b12",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "sha256": "be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "id": "edge-ppu",
+          "textDigest": "7459a71a28cf0b21af03534309969b7dd70a4150ce73b9991f9d4780e91144ff"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "06fbb7613f61478f216894f5133aa54b509fa44f0418e7205da18371c980e447",
+        "titleDigest": "38e7850ffeff127e9bc63ad05d9b319ee62a7aa8bb7ca92adbf2797e873e1ff2"
+      }
+    },
+    "i4tovqylpd1iun59mh0pkpzg": {
+      "slug": "elio",
+      "cover": {
+        "path": "assets/elio/elio-hero-r02.png",
+        "sha256": "0fe1ed8eb9d2f152e373a922513898f1000571db8dd036466ab56d457e618f5c",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/elio/elio-gallery-01-wide.webp",
+          "sha256": "87dd745b49d4f5cf2ff6bf55509386bc0e9cf5bb41272d707230e9c33bcdef5d",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/elio/elio-ref-03.webp",
+          "sha256": "513094c91bbfb9d78c5f6f9e628485307a709fb66938e67c77da58acfd4946de",
+          "titleDigest": "d3e5a4aad16887cc6ada15524085112de37215c93e1716e5a602ceea7460f905",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-04.webp",
+          "sha256": "39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
+          "titleDigest": "11703e5cdcd8fabc15a22cbc99b26a3603940682044e432b00e6d269081f9056",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-05.webp",
+          "sha256": "cea82d2200a0b4cd721924f59a33d2fc7a28e34fd0ce2f0b2daf7351fee39730",
+          "titleDigest": "4b54202c7aa75024d3e8944a8f5c3a6e20b163ff73b819838cf1eec4ef4d23e2",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-06.webp",
+          "sha256": "784bce25f97e1749b0960df74637569888963842813a32c657a0f8e7c21cf4ee",
+          "titleDigest": "358bb5fd896ba2fde1f41143489f7ab81712802321efae2ff8a8f1becc6cd995",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/elio/elio-ref-07.webp",
+          "sha256": "4349a8e218ed833519e86722bfe060bd43cce244a2f751831ecdaeed6f7e05d7",
+          "titleDigest": "4071ba2aa0e2bbf24d564d0a57eb30884a0b7bf8c887e35eccc7702496d5f438",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-08.webp",
+          "sha256": "50d3316b6857eac401f37665fe42d23233939ac61077e24d8b5d04599191e043",
+          "titleDigest": "7c8fe599a0cce41a15d5323b1d1f255aecec45c3ff71cb468b99995c19f2c813",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-09.webp",
+          "sha256": "85a76f90f30b8f7e2b11ff812fe5d73a080f6e3bbe373d36ecfa5a3221d5fc56",
+          "titleDigest": "f9794d99bb1f0fea9925dd648a6357dd35f7590416925e7c402281a8109aa925",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/elio/elio-ref-10.webp",
+          "sha256": "88e00f51e4cbcc9a3b5f862e18187f41801935c93e83fc9c666356f97971c6e5",
+          "titleDigest": "1a7cdb4e9174bc81ccac3e8e49674e641cde87480f05906671d5411ab717c7ea",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-carbon-massage-350.webp",
+          "sha256": "248d03aaf4b2fd8c91cf724ae09d7d33f1dc38eb32b38748469f9f2c57db0cce",
+          "id": "carbon",
+          "textDigest": "e4e02b032876fccfa8f1414941e2feaae0d1a0564daad489d6e0bcd00439b586"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "0b7aae75eb42b683d4c11a421dfa6f7f61a2aeff20a805526fc425bd7f14b69b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "sha256": "0ecf486ed31ff0a9ee2c18feff422800748648b21282a1340e0e3a61ff0c76ca",
+          "id": "latex",
+          "textDigest": "0b7ab7df9cf38d3e6fb18c679682821746e25c807670cd7e1261d1b9f6dd2a84"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "sha256": "43ea786b3b56df0b81059cd1423ef3e3d68bc9b658c1c08d5beb877639381ee4",
+          "id": "caustic",
+          "textDigest": "f6a67ecb304d4c588bf00de68602a907b04409a1193c2f6c224a733feded2ad1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "sha256": "c2e178a482a4a631d42dabd205b295ccc8a4080210f81b9265f3eb86e3212c25",
+          "id": "suede",
+          "textDigest": "ae81a6585c0c0534443f9e532a3c7a43007c8a9071cf094560967e22a2d32af1"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "d916dc4a5810aedb7d33595fb4b25c6c10afb2e8a97fb62e84df5b07d1556248",
+        "titleDigest": "af0eb2fd7c79230260cf5554c03f3007dffe070a6a7a53ada552a0f40e86c04a"
+      }
+    },
+    "c1kmuw2bg0maovtj4lt6u61k": {
+      "slug": "gravity",
+      "cover": {
+        "path": "assets/gravity/gravity-hero-r01.png",
+        "sha256": "41315c4720669ef52bd8940ecf626e7e2d48df04763be3efca6d42825734ff98",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "overlay",
+        "tag": {
+          "path": "assets/gravity/gravity-label-r02.png",
+          "sha256": "8791763f5aeac4694c1cb3fe1d1b33bd2f52055007fb7c81d663200ef3b31b99"
+        }
+      },
+      "interiors": [
+        {
+          "path": "assets/gravity/gravity-gallery-01-side.webp",
+          "sha256": "c8b3fe024d04bbb02577539b2cd31ee7b6f84357a0ee23989361251e75f3ad53",
+          "focus": 12,
+          "type": "side"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-03.webp",
+          "sha256": "5e240b913a09fa5208f27cbdb537e2cc7ed3355bfc6ce6413ec731b8aec182fb",
+          "titleDigest": "108e38ecd54d12e78c1b21ce51521bbf8c5147fde6d3675e9d67fae80fb16f40",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-04.webp",
+          "sha256": "8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
+          "titleDigest": "890e08e85fd0fee1e229efb81b6f33df89e9e11a307a4193795aefad6e7e885e",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-05.webp",
+          "sha256": "d46b3a18e1d675004c6b7c7da29cb4ac375e3d35b08dc821916917070fea8adc",
+          "titleDigest": "ed4b2e0b97cb842f6d952d092e94eb414c1b7ae33f3e8c205cfbd2bcad37f11a",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-06.webp",
+          "sha256": "9fcea67da6c389915f5bfc945a551d9ea0f64020cfaa52e0dfff8f5c2f1472cd",
+          "titleDigest": "62bb5454bcbdeca99d12a4a461baa68c457db92e5fac86b3c353ace8b4171b65",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-07.webp",
+          "sha256": "634b5b1267229fce3a3957fb5fee88d035d796de914dcc22352369a2867c1026",
+          "titleDigest": "beb60afed211b533fc9769c6dd098167fd740c3a9c7dcc86a64d051b5a9a38d2",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-08.webp",
+          "sha256": "9e35d334e969dc9d633ae2b534f91ad64fb4175a36950a92a28a3e168a256dc6",
+          "titleDigest": "2fac1a7e2b7388bbfe8c99a1488542b46fb0e448659caec342832d993e062682",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-09.webp",
+          "sha256": "945476cfb89e1ec6a890ca61ab3466dcfc55ef40014667aa9ded1e38de80669c",
+          "titleDigest": "f9ffd1a925603d6ded4bb388cd26b513e1892bf2ff8589d6d02882381a3c3fe4",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/gravity/gravity-ref-10.webp",
+          "sha256": "469e38a736ad71c7967ca91ab6b1d9aeb5fc022de868c47c388e6bede2acae7f",
+          "titleDigest": "f6a521ffe063fd261ed2956e40179c3820dc01d24ef9caa40b4ae335e7b8317e",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "8bf79244298586b77847f773131c8284f54619cf15ec080948326f5672b77e46"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "sha256": "7d942f4358a286a4852007f424724b0355d0c641ed10ed15f881e263d866a4ae",
+          "id": "graysoft",
+          "textDigest": "d315a1773dab96df203f10017c79d66782a3bd22ec4e78682ee8ea5815efff75"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "3c779bc5207750d6f4dda7cb5a3056d925538862939c2ea8ec537c0252c54f02",
+        "titleDigest": "d03030e7cb1936be5367e43c11a06e05bab86d084b19bf834473fb9e4ac7ffe2"
+      }
+    },
+    "oioyfeozac97w9rpqdsfy7o8": {
+      "slug": "dynamic",
+      "cover": {
+        "path": "assets/dynamic/dynamic-hero-r02.png",
+        "sha256": "24909e597a19335c53b1387e41b325a7227491cf5600918af3947a74ed853ff8",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/dynamic/dynamic-gallery-01-medium.webp",
+          "sha256": "1705784758f50bd2f74ef066a9abf9645af2e861920fe8ba9eab6844ba3d2014",
+          "focus": 61,
+          "type": "medium"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-03.webp",
+          "sha256": "ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "titleDigest": "36f3b533fda2d6e8f9808aa9f2692c82f765983557df21c224e6edbed1475d74",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-04.webp",
+          "sha256": "766f69ab11c2be241ca535a535549175bfbe83d1d2e7f5555f2f359117d3af23",
+          "titleDigest": "215f55127c9cfb64c4abde32ced4be1d87052b02eb5c0f05bcd203e5986987ef",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-05.webp",
+          "sha256": "16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
+          "titleDigest": "a42be6b3c6e6e07ec4147d55b13be3b2c55aeb7f918997155a75235f0d739341",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-06.webp",
+          "sha256": "d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
+          "titleDigest": "1099a4f1b550bb1c33ac965c35883fc79fb176647f22c4f69bafa91f03e2e23b",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-07.webp",
+          "sha256": "56f5d1f4a4a6b1dbea02e74e13165ac8d68ba63109818984f08fa2223ea6bf95",
+          "titleDigest": "1a5ec0db35090ed40dc513a00a252d5bc415f2b2613b5865e99f960fb5fb247a",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-08.webp",
+          "sha256": "98ea4e2a66e381e8f6ee1b391f01ee29ffb0ae76fcb6b96f62edcce452b471f4",
+          "titleDigest": "0807a61892e90a6e8000550eacb2ea1f4b7244a80039ed968fe6306cb7be14d6",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/dynamic/dynamic-ref-09.webp",
+          "sha256": "e43845cf4f5ccdf8e2d6102bb49a4ac4c1eaed82c6358a79090bff9588a94e90",
+          "titleDigest": "a0d6a1018f898e607b7588b537d61df9f5474e5159caaf4a9527da61292ed580",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "sha256": "be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "id": "edge-ppu",
+          "textDigest": "7459a71a28cf0b21af03534309969b7dd70a4150ce73b9991f9d4780e91144ff"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "8b90dcb0cc4a1b323c092b4ff1feda480c950c11061a9cc826423cb58ca2f52d",
+        "titleDigest": "b19ac8762e127316546afb54984e38c5abd9920e16975954fa3fb96abd2f845d"
+      }
+    },
+    "n8nm04li88sn5dvk1wkhpy68": {
+      "slug": "lider",
+      "cover": {
+        "path": "assets/lider/lider-hero-r02.png",
+        "sha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc",
+        "focus": 42,
+        "dimensions": [
+          2240,
+          1260
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/lider/lider-gallery-01-top.png",
+          "sha256": "91b9ce7542dbe46c9c85e18554033ef7a5c3428fe909b5f6386417467c6b54e9",
+          "focus": 65,
+          "type": "top"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/lider/lider-ref-03.webp",
+          "sha256": "115eeb125e2f27974b711431deb16c3e5af46dcb8b51f16428e91c7fcc98d679",
+          "titleDigest": "a8e88f1aa990f9bf86ac1a2a33d08b59c47e3f5b8ac0156e5f46a037df84a4fc",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-04.webp",
+          "sha256": "8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
+          "titleDigest": "62377acfb38cf2a3904fde3923acb63ece26043a8df6df524602af8daecfa492",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-05.webp",
+          "sha256": "887c4cbd7fc58d734b8305ba73a13a5d55e6a0b8f7ab9934140a579f1b6223d1",
+          "titleDigest": "2216f22b4a0b2ddef561e80139ce39abbe1e6d124c481774db54332317dc241b",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-06.webp",
+          "sha256": "1e365fd096da16a7567a7473239aea05891bfad2d5d76a918119009588099117",
+          "titleDigest": "1cfd53d0a4715e7300d0999eb76313323ef1780d668725e64b292f16b291c617",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/lider/lider-ref-07.webp",
+          "sha256": "6e72049a6d6df9303a58b273290bbf05312612785084cb2b5fe427b4419db30f",
+          "titleDigest": "acc651ea4b7c620e65037a7ef71a433260752a6178ade721f6953609310a798f",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-08.webp",
+          "sha256": "0e9db4b0895a339999929c04db75c12711ee1bbf7cc658df00ae2523fe4b0e57",
+          "titleDigest": "8b732b9bbd669a37d4f103e3c6140472f33331dac15033d86ca00e86b31a0709",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-09.webp",
+          "sha256": "8306053ffac8f7def4d002673f18eaa8ab7874ab548873c780d8b268f503a856",
+          "titleDigest": "cd4d32dbafd3f0f9cc84ed0ec26ab8896ad26fc02ea4177f8ae6958838e28c96",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/lider/lider-ref-10.webp",
+          "sha256": "257ff8d46393fa69e954eaafe6b53d6c04d29edffd9f7a6e11ce1f925df2e7bc",
+          "titleDigest": "52bcfff4883b4b863916a072f6d2fdf7ced61edc02f2470bebe27d46829ef0c3",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "8bf79244298586b77847f773131c8284f54619cf15ec080948326f5672b77e46"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "sha256": "7d942f4358a286a4852007f424724b0355d0c641ed10ed15f881e263d866a4ae",
+          "id": "graysoft",
+          "textDigest": "d315a1773dab96df203f10017c79d66782a3bd22ec4e78682ee8ea5815efff75"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "17bdc2d9fa5cd3e83fb931dbdb13b49ba7995d9d3c430fd0872d56f1f7c90067",
+        "titleDigest": "8189bd2ee3f00092eb49b349ce7342f2d46de88902d260b031080229feafe7a0"
+      }
+    },
+    "xgvlun41y84sh55pk53ov39h": {
+      "slug": "magic",
+      "cover": {
+        "path": "assets/magic/magic-hero-r02.png",
+        "sha256": "8ce2e32ce5876ea73e2884ae0340ac70479f5dd55c23b2dc8182ccf1573b06af",
+        "focus": 42,
+        "dimensions": [
+          2240,
+          1260
+        ],
+        "mode": "none"
+      },
+      "interiors": [],
+      "gallery": [
+        {
+          "path": "choice-r01/products/magic/magic-ref-03.webp",
+          "sha256": "2ab73d043e270a140cae0611e2117a2ec2ffc422f7d801bec20f8b43bd29c634",
+          "titleDigest": "4f70592f31690007fa668eb478f4136195aad8b802b4304cc28e6ef5d2cf92bf",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-04.webp",
+          "sha256": "8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
+          "titleDigest": "97043dbb453817f4b54b5d4a76e7a281869f3a3be889eb5696583fcc88669dbb",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-05.webp",
+          "sha256": "ec108ca27f60661b20831ea5be5a0993c579d79e58b66cfc995d9e1f3556e729",
+          "titleDigest": "275e619ead7f3242ce441f205fdd87051419f499cb5acb4af93152ffe9dd45e2",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-06.webp",
+          "sha256": "f5065cf5c44d9e02bfe9d8fec74af88709b2e8c89f02e639a3272f6b0897096c",
+          "titleDigest": "23a4eef16e69c9ce4ccb3c01c012192ff89422c141596946ce8c88b7533365fb",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/magic/magic-ref-07.webp",
+          "sha256": "72476c437ee461154a72950849b0d946f94af6be3132a9c4762a37c9239ae98e",
+          "titleDigest": "a57f84a7dc8c36ed2e106dd0725b1b5516c8f766f1979b487127c9c4c8520794",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-08.webp",
+          "sha256": "74ff32f9925813fbf3e76726e80e0d5c345d43e0f3bfdd46b6fab37525c13e9b",
+          "titleDigest": "19c4821344057ede6483296b8646e4035267930e8bf7e1da9e443cd857bd1df2",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-09.webp",
+          "sha256": "4a0f54b240f012c6b99e02d8d7feb2612c1210dc9d614fa96449006ad8399d6e",
+          "titleDigest": "0cc6ae171f9dfe076da70c48d5b0e1d85e7202fe0b19e3abab94a103b65198ad",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/magic/magic-ref-10.webp",
+          "sha256": "30162655c67355aa056d668f92a8d26b8ee4d68949d7756be29fd6ab6746286c",
+          "titleDigest": "78a4e9b43b59f324d05fd33e78d6de8e153684d968c1ba848781814abaa3951c",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "sha256": "0ecf486ed31ff0a9ee2c18feff422800748648b21282a1340e0e3a61ff0c76ca",
+          "id": "latex",
+          "textDigest": "0b7ab7df9cf38d3e6fb18c679682821746e25c807670cd7e1261d1b9f6dd2a84"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "8bf79244298586b77847f773131c8284f54619cf15ec080948326f5672b77e46"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "sha256": "7d942f4358a286a4852007f424724b0355d0c641ed10ed15f881e263d866a4ae",
+          "id": "graysoft",
+          "textDigest": "d315a1773dab96df203f10017c79d66782a3bd22ec4e78682ee8ea5815efff75"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "35f0433856f6c11340d8e31f475ec578d2e795a49ec001850025636374b761ed",
+        "titleDigest": "1dc460c1a2791a4c6fd26ce584f8ed90d5f607606544f3faa5319752a3ee9735"
+      }
+    },
+    "qrwmcwrbefwtg89amqcdzn73": {
+      "slug": "optima",
+      "cover": {
+        "path": "assets/optima/optima-hero-r01.png",
+        "sha256": "59b2fd15c07009f3db026a6ef680a4d070a0447b1b40cf2c3628bfa79dd30886",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/optima/optima-gallery-01-side.webp",
+          "sha256": "bdc9e45f19a270ce60d5422d42a102ed8c72352312c2fab9cfcceafd9a9f0853",
+          "focus": 30,
+          "type": "side"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/optima/optima-ref-03.webp",
+          "sha256": "ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "titleDigest": "cabc813025f15dbc981ddd18d321ea044069926fde65f314810e4ee7254c8400",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/optima/optima-ref-04.webp",
+          "sha256": "3cd03e5aef53363540362b19951b723d977194df0ea50711aff38f6647e3b84b",
+          "titleDigest": "1386f575371ca91c7af62a7b3a6e3866d26210d44c3022f5250d1503704efcba",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/optima/optima-ref-05.webp",
+          "sha256": "16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
+          "titleDigest": "b12509d0a4f901b3ea91173700f8aa5dc576440ddb47e529895afc995f73dd4b",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/optima/optima-ref-06.webp",
+          "sha256": "d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
+          "titleDigest": "48be6165844bec6f6bfca0258d46aa64bfd942057234b371c54e64ab6cd26de9",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/optima/optima-ref-07.webp",
+          "sha256": "3bbef7326b629574de3f7b430a5b246cadaa3467d7273c63c8b8d39de0ad906a",
+          "titleDigest": "39b0f97b456757f53642d32275f08b1e18f8faba31354c021e075ef1d491fce6",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/optima/optima-ref-08.webp",
+          "sha256": "da195d6646502b728bfceec7d73411b13f118a25d547556aa52cfc1b82d62b01",
+          "titleDigest": "f5c1a3cdba05ff1e2ab09b0330a9c3b520b490be358f98b2108596d118a1dcf4",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/optima/optima-ref-09.webp",
+          "sha256": "62e4b2ea198427d623538c855dcdbead045d8471c0fe1c59aae93ad90981de5e",
+          "titleDigest": "08e296e76d77eeeee5b80db43715f8a5288cf2bcba163ea6af33f7b0b2df584f",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "sha256": "be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "id": "edge-ppu",
+          "textDigest": "7459a71a28cf0b21af03534309969b7dd70a4150ce73b9991f9d4780e91144ff"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "2717c148eceb33a8171eeb43db8f5adae181678688664e07baf5a846e3d6a976",
+        "titleDigest": "7f2d1ffaed126ac689270b115ad4b3d78a9c932a817bd730886caaf0b3650fa5"
+      }
+    },
+    "61395d8b537b1d3cf7b07bc0": {
+      "slug": "supreme-grey-soft",
+      "cover": {
+        "path": "assets/supreme-grey-soft/supreme-grey-soft-hero-r03.png",
+        "sha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/supreme-grey-soft/supreme-grey-soft-gallery-01-top.webp",
+          "sha256": "0a92d756a8ecf059688cd0e528d494072fbbcafb0109a11548a0eef928bb679e",
+          "focus": 56,
+          "type": "top"
+        },
+        {
+          "path": "assets/supreme-grey-soft/supreme-grey-soft-gallery-04-wide.png",
+          "sha256": "461749cdd3c56f85a34f5092ff6481ec0f17987a3dc199c1b8cfbda42a5a8b96",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-02.webp",
+          "sha256": "fadf93a59f6b13678cee852d27859d0917d1ed26cc83601a215a8b838261b0ca",
+          "titleDigest": "f84372b4781995fee04aa8a7269db913959f78602f05891d90d5b80d2b827431",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-01.webp",
+          "sha256": "e5d06c20a3d1308dc67b1af76d7512329568295a1170de8240887acbc0a28273",
+          "titleDigest": "3c94732f0b3b547042c635c0e43a30cb170486749b7c6d655153e3493e9b0cdc",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-03.webp",
+          "sha256": "4fe1a0d228f435df20c3e852ff7c967e96bc7b3ff27712b353999986ae459977",
+          "titleDigest": "661417832abfc90528d89fa2f8880eb71810a2c95c04e0f19f0b9d4ade3ee09c",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-04.webp",
+          "sha256": "e1fc793f37c800cecc29ecf4b4e34d0f21fcb40c5598a89cc0137b152e3e7dc3",
+          "titleDigest": "6f03aa8c7bb79d0743d976fc3697e918d8ec96781f32bfd5beb993aa1485003e",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-05.webp",
+          "sha256": "e1598ab4a7bd21d75a25474d200654300dca0cde6d05cc1dd788f3d628aed8db",
+          "titleDigest": "852a0828d46443bfc50cf7bed082211e7cf98c0809507ebb62eb94e9553e66da",
+          "dimensions": [
+            887,
+            887
+          ]
+        },
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-06.webp",
+          "sha256": "f79a31458e5d0a5b314b8cdf3834c43bd238abc5734a5d2b7a81819439aad443",
+          "titleDigest": "83dbdf3571ac1b54ee27fccb1ec593f2dd382e2c0e0f73cb363bbffd76d1230d",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-07.webp",
+          "sha256": "3f70f01f2a61b30b760008bdb8ccd2a0630e97e15ffad42a221d519f8a82f433",
+          "titleDigest": "53b2670e3bfaefba6af13e122d93d277fceb7072e8d1a51c0f40fe8df91f91c1",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-orto-medium-taupe-339.webp",
+          "sha256": "8a0d3dc59d1344be571f1791591a3d41b8830e2c9fc6e9a5dd80bac38c76dafa",
+          "id": "orto",
+          "textDigest": "80a0fd3dd211f089baa22e757bddfb7a9c59fe97e2d6b381c7bc4a9e420662a2"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-forplit.webp",
+          "sha256": "0414381c1cdfae5feb7bdf62f18e366a4d4ca549a3d8ec8c1f85f746786ab610",
+          "id": "forplit",
+          "textDigest": "e053843556e756cb6c724aa358d24190c0f4f8debba9ace63977bf11733902a4"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "8bf79244298586b77847f773131c8284f54619cf15ec080948326f5672b77e46"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "sha256": "1c0db536991150a36b1ead8da730381204fe5fa6681d1f55427b7d37babeb6d3",
+          "id": "rebond",
+          "textDigest": "d5c0287e8ff75a0fe2fbc6a5b986ea0f4d11a87cb1acbb7214ada375b612ebf3"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "sha256": "7d942f4358a286a4852007f424724b0355d0c641ed10ed15f881e263d866a4ae",
+          "id": "graysoft",
+          "textDigest": "d315a1773dab96df203f10017c79d66782a3bd22ec4e78682ee8ea5815efff75"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "d70f89af63554cf2dd0eb5a55e4cca0fbcc971c9a62654f7e2d86df2fa028e8a",
+        "titleDigest": "099b59c23baab1907700576d922f620b3b637ccde51ad71ed83a3ee62eadf996"
+      }
+    },
+    "glqgd2uepshxn1u8ecxt953i": {
+      "slug": "twin",
+      "cover": {
+        "path": "assets/twin/twin-hero-r01.png",
+        "sha256": "7b70a976d541dc83d49dd0a328ec4540589bc54dd55585225e482956f4dfff68",
+        "focus": 84,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "none"
+      },
+      "interiors": [
+        {
+          "path": "assets/twin/twin-gallery-04-wide.webp",
+          "sha256": "60cb76e609c8dc3df3790897f88a31c72869f5404273a53d880360a0c2295480",
+          "focus": 50,
+          "type": "wide"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/twin/twin-ref-03.webp",
+          "sha256": "ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "titleDigest": "eef5a53eed1a9005b9d3051f5af8bcf53fbce428ab547d0ececc2e513f373039",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/twin/twin-ref-04.webp",
+          "sha256": "e0a46c5bea2325d49e16e5657d4b38b9ab347e9ecf03797d9214c07568cd6b0b",
+          "titleDigest": "0f15aa4eb227355b0798e9efd5603999e0bcb4644ed36c36cb5cf291857fcade",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/twin/twin-ref-05.webp",
+          "sha256": "16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
+          "titleDigest": "69e5bc4ff7c230f19f98eba58b9e2c92f2592a71071f8b3128a3ee5e2d829f2e",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/twin/twin-ref-06.webp",
+          "sha256": "d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
+          "titleDigest": "fd869855ed94578cea21bfb2ebbaf8a54c5fa4f1c4a9f2e3caa852b23f095de1",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/twin/twin-ref-07.webp",
+          "sha256": "85e5a8388219af5e59f784bcef7505b1f04387844a71baf95da0ab630993972f",
+          "titleDigest": "37c25316b4ec6697f73e4de94a290070553fc277357ad08e50a91c6a06772906",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/twin/twin-ref-08.webp",
+          "sha256": "ee66f51625cc78793ecb2cf114a2f2446059e5974f4be7071bb79a2fb223f7af",
+          "titleDigest": "125f3c432f0c08b5688a1a5afffc5ce61a85533e11543c0d2e3bb1d6a0ee5050",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/twin/twin-ref-09.webp",
+          "sha256": "c2626247c112fcbeceda6dcbadb12a0d6c3955c1975cb4e19228737eb6eca4d4",
+          "titleDigest": "0c7d86f38ef995e8552e95fcd3d7fed748026cf3a233d3d844ec6c539f8d51d2",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "sha256": "be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "id": "edge-ppu",
+          "textDigest": "7459a71a28cf0b21af03534309969b7dd70a4150ce73b9991f9d4780e91144ff"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "f2d32f5103dfdf013330b5ba0718b3d4bc3f70db46d3b2ff2410305853552e40",
+        "titleDigest": "6cd7901ce01f6a7c83e6dc47ada622c3e1afb6f7bf9af59ee604386d610775f0"
+      }
+    },
+    "ivu2ryslozcd5nl54dm20t2b": {
+      "slug": "advance",
+      "cover": {
+        "path": "assets/advance/advance-hero-r01.png",
+        "sha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8",
+        "focus": 42,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "mode": "embedded"
+      },
+      "interiors": [
+        {
+          "path": "assets/advance/advance-gallery-03-wide.webp",
+          "sha256": "64dbcd77822c86d327de3f73057f3c88cb5f37dbec044a0bf70c3224e3957ad4",
+          "focus": 50,
+          "type": "wide"
+        },
+        {
+          "path": "assets/advance/advance-gallery-02-medium.webp",
+          "sha256": "37fb58b82d4b4325e2a0bf616c613157b5731474c442c33dd6194c1dbe57a6ce",
+          "focus": 54,
+          "type": "medium"
+        }
+      ],
+      "gallery": [
+        {
+          "path": "choice-r01/products/advance/advance-ref-03.webp",
+          "sha256": "ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "titleDigest": "32f18bd2f30250f90ecbbf141b61fcd310d9a1ccdf3ba4f90315e5459661d4a1",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/advance/advance-ref-04.webp",
+          "sha256": "679dd5f2527db7d708fcb3b67105709dd882953d8e706972ac1658c6c350fb9f",
+          "titleDigest": "b901bb919a0730739189041086a669f271de5e3fed7d69adccdfecfd240f025e",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/advance/advance-ref-05.webp",
+          "sha256": "16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
+          "titleDigest": "60ab5f9682a86ef27793ffc35fa740c2b35ecdfd208a3f6cee5c03b51e2b035c",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "path": "choice-r01/products/advance/advance-ref-06.webp",
+          "sha256": "d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
+          "titleDigest": "f1da1104a3981d90160da22cf1891ea08e03222e8d1a8af5145badf1d7d5c33a",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ],
+      "cutaways": [
+        {
+          "path": "choice-r01/products/advance/advance-ref-07.webp",
+          "sha256": "ef4b9872399897d1c3268dd505ffcb611449a0560bfb18a7961db22745d0faa8",
+          "titleDigest": "f1f656ffdde3e32e9b29daf004d01e224d8cee3b79bd79a43cda334d7804d757",
+          "dimensions": [
+            1167,
+            1167
+          ]
+        },
+        {
+          "path": "choice-r01/products/advance/advance-ref-08.webp",
+          "sha256": "e9cab1a6ebd71c30a1c2d7bcd4a082e87007edac433a70c4861a6404169121ab",
+          "titleDigest": "d5b21dd61e6ba6967eaf89c62ba2aca5bf844ff6f2aac2233e7cf6db8e32c660",
+          "dimensions": [
+            615,
+            615
+          ]
+        },
+        {
+          "path": "choice-r01/products/advance/advance-ref-09.webp",
+          "sha256": "12a9b4f8a8bf4d4c9524dd325b8b9b38380d9277914c44ace35769ca6311bf90",
+          "titleDigest": "a23ce57a2f36f6cafd2117350aa43a33f5b39fab3696d10afd8486e077025638",
+          "dimensions": [
+            560,
+            560
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "path": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "sha256": "15fa37bce1f4637510070e4d7d991aceacf17af1409234943e0bc96c045edf9d",
+          "id": "flexi",
+          "textDigest": "bca6f83212f7f819ab6b19afa3552c3ae710ea517e05a22a203d3539eb0a4ee9"
+        },
+        {
+          "path": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "sha256": "eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "id": "coir",
+          "textDigest": "1d1c5dc11b2dfe98b2d5613c062ce02df9838b192aa36e15b48273621e5e642e"
+        },
+        {
+          "path": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "sha256": "411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "id": "felt",
+          "textDigest": "1bef4890bd5bbe47c26fbc1496ae5a6c4fefbc7ebab6238248d7e4099a9b773b"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-pocket.webp",
+          "sha256": "321ca2adcd2928be2bf6275f5c7d8d997987d40dfe831ee9d46b13684a4a9ecd",
+          "id": "springs",
+          "textDigest": "4b953dbbce1a068e7a8a1cde63fdc666cc4a1b8c65a7b7b62988ea5f7e7f1970"
+        },
+        {
+          "path": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "sha256": "be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "id": "edge-ppu",
+          "textDigest": "7459a71a28cf0b21af03534309969b7dd70a4150ce73b9991f9d4780e91144ff"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-knit.webp",
+          "sha256": "b16a86e2111aeee3b03784d85e719bf6e98701a3ae8723647501b8c6e0b0e30f",
+          "id": "knit",
+          "textDigest": "ec6cecc601596dc6c17ae492c6095e3a2bc3468c4e8651a8355e9ea395c8f0a1"
+        },
+        {
+          "path": "materials-r01/assets/grassi-material-matting.webp",
+          "sha256": "f716bfdafce23fcfe5b55d95dd2baa13ed93e3179e2789654e2a8065692ba028",
+          "id": "matting",
+          "textDigest": "c81ada44852378d56bf2ee118284f00dbc72bbe32eb160a46cb426b6005a9563"
+        }
+      ],
+      "location": {
+        "status": "passport",
+        "linesDigest": "2542b73ce0b13e2edb35a5f97149e6e2996bd85388128ba85e9ca6c05a163216",
+        "titleDigest": "9398eedad2c24cfa10efb686ed58c9d3092018a987e765c93226f1559d1b97a1"
+      }
+    }
+  }
+}

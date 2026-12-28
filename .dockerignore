@@ -8,6 +8,11 @@ strapi-catalog/.env.*
 .git
 .gitignore
 *.md
+docs/catalog-next-update.md
+docs/catalog-passport-handoff.md
+docs/catalog-sanitation-*.md
+docs/catalog-passport-dev-files.txt
+docs/superpowers
 node_modules
 strapi-catalog/node_modules
 dist
