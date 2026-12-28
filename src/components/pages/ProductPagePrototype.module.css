@@ -37,6 +37,44 @@
   object-position: center;
 }
 
+/* Designer's wide passport composition (1901 × 761 reference).
+   Keep the checked-in square art direction for mobile. */
+@media (min-width: 901px) {
+  .productCover[data-cover-passport='true'] { aspect-ratio: 5 / 2; }
+  .productCover[data-cover-passport='true'] > picture > img { object-position: center top; }
+}
+.productCover[data-cover-passport='true'][data-cover-present='true']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: rgb(0 0 0 / 25%);
+}
+.productCover[data-cover-present='false'] .coverWordmark {
+  color: var(--color-text, #273c34);
+  filter: none;
+}
+
+.coverWordmark {
+  position: absolute;
+  z-index: 2;
+  left: 4cqw;
+  bottom: 3cqw;
+  width: 92cqw;
+  height: clamp(24px, 7.9cqw, 128px);
+  display: block;
+  pointer-events: none;
+  color: #fff;
+  filter: drop-shadow(0 1px 5px #0005);
+}
+.coverWordmark[data-has-location='true'] { width: 66cqw; }
+.coverWordmark text {
+  font-family: var(--font-bounded);
+  font-size: 100px;
+  font-weight: 400;
+  letter-spacing: -.042em;
+}
 .coverLocation {
   position: absolute;
   z-index: 2;
@@ -46,11 +84,11 @@
   align-items: center;
   gap: 0.4762cqw;
   color: #fff;
-  font-family: var(--font-family-bounded, inherit);
+  font-family: var(--font-family, Nunito, sans-serif);
   font-size: 0.7143cqw;
-  line-height: 1.8;
-  letter-spacing: 0;
-  pointer-events: none;
+  line-height: 1.48;
+  letter-spacing: .01em;
+  text-shadow: 0 1px 4px #14130fba, 0 1px 12px #171109c9;
 }
 
 .coverLocation p {
@@ -58,6 +96,8 @@
   white-space: nowrap;
 }
 
+.coverLocation p > span { display: block; }
+.coverLocation p > span:first-child { font-weight: 700; font-size: 1.13em; }
 .coverLocationLine {
   display: block;
   flex: 0 0 auto;
@@ -292,6 +332,10 @@
   background: var(--color-bg-beige);
 }
 
+.characteristicsBlock[data-has-characteristics-media='false'] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .characteristicsText {
   --prototype-panel-padding: clamp(32px, 4vw, 56px);
   box-sizing: border-box;
@@ -409,6 +453,11 @@
 .characteristicsMedia[data-media-count='1'] {
   grid-template-columns: minmax(0, 1fr);
 }
+
+.characteristicsMedia[data-media-count='3'] {
+  grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr));
+}
+.characteristicsMedia[data-media-count='3'] > :first-child { grid-column: 1 / -1; }
 
 .characteristicsMedia[data-media-count='4'] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1026,11 +1075,19 @@
     margin-bottom: 32px;
   }
 
+  .coverWordmark {
+    left: 4cqw;
+    bottom: 24px;
+  }
+  .coverWordmark[data-has-location='true'] {
+    width: 92cqw;
+    bottom: 105px;
+  }
   .coverLocation {
     right: 24px;
     bottom: 24px;
-    gap: 4px;
-    font-size: 8px;
+    gap: 8px;
+    font-size: clamp(10px, 2.45cqw, 12px);
   }
 
   .coverLocationLine {

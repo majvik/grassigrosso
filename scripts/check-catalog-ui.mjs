@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { readFileSync } from 'node:fs'
 import {
   cleanupChromeSession,
   delay,
@@ -68,6 +69,10 @@ function mediaStem(url) {
   return filename.replace(/\.[^.]+$/, '')
 }
 
+function readFixture(name) {
+  return JSON.parse(readFileSync(new URL(`./fixtures/${name}.json`, import.meta.url), 'utf8'))
+}
+
 try {
   if (!runBrowser) {
     console.log(`Catalog UI smoke skipped for remote deploy: ${baseUrl}/catalog`)
@@ -78,8 +83,27 @@ try {
   const feedResponse = await fetch(`${baseUrl}/api/catalog/products`)
   if (!feedResponse.ok) throw new Error(`catalog feed returned HTTP ${feedResponse.status}`)
   const feed = await feedResponse.json()
+  const { models: passports } = readFixture('catalog-passport-content')
+  const { assets: sourceAssets } = readFixture('catalog-passport-assets')
+  const { models: coverMedia } = readFixture('catalog-designer-media')
+  const passportBySlug = new Map(passports.map((model) => [model.slug, model]))
+  const coversBySlug = new Map(coverMedia.map((model) => [model.slug, model]))
+  const assetStem = ({ source }) => mediaStem(sourceAssets[source].filename)
+  const primaryGalleryStem = (slug) => {
+    const model = passportBySlug.get(slug)
+    return model.interiors.length ? mediaStem(model.interiors[0]) : assetStem(model.gallery[0])
+  }
+  const coverStemFor = (slug, slot) => mediaStem(coversBySlug.get(slug)[slot === 'mobile' ? 'coverMobile' : 'coverDesktop'].filename)
+  // Expectations come from the approved designer manifest, not from the feed under test.
   const productsBySlug = new Map(feed.items.map((item) => [item.slug, item]))
-  const primaryGalleryStem = (slug) => mediaStem(productsBySlug.get(slug).gallery[0].src)
+  for (const { slug, coverTitle, locationLines, locationStatus } of passports) {
+    const location = productsBySlug.get(slug)?.pageCoverLocation
+    const lines = [location?.place, location?.coordinates, location?.dateTime, location?.sunPosition]
+    if (location?.coverTitle !== coverTitle || location.locationStatus !== locationStatus
+      || JSON.stringify(lines) !== JSON.stringify(locationLines)) {
+      failures.push(`${slug}: feed cover title or geolocation differs from its approved passport`)
+    }
+  }
 
   session = await startCatalogChromeSession(baseUrl)
   session.chrome.on('exit', (code, signal) => {
@@ -150,7 +174,7 @@ try {
     const image = document.querySelector('[data-catalog-card-media][data-product-slug="davos"] img')
     if (!image || !image.complete || image.naturalWidth === 0) return false
     const current = new URL(image.currentSrc || image.src, location.href).pathname
-    return current.startsWith(${JSON.stringify(`/uploads/responsive/${primaryGalleryStem('davos')}--catalog-card`)})
+    return current.startsWith(${JSON.stringify(`/uploads/responsive/${coverStemFor('davos', 'mobile')}--catalog-card`)})
       ? {
           current,
           usesOnlyCardSizes: [...image.parentElement.querySelectorAll('[srcset]')]
@@ -274,13 +298,35 @@ try {
   await waitFor(evaluate, 'returning product uses the updated title',
     `document.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === 'Аспект'`)
 
+  for (const [slug, title] of [
+    ['aspect', 'Аспект'],
+    ['ortofoam-standard', 'Орто Фоам'],
+    ['ortofoam-plus', 'Орто Фоам Плюс'],
+    ['premier', 'Премьер'],
+    ['relax-trend', 'Релакс'],
+  ]) {
+    const noSource = productsBySlug.get(slug)
+    if (noSource?.pageCharacteristicsMedia?.length || noSource?.pageCharacteristicsViewerEnabled) {
+      failures.push(`${slug}: feed supplies cutaway media or enables viewer without designer source`)
+    }
+    await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
+    await waitFor(evaluate, `${slug} keeps characteristics text without a fabricated cutaway`, `(() => {
+      const page = document.querySelector('[data-product-prototype]')
+      const band = page?.querySelector('[data-product-info-band]')
+      return page?.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === ${JSON.stringify(title)}
+        && band?.querySelector('h3')?.textContent.trim() === 'Характеристики'
+        && !band.querySelector('picture[data-media-slot="product-characteristics"], [data-product-characteristics-gallery-trigger]')
+    })()`)
+  }
+
+  const magicSliderStem = primaryGalleryStem('magic')
+  const magicCutawayStems = passportBySlug.get('magic').cutaways.map(assetStem)
   for (const [width, height, coverSlot, sliderSlot] of [
     [1440, 900, 'desktop', 'product-slider-wide'],
     [800, 900, 'mobile', 'product-slider-wide'],
     [390, 700, 'mobile', 'product-slider'],
   ]) {
-    const coverField = coverSlot === 'mobile' ? 'pageCoverMobile' : 'pageCoverDesktop'
-    const coverStem = mediaStem(productsBySlug.get('magic')[coverField].src)
+    const coverStem = coverStemFor('magic', coverSlot)
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 2, mobile: coverSlot === 'mobile' })
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=magic` })
     await waitFor(evaluate, `Magic uses its own gallery and characteristics at ${width}px`, `(() => {
@@ -291,24 +337,24 @@ try {
         && new URL(image.currentSrc, location.href).pathname.startsWith('/uploads/responsive/' + stem)
         && image.currentSrc.includes('--' + slot)
       if (!loaded(cover, ${JSON.stringify(coverStem)}, ${JSON.stringify(`product-cover-${coverSlot}`)})) return false
-      if (!loaded(slider, 'TREND_Magic_canonical_', ${JSON.stringify(sliderSlot)})) {
+      if (!loaded(slider, ${JSON.stringify(magicSliderStem)}, ${JSON.stringify(sliderSlot)})) {
         slider?.scrollIntoView({ block: 'center' })
         return false
       }
       characteristics.at(-1)?.scrollIntoView({ block: 'center' })
-      return slider.currentSrc.includes('TREND_Magic_canonical_v3_05_')
-        && slider.currentSrc.includes('@2x.')
+      const cutawayStems = ${JSON.stringify(magicCutawayStems)}
+      return slider.currentSrc.includes('@2x.')
         && ![...slider.parentElement.querySelectorAll('[srcset]')].some((source) => source.srcset.includes('--product-fullscreen'))
-        && !performance.getEntriesByType('resource').some(({name}) => name.includes('TREND_Magic_canonical_v3_05_') && name.includes('--product-fullscreen'))
-        && characteristics.length === 4
-        && characteristics.every((image) => loaded(image, 'TREND_Magic_canonical_', 'product-characteristics'))
+        && !performance.getEntriesByType('resource').some(({name}) => name.includes(${JSON.stringify(magicSliderStem)}) && name.includes('--product-fullscreen'))
+        && characteristics.length === cutawayStems.length
+        && characteristics.every((image, index) => loaded(image, cutawayStems[index], 'product-characteristics'))
     })()`, 30000)
     await evaluate(`document.querySelector('[data-product-slider-gallery-trigger]')?.click()`)
     const modalSlot = width <= 540 ? 'product-fullscreen-mobile' : 'product-fullscreen'
     await waitFor(evaluate, `Magic requests the fullscreen image after opening the gallery at ${width}px`, `(() => {
       const image = document.querySelector('[data-product-fullscreen-gallery] picture img')
       return image?.complete && image.naturalWidth > 0
-        && image.currentSrc.includes('TREND_Magic_canonical_v3_05_')
+        && image.currentSrc.includes(${JSON.stringify(magicSliderStem)})
         && image.currentSrc.includes(${JSON.stringify(`--${modalSlot}@2x.`)})
     })()`)
   }
@@ -328,38 +374,44 @@ try {
     if (!mediaFallback) failures.push(`${slug} did not render its saved Strapi media`)
   }
 
-  const { identifier: enableCharacteristicsViewerFixture } = await send('Page.addScriptToEvaluateOnNewDocument', {
-    source: `(() => {
-      const fetchProductFeed = window.fetch.bind(window)
-      window.fetch = async (input, options) => {
-        const response = await fetchProductFeed(input, options)
-        if (input !== '/api/catalog/products' || !response.ok) return response
-        const feed = await response.json()
-        const product = feed.items.find((item) => item.slug === 'davos')
-        if (product) product.pageCharacteristicsViewerEnabled = true
-        return Response.json(feed)
-      }
-    })()`,
-  })
-  await send('Page.navigate', { url: `${baseUrl}/catalog?product=davos` })
-  const clearedDavos = await waitFor(evaluate, 'Davos uses the saved gallery and cover', `(() => {
+  for (const [slug, status] of [['balance', 'study'], ['davos', 'passport']]) {
+    const { coverTitle, locationLines } = passportBySlug.get(slug)
+    await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
+    await waitFor(evaluate, `${slug} renders its model title and geotag over its cover`, `(() => {
+      const hero = document.querySelector('[data-product-cover-image]')
+      const title = hero?.querySelector('[data-product-cover-title]')
+      const location = hero?.querySelector('[data-product-cover-location]')
+      const lines = [...(location?.querySelectorAll('p span') || [])].map((span) => span.textContent)
+      const width = (node) => node?.getBoundingClientRect().width || 0
+      return title?.textContent === ${JSON.stringify(coverTitle)}
+        && title.getAttribute('aria-label') === ${JSON.stringify(coverTitle)}
+        && JSON.stringify(lines) === JSON.stringify(${JSON.stringify(locationLines)})
+        && location.getAttribute('aria-label') === ${JSON.stringify(status === 'study' ? 'Предложенная локация и свет' : 'Из паспорта интерьера')}
+        && width(title) > 0 && width(location) > 0
+    })()`)
+  }
+
+  const davos = passportBySlug.get('davos')
+  const davosCutawayStems = davos.cutaways.map(assetStem)
+  const davosMaterialCards = davos.materials.map((material) => [material.title, assetStem(material)])
+  await waitFor(evaluate, 'Davos renders its saved interior, cover and sourced material cards', `(() => {
     const slider = document.querySelector('picture[data-media-slot="product-slider"] img')
     const cover = document.querySelector('img[data-product-cover-media]')
-    if (!slider || !cover || !slider.complete || slider.naturalWidth === 0) return false
-    const sliderUrl = new URL(slider.currentSrc, location.href).pathname
-    const coverUrl = new URL(cover.currentSrc, location.href).pathname
-    return sliderUrl.includes('/uploads/responsive/') && sliderUrl.includes('--product-slider-wide')
-      && coverUrl.includes('/uploads/responsive/') && coverUrl.includes('--product-cover-desktop')
-      && !document.querySelector('[data-product-editorial-gallery]')
-      ? { sliderUrl, coverUrl }
-      : false
+    const cards = [...document.querySelectorAll('[data-product-editorial-gallery] figure')]
+    if (!slider?.complete || !cover?.complete || !cover.naturalWidth || !slider.naturalWidth) return false
+    const sourcePath = (image) => new URL(image.currentSrc, location.href).pathname
+    const expectedCards = ${JSON.stringify(davosMaterialCards)}
+    return sourcePath(slider).startsWith(${JSON.stringify(`/uploads/responsive/${primaryGalleryStem('davos')}--product-slider-wide`)})
+      && sourcePath(cover).startsWith(${JSON.stringify(`/uploads/responsive/${coverStemFor('davos', 'desktop')}--product-cover-desktop`)})
+      && cards.length === expectedCards.length
+      && cards.every((card, index) => card.querySelector('strong')?.textContent === expectedCards[index][0]
+        && [...card.querySelectorAll('picture[data-media-slot="product-material"] [srcset]')].some((source) => source.srcset.includes(expectedCards[index][1] + '--product-material')))
   })()`, 30000)
-  if (!clearedDavos) failures.push('Davos did not load its saved gallery and cover')
 
   for (const [width, height] of [[1440, 900], [390, 700]]) {
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 2, mobile: width < 540 })
     await evaluate(`document.querySelector('[data-product-characteristics-gallery-trigger]')?.click()`)
-    for (let slide = 0; slide < 4; slide++) {
+    for (let slide = 0; slide < davosCutawayStems.length; slide++) {
       const expectedVariant = width < 540 ? '--product-fullscreen-mobile@2x.' : '--product-fullscreen@2x.'
       const previous = slide ? await evaluate(`document.querySelector('[data-product-fullscreen-gallery] picture img')?.currentSrc`) : null
       if (slide) await evaluate(`document.querySelector('[data-product-fullscreen-gallery] [aria-label="Следующее изображение"]')?.click()`)
@@ -368,7 +420,7 @@ try {
         const picture = dialog?.querySelector('picture[data-media-slot="product-fullscreen"]')
         const image = picture?.querySelector('img')
         if (!image?.naturalWidth || !image.complete
-          || !image.currentSrc.includes('/uploads/responsive/')
+          || !image.currentSrc.includes(${JSON.stringify(`/uploads/responsive/${davosCutawayStems[slide]}`)})
           || !image.currentSrc.includes(${JSON.stringify(expectedVariant)}) || image.currentSrc === ${JSON.stringify(previous)}) return false
         const photo = image.getBoundingClientRect()
         const stage = picture.parentElement.getBoundingClientRect()
@@ -384,7 +436,19 @@ try {
   }
   await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false })
 
-  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: enableCharacteristicsViewerFixture })
+  const { identifier: disableCharacteristicsViewerFixture } = await send('Page.addScriptToEvaluateOnNewDocument', {
+    source: `(() => {
+      const request = window.fetch.bind(window)
+      window.fetch = async (input, options) => {
+        const response = await request(input, options)
+        if (typeof input !== 'string' || !input.startsWith('/api/catalog/products') || !response.ok) return response
+        const feed = await response.json()
+        const product = feed.items.find((item) => item.slug === 'davos')
+        if (product) product.pageCharacteristicsViewerEnabled = false
+        return Response.json(feed)
+      }
+    })()`,
+  })
   await send('Page.navigate', { url: `${baseUrl}/catalog?product=davos` })
   await waitFor(evaluate, 'disabled characteristics viewer keeps images without opening a dialog', `(() => {
     const images = [...document.querySelectorAll('[data-product-info-band] picture[data-media-slot="product-characteristics"] img')]
@@ -395,6 +459,35 @@ try {
   })()`)
   await evaluate(`document.querySelector('[data-product-slider-gallery-trigger]')?.click()`)
   await waitFor(evaluate, 'main slider still opens the fullscreen gallery', `Boolean(document.querySelector('[data-product-fullscreen-gallery]'))`)
+  await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: disableCharacteristicsViewerFixture })
+
+  const threeCutawayStems = passportBySlug.get('relax-plus').cutaways.map(assetStem)
+  for (const [width, height] of [[1440, 900], [390, 700]]) {
+    await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 540 })
+    await send('Page.navigate', { url: `${baseUrl}/catalog?product=relax-plus` })
+    await waitFor(evaluate, `Relax Plus renders exactly three cutaways in a 1+2 grid at ${width}px`, `(() => {
+      const grid = document.querySelector('[data-product-info-band] figure[data-media-count="3"]')
+      const buttons = [...(grid?.querySelectorAll('[data-product-characteristics-gallery-trigger]') || [])]
+      const expected = ${JSON.stringify(threeCutawayStems)}
+      if (buttons.length !== 3 || expected.length !== 3) return false
+      grid.scrollIntoView({ block: 'center' })
+      if (!buttons.every((button, index) => {
+        const image = button.querySelector('img')
+        return image?.complete && image.naturalWidth > 0
+          && image.currentSrc.includes(expected[index] + '--product-characteristics')
+      })) return false
+      const [top, left, right] = buttons.map((button) => button.getBoundingClientRect())
+      return top.bottom <= left.top && Math.abs(left.top - right.top) < 1
+        && left.right <= right.left && Math.abs(top.width - (right.right - left.left)) < 1
+    })()`)
+    await evaluate(`document.querySelectorAll('[data-product-characteristics-gallery-trigger]')[2]?.click()`)
+    await waitFor(evaluate, `Relax Plus opens the selected third cutaway at ${width}px`, `(() => {
+      const image = document.querySelector('[data-product-fullscreen-gallery] picture img')
+      return image?.complete && image.naturalWidth > 0
+        && image.currentSrc.includes(${JSON.stringify(threeCutawayStems[2])} + '--product-fullscreen')
+    })()`)
+  }
+  await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false })
 
   await send('Page.navigate', { url: `${baseUrl}/catalog?product=orient` })
   await waitFor(evaluate, 'legacy compatibility product restored for remaining checks', `Boolean(document.querySelector('.catalogue-new-shared-product[data-product-editorial]:not([hidden])'))`, 30000)
@@ -596,6 +689,7 @@ try {
         } }
         if (product?.gallery[0]) product.gallery[0].responsive = responsive
         if (product?.pageCoverDesktop) product.pageCoverDesktop.responsive = responsive
+        if (product?.pageCoverMobile) product.pageCoverMobile.responsive = responsive
         return Response.json(feed)
       }
     })()`,

@@ -92,6 +92,7 @@
     "check:catalog-recommended-section": "node scripts/check-catalog-recommended-section.mjs",
     "check:download-catalog-layout": "node scripts/check-download-catalog-layout.mjs",
     "check:catalog-ui": "node scripts/check-catalog-ui.mjs",
+    "check:catalog-listing-photos": "node scripts/check-catalog-listing-photos.mjs",
     "check:catalog-smart-selector": "node scripts/check-catalog-smart-selector.mjs",
     "check:modal-system": "node scripts/check-modal-system.mjs",
     "check:catalog-smart-select-api": "node scripts/check-catalog-smart-select-api.mjs",

@@ -143,6 +143,8 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '', job
     sourceSlots.set(filename, existing)
   }
   for (const item of snapshot.items || []) {
+    const cardCover = item.pageCoverMobile?.type === 'image' ? item.pageCoverMobile : item.pageCoverDesktop
+    if (cardCover?.type === 'image') addSource(cardCover.fallbackSrc || cardCover.src, ['catalog-card'])
     for (const media of item.gallery || []) {
       const url = media.fallbackSrc || media.src
       if (media.type === 'image') addSource(url, ['catalog-card'])

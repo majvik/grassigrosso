@@ -131,23 +131,29 @@
         "width": 1664,
         "height": 936,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 911,
+          "top": 536,
+          "width": 142,
+          "height": 118
+        }
       },
       "labelLayer": null,
       "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-orient-plus-desktop-805869e859ee0c0d.webp",
-          "sha256": "805869e859ee0c0d4d8c06bf6e1db283fc802d2bf533b4eac9e1a231a645816f",
-          "width": 2185,
-          "height": 936,
+          "filename": "designer-orient-plus-desktop-4c75a8761f89a672.webp",
+          "sha256": "4c75a8761f89a6726816b4f597184f94034ebe7f813ba61f4f28f0a252b6c50d",
+          "width": 1664,
+          "height": 713,
           "sourceSha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19"
         },
         "mobile": {
-          "filename": "designer-orient-plus-mobile-54868593af3ee3de.webp",
-          "sha256": "54868593af3ee3de0fee7683c83abd2a35d83f830ed9f1922d87710d18969ce0",
-          "width": 1664,
-          "height": 1664,
+          "filename": "designer-orient-plus-mobile-642e233d30769b06.webp",
+          "sha256": "642e233d30769b06f0350152f6364e477994dade13ac471411cc8fa68f0806d0",
+          "width": 936,
+          "height": 936,
           "sourceSha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19"
         },
         "gallery": []
@@ -213,7 +219,13 @@
         "width": 2240,
         "height": 1260,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 974,
+          "top": 694,
+          "width": 191,
+          "height": 163
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -229,17 +241,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-grand-desktop-58ff16a4a897f1ee.webp",
-          "sha256": "58ff16a4a897f1ee820390db3a39d2f2dff0e1cce166c64c2e835ec62f01ac30",
-          "width": 2880,
-          "height": 1234,
+          "filename": "designer-grand-desktop-feffe4ba2abfadb9.webp",
+          "sha256": "feffe4ba2abfadb9a577177c1a30bdb2fc457036573b7e742341a4170f8d3d4f",
+          "width": 2240,
+          "height": 960,
           "sourceSha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0"
         },
         "mobile": {
-          "filename": "designer-grand-mobile-6fb4bedff0439f97.webp",
-          "sha256": "6fb4bedff0439f9762d52ec1c44b0c1569e5a5fe4ddaf196cf402fe5c3e32996",
-          "width": 1800,
-          "height": 1800,
+          "filename": "designer-grand-mobile-04e95eda30c036d9.webp",
+          "sha256": "04e95eda30c036d927599ea6b778381a318c0586bfdc0a7652df466e3c735449",
+          "width": 1260,
+          "height": 1260,
           "sourceSha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0"
         },
         "gallery": [
@@ -369,23 +381,29 @@
         "width": 1600,
         "height": 900,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 1076,
+          "top": 368,
+          "width": 304,
+          "height": 164
+        }
       },
       "labelLayer": null,
       "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-sky-foam-desktop-3d321864243fe784.webp",
-          "sha256": "3d321864243fe7842af9e5b40e0ed30ae2e413626b60187b34d79d8cae6d6f9f",
-          "width": 2100,
-          "height": 900,
+          "filename": "designer-sky-foam-desktop-b089f2c57106f6f5.webp",
+          "sha256": "b089f2c57106f6f5fe1520f3b623d0d1b57c1fe7e8f5aee938a2b5c6bca56f20",
+          "width": 1600,
+          "height": 686,
           "sourceSha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76"
         },
         "mobile": {
-          "filename": "designer-sky-foam-mobile-816c4fb53121f34d.webp",
-          "sha256": "816c4fb53121f34dcc73c20ed2687dc28c390fe7fed9a5b8ebda8b4e4b330959",
-          "width": 1600,
-          "height": 1600,
+          "filename": "designer-sky-foam-mobile-6e7d0940d5f11e14.webp",
+          "sha256": "6e7d0940d5f11e146bdf22e8fb11519af0eaf1c652c18acf732f13ba837beae2",
+          "width": 900,
+          "height": 900,
           "sourceSha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76"
         },
         "gallery": []
@@ -559,7 +577,13 @@
         "width": 1824,
         "height": 1026,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 597,
+          "top": 483,
+          "width": 252,
+          "height": 183
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -584,17 +608,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-davos-desktop-3709f75062fb151f.webp",
-          "sha256": "3709f75062fb151fab67d08141616f2c5722d1bc04fa6561a95400bf6e4e4cc5",
-          "width": 2395,
-          "height": 1026,
+          "filename": "designer-davos-desktop-f58c00d99a591926.webp",
+          "sha256": "f58c00d99a5919265b6e1c41a99534bec218494f458211d7a604452f7b4d1040",
+          "width": 1824,
+          "height": 782,
           "sourceSha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac"
         },
         "mobile": {
-          "filename": "designer-davos-mobile-188fc8c2c0f34d58.webp",
-          "sha256": "188fc8c2c0f34d588ba2ec467529862552189c07a7515dccf3c9746859cb7358",
-          "width": 1800,
-          "height": 1800,
+          "filename": "designer-davos-mobile-8f223ab55f3a6477.webp",
+          "sha256": "8f223ab55f3a6477d3c16492ac416bb1ed0944706adfbde46de4626e0c75fa25",
+          "width": 1026,
+          "height": 1026,
           "sourceSha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac"
         },
         "gallery": [
@@ -729,7 +753,13 @@
         "width": 2240,
         "height": 1260,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 1299,
+          "top": 554,
+          "width": 202,
+          "height": 174
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -763,17 +793,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-discovery-desktop-ac6a55dcce596c41.webp",
-          "sha256": "ac6a55dcce596c41e8ded55ce2804f894d5df26e60d50bd6336fe96afc937bac",
-          "width": 2880,
-          "height": 1234,
+          "filename": "designer-discovery-desktop-93df0a9b082d75ba.webp",
+          "sha256": "93df0a9b082d75ba06243a5cb9e161e41513ef2fffd54c70e33ce623aa09e064",
+          "width": 2240,
+          "height": 960,
           "sourceSha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13"
         },
         "mobile": {
-          "filename": "designer-discovery-mobile-2a9a6c09c1ebf906.webp",
-          "sha256": "2a9a6c09c1ebf906d1950695a9a1ee38ae5a552c7666f4d6e71af5e92bce1e30",
-          "width": 1800,
-          "height": 1800,
+          "filename": "designer-discovery-mobile-5c5859b576eb8652.webp",
+          "sha256": "5c5859b576eb86520fd5293402cf02cbd1163d7ed993ef7e49c07761c7836adc",
+          "width": 1260,
+          "height": 1260,
           "sourceSha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13"
         },
         "gallery": [
@@ -955,7 +985,13 @@
         "width": 1520,
         "height": 855,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 661,
+          "top": 425,
+          "width": 141,
+          "height": 123
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -980,17 +1016,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-luxor-desktop-e9cd0f34753d7248.webp",
-          "sha256": "e9cd0f34753d7248266b62eb4c66872f3adced98163aa2581d558526d450f287",
-          "width": 1995,
-          "height": 855,
+          "filename": "designer-luxor-desktop-c13b46300f380041.webp",
+          "sha256": "c13b46300f3800418d0a2d8a4d021f7a3b580fc258d4b736acf84188f99bed7a",
+          "width": 1519,
+          "height": 651,
           "sourceSha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9"
         },
         "mobile": {
-          "filename": "designer-luxor-mobile-1e6b1a27489952db.webp",
-          "sha256": "1e6b1a27489952dbe29705fdf9c871459787fa792d8a899a6a2e2f95ba365cce",
-          "width": 1520,
-          "height": 1520,
+          "filename": "designer-luxor-mobile-5f8d47939b9addc1.webp",
+          "sha256": "5f8d47939b9addc1920f7c494aae0c0a78c9854f6c725dc8622dc160d27c11d1",
+          "width": 855,
+          "height": 855,
           "sourceSha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9"
         },
         "gallery": [
@@ -1265,7 +1301,13 @@
         "width": 2240,
         "height": 1260,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 1411,
+          "top": 722,
+          "width": 191,
+          "height": 169
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -1281,17 +1323,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-lider-desktop-41374e99d1c2a875.webp",
-          "sha256": "41374e99d1c2a875fe243745be753bf3e636173b6d04c76c8fb65800303a241b",
-          "width": 2880,
-          "height": 1234,
+          "filename": "designer-lider-desktop-f0e406f5c8107180.webp",
+          "sha256": "f0e406f5c81071807809a7674ece1ad2f2faf6126603ef976dac836f566a3fa3",
+          "width": 2240,
+          "height": 960,
           "sourceSha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc"
         },
         "mobile": {
-          "filename": "designer-lider-mobile-d94973ad6789f920.webp",
-          "sha256": "d94973ad6789f9209df6f5b8c9b4e04ed7cf4d17aa3e2e49efa2b66b04f278a5",
-          "width": 1800,
-          "height": 1800,
+          "filename": "designer-lider-mobile-cf9d675005b523e2.webp",
+          "sha256": "cf9d675005b523e24c55c2f0bb8882246af733dbe77107e13fabd6b582d2f56b",
+          "width": 1260,
+          "height": 1260,
           "sourceSha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc"
         },
         "gallery": [
@@ -1397,7 +1439,13 @@
         "width": 1600,
         "height": 900,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 756,
+          "top": 500,
+          "width": 144,
+          "height": 120
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -1422,17 +1470,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-supreme-grey-soft-desktop-174c63ea6931a7ec.webp",
-          "sha256": "174c63ea6931a7ec3dcf8e675ae908f902c77404e42063f85d069d3cc7604370",
-          "width": 2100,
-          "height": 900,
+          "filename": "designer-supreme-grey-soft-desktop-3792ee5faf3837d9.webp",
+          "sha256": "3792ee5faf3837d9fbddb03f012c4f3c99e1a15fa9e9d186f0cb0ac0fd0672d4",
+          "width": 1600,
+          "height": 686,
           "sourceSha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610"
         },
         "mobile": {
-          "filename": "designer-supreme-grey-soft-mobile-5caf8e8fd221caa0.webp",
-          "sha256": "5caf8e8fd221caa078ae40eb0c1b9d2c842eddffa4fb439e87b2ca0ed03af2bf",
-          "width": 1600,
-          "height": 1600,
+          "filename": "designer-supreme-grey-soft-mobile-72356eb3be143b1a.webp",
+          "sha256": "72356eb3be143b1aa6a5e6f363a2731aa83ceeb53fb023815b638a6a3a55041e",
+          "width": 900,
+          "height": 900,
           "sourceSha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610"
         },
         "gallery": [
@@ -1513,7 +1561,13 @@
         "width": 1600,
         "height": 900,
         "format": "png",
-        "focusX": 42
+        "focusX": 42,
+        "tagBounds": {
+          "left": 960,
+          "top": 356,
+          "width": 256,
+          "height": 152
+        }
       },
       "labelLayer": null,
       "gallery": [
@@ -1538,17 +1592,17 @@
       ],
       "assets": {
         "desktop": {
-          "filename": "designer-advance-desktop-91037e77b73eca23.webp",
-          "sha256": "91037e77b73eca232021b04a8cac79a5668c3a89a02a8e094a99a16247078342",
-          "width": 2100,
-          "height": 900,
+          "filename": "designer-advance-desktop-9d48f92d6f00b3d5.webp",
+          "sha256": "9d48f92d6f00b3d5e620ba35301708f088d385be21c06e774553bff556e38104",
+          "width": 1600,
+          "height": 686,
           "sourceSha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8"
         },
         "mobile": {
-          "filename": "designer-advance-mobile-c708773bd21402d2.webp",
-          "sha256": "c708773bd21402d2ba57be3ee8e4b076f8a93fd88ec301fdebb7e42ba038ab96",
-          "width": 1600,
-          "height": 1600,
+          "filename": "designer-advance-mobile-154907560c68f0ca.webp",
+          "sha256": "154907560c68f0ca88e360d1629f6b0682a612fab772910bac2af2cb38632b54",
+          "width": 900,
+          "height": 900,
           "sourceSha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8"
         },
         "gallery": [

@@ -225,7 +225,8 @@ def update_product(db, product, row, *, authoritative=False):
             continue
         relation(db, product_id, field, target, [lookup(db, table, value, lookup_field)])
     features = parts(row["Особенности"])
-    if firmness_label and firmness == "разная_жесткость_сторон" and not any(key(value) == key(row["Жесткость"]) for value in features):
+    # In the client CSV, «Особенности» and «Жесткость» are separate fields.
+    if not authoritative and firmness_label and firmness == "разная_жесткость_сторон" and not any(key(value) == key(row["Жесткость"]) for value in features):
         features.append(row["Жесткость"])
     for field, target, table, values in [
         ("filling_options", "filling_option", "filling_options", fillings),
@@ -233,7 +234,8 @@ def update_product(db, product, row, *, authoritative=False):
         ("tags", "tag", "tags", consistent_tags(parts(row["Теги"]), mattress_type, firmness)),
         ("sizes", "mattress_size", "mattress_sizes", parts(row.get("Размеры"))),
     ]:
-        if authoritative and not firmness_label and not values and field in ("features", "tags"):
+        # A blank CSV cell is not an instruction to erase an existing client list.
+        if authoritative and not values and field in ("features", "tags"):
             continue
         if not values and field in ("filling_options", "sizes"):
             continue

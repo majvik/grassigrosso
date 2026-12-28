@@ -21,6 +21,18 @@
     "sun_position": {
       "displayName": "Азимут и высота солнца",
       "type": "string"
+    },
+    "cover_title": {
+      "displayName": "Название модели на обложке",
+      "type": "string"
+    },
+    "location_status": {
+      "displayName": "Основание локации",
+      "type": "enumeration",
+      "enum": [
+        "passport",
+        "study"
+      ]
     }
   }
 }

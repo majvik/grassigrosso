@@ -58,7 +58,9 @@ export interface CatalogProductCoverLocation extends Struct.ComponentSchema {
   };
   attributes: {
     coordinates: Schema.Attribute.String;
+    cover_title: Schema.Attribute.String;
     date_time: Schema.Attribute.String;
+    location_status: Schema.Attribute.Enumeration<['passport', 'study']>;
     place: Schema.Attribute.String;
     sun_position: Schema.Attribute.String;
   };

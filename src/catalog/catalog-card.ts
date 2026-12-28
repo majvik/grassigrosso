@@ -47,7 +47,15 @@ export function buildCatalogueCardHtml(item: CatalogProduct): string {
   const firmnessSide2 = Number(item.firmnessSide2)
   const mattressType = item.mattressType || 'nospring'
   const gallery = Array.isArray(item.gallery) ? item.gallery : []
-  const mediaHtml = buildCatalogProductMediaHtml(gallery, { productSlug }, {
+  // The mobile passport cover is the designer's square, tag-safe crop. Keep
+  // the detail gallery untouched and use the same order for slim and full feeds.
+  const cover = [item.pageCoverMobile, item.pageCoverDesktop]
+    .find((image) => image?.type === 'image' && Boolean(image.src))
+  const coverUrls = new Set([cover?.src, cover?.fallbackSrc].filter(Boolean))
+  const listingGallery = cover
+    ? [cover, ...gallery.filter((media) => !coverUrls.has(media.src) && !coverUrls.has(media.fallbackSrc))]
+    : gallery
+  const mediaHtml = buildCatalogProductMediaHtml(listingGallery, { productSlug }, {
     imageUrl: item.imageUrl,
     imageAlt: item.imageAlt || `Коллекция ${item.name || ''}`,
   })

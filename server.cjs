@@ -267,11 +267,14 @@ function slimCatalogProductsForListing(items) {
       ...rest
     } = item;
     const gallery = Array.isArray(fullGallery)
-      ? fullGallery.slice(0, 1).map(slimCatalogGalleryItem).filter(Boolean)
+      ? fullGallery.map(slimCatalogGalleryItem).filter(Boolean)
       : [];
     return {
       ...rest,
       ...(isRecommended === true && { isRecommended: true }),
+      // List cards use the selected square cover before the unchanged ordered product gallery.
+      ...(pageCoverMobile?.src && { pageCoverMobile: slimCatalogGalleryItem(pageCoverMobile) }),
+      ...(pageCoverDesktop?.src && { pageCoverDesktop: slimCatalogGalleryItem(pageCoverDesktop) }),
       ...(gallery.length && { gallery }),
       ...(features?.length && { features }),
     };
@@ -1797,7 +1800,9 @@ const spamCleanupTimer = setInterval(() => {
 }, Math.max(60000, Math.floor(SPAM_WINDOW_MS / 2)));
 spamCleanupTimer.unref();
 
-const server = app.listen(PORT, '0.0.0.0', () => {
+// Local review is opt-in and must never publish a client API to the LAN.
+const listenHost = !isProd && process.env.CATALOG_REVIEW_LOOPBACK === '1' ? '127.0.0.1' : '0.0.0.0';
+const server = app.listen(PORT, listenHost, () => {
   console.log(`\n✅ Server running on port ${PORT}`);
   console.log('📡 API endpoints:');
   console.log('   - GET  /health');
@@ -1808,7 +1813,7 @@ const server = app.listen(PORT, '0.0.0.0', () => {
     console.log('   - GET  /api/smtp-diag');
   }
   console.log('   - POST /api/submit');
-  console.log(`🌐 Frontend: http://0.0.0.0:${PORT}\n`);
+  console.log(`🌐 Frontend: http://${listenHost}:${PORT}\n`);
 });
 
 server.on('error', (error) => {

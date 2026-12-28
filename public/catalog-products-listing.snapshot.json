@@ -30,12 +30,36 @@
         "Мягкий"
       ],
       "isRecommended": true,
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-orient-mobile-32ac4715180a486b.webp",
+        "alt": "Ориент — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-orient-desktop-f5f7fb3328132420.webp",
+        "alt": "Ориент — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/orient_2c3e41f94d.avif",
-          "alt": "Ориент — коллекция Classic",
-          "fallbackSrc": "/uploads/orient_2c3e41f94d.png"
+          "src": "/uploads/designer-r01-orient-ref-03-4f790a2c02bb1a62.webp",
+          "alt": "Ориент — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-04-4c4160d333fc2c85.webp",
+          "alt": "Ориент — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-orient-ref-05-30d3b85acab8c56b.webp",
+          "alt": "Ориент — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-orient-ref-06-99384434f529e549.webp",
+          "alt": "Ориент — слои матраса"
         }
       ]
     },
@@ -69,12 +93,36 @@
         "Разная жесткость сторон"
       ],
       "isRecommended": true,
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-orient-plus-mobile-642e233d30769b06.webp",
+        "alt": "Ориент Плюс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-orient-plus-desktop-4c75a8761f89a672.webp",
+        "alt": "Ориент Плюс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/orient_plus_833986e934.avif",
-          "alt": "Ориент Плюс — коллекция Classic",
-          "fallbackSrc": "/uploads/orient_plus_833986e934.png"
+          "src": "/uploads/designer-r01-orient-plus-ref-03-e96cabfdf3811e76.webp",
+          "alt": "Ориент Плюс — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-04-4c4160d333fc2c85.webp",
+          "alt": "Ориент Плюс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-orient-plus-ref-05-f4b10814fe86ce59.webp",
+          "alt": "Ориент Плюс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-orient-plus-ref-06-22f9cdb69b8eae84.webp",
+          "alt": "Ориент Плюс — слои матраса"
         }
       ],
       "features": [
@@ -152,11 +200,27 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-ortofoam-standard-mobile-335e35b6f86f8031.webp",
+        "alt": "Орто Фоам — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-ortofoam-standard-desktop-e8982312fc6a2608.webp",
+        "alt": "Орто Фоам — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
           "alt": "Орто Фоам — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/ortofoam_standard_50cf10ea6d.avif",
+          "alt": "Орто Фоам — наполнение матраса",
+          "fallbackSrc": "/uploads/ortofoam_standard_50cf10ea6d.webp"
         }
       ]
     },
@@ -188,11 +252,27 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-ortofoam-plus-mobile-e64b9c3037d5e485.webp",
+        "alt": "Орто Фоам Плюс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-ortofoam-plus-desktop-7df4523effa2665b.webp",
+        "alt": "Орто Фоам Плюс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
           "alt": "Орто Фоам Плюс — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/ortofoam_plus_160ac099ba.avif",
+          "alt": "Орто Фоам Плюс — наполнение матраса",
+          "fallbackSrc": "/uploads/ortofoam_plus_160ac099ba.webp"
         }
       ]
     },
@@ -226,12 +306,31 @@
         "Разная жесткость сторон",
         "Беспружинный"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-hard-format-mobile-8a30455cd1abac83.webp",
+        "alt": "Хард Формат — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-hard-format-desktop-2ace76289032e798.webp",
+        "alt": "Хард Формат — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/hard_format_0d6264cc49.avif",
-          "alt": "Хард Формат — коллекция Flexi",
-          "fallbackSrc": "/uploads/hard_format_0d6264cc49.png"
+          "src": "/uploads/designer-r01-hard-format-ref-02-f36a3c7f56e9264a.webp",
+          "alt": "Хард Формат — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-hard-format-ref-01-80845b37c7efa916.webp",
+          "alt": "Хард Формат — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-hard-format-ref-03-06f292bc42751d00.webp",
+          "alt": "Хард Формат — слои матраса"
         }
       ],
       "features": [
@@ -268,12 +367,31 @@
         "Беспружинный",
         "Разная жесткость сторон"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-sky-foam-mobile-6e7d0940d5f11e14.webp",
+        "alt": "Скай Фоам — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-sky-foam-desktop-b089f2c57106f6f5.webp",
+        "alt": "Скай Фоам — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/sky_foam_0fbe8b34a5.avif",
-          "alt": "Скай Фоам — коллекция Flexi",
-          "fallbackSrc": "/uploads/sky_foam_0fbe8b34a5.png"
+          "src": "/uploads/designer-r01-sky-foam-ref-02-1338574b9ccc7fa8.webp",
+          "alt": "Скай Фоам — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-sky-foam-ref-01-2227262bf31d6cd2.webp",
+          "alt": "Скай Фоам — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-sky-foam-ref-03-1e5910bd0f8f662e.webp",
+          "alt": "Скай Фоам — слои матраса"
         }
       ],
       "features": [
@@ -312,11 +430,51 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-evolution-mobile-63af13e2e7d017cc.webp",
+        "alt": "Эволюшен — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-evolution-desktop-e5f2bfc62d455079.webp",
+        "alt": "Эволюшен — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
           "alt": "Эволюшен — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-evolution-gallery-02-617d2c478fec9b89.webp",
+          "alt": "Эволюшен — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-evolution-gallery-03-44d243631d10f9d3.webp",
+          "alt": "Эволюшен — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-evolution-ref-03-54ac4aec6ba36975.webp",
+          "alt": "Эволюшен — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-04-8770f40a54671e20.webp",
+          "alt": "Эволюшен — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-evolution-ref-05-d3e126a55d2f383f.webp",
+          "alt": "Эволюшен — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-evolution-ref-06-554513af094f2159.webp",
+          "alt": "Эволюшен — слои матраса"
         }
       ]
     },
@@ -351,11 +509,41 @@
         "Беспружинный",
         "Жесткий"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-grand-mobile-04e95eda30c036d9.webp",
+        "alt": "Гранд — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-grand-desktop-feffe4ba2abfadb9.webp",
+        "alt": "Гранд — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
           "alt": "Гранд — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-grand-ref-03-bac6741fb1c7e21b.webp",
+          "alt": "Гранд — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-04-8770f40a54671e20.webp",
+          "alt": "Гранд — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-grand-ref-05-01a44d37186a89c3.webp",
+          "alt": "Гранд — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-grand-ref-06-b13391cef5ed5342.webp",
+          "alt": "Гранд — слои матраса"
         }
       ]
     },
@@ -390,16 +578,55 @@
         "Пружинный",
         "Разная жесткость сторон"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-imperio-mobile-8c055dfcf8d9b97f.webp",
+        "alt": "Империо — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-imperio-desktop-43d4a3b486bb6722.webp",
+        "alt": "Империо — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
           "alt": "Империо — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-imperio-gallery-02-f96324ea711b4d9e.webp",
+          "alt": "Империо — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-imperio-gallery-03-c0c368f44b0424b5.webp",
+          "alt": "Империо — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imperio-ref-03-94ade7b082e64a07.webp",
+          "alt": "Империо — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-04-39e48d8341ac64fb.webp",
+          "alt": "Империо — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imperio-ref-05-a2871b73dbbf3e75.webp",
+          "alt": "Империо — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imperio-ref-06-825d7160daab4106.webp",
+          "alt": "Империо — слои матраса"
         }
       ],
       "features": [
-        "edgeSupport",
-        "dualFirmness"
+        "edgeSupport"
       ]
     },
     {
@@ -432,11 +659,46 @@
         "Пружинный",
         "Мягкий"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-luxor-mobile-5f8d47939b9addc1.webp",
+        "alt": "Люксор — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-luxor-desktop-c13b46300f380041.webp",
+        "alt": "Люксор — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
           "alt": "Люксор — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-luxor-gallery-02-fe49c5d37bf7569e.webp",
+          "alt": "Люксор — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-luxor-ref-03-a17d5d3dabef9ffb.webp",
+          "alt": "Люксор — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-04-39e48d8341ac64fb.webp",
+          "alt": "Люксор — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-luxor-ref-05-1414090bc8965d58.webp",
+          "alt": "Люксор — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-luxor-ref-06-ad4da45d1a3a01ad.webp",
+          "alt": "Люксор — слои матраса"
         }
       ],
       "features": [
@@ -473,11 +735,36 @@
         "Пружинный",
         "Мягкий"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-galaksi-mobile-5ee1cd148c13cbf3.webp",
+        "alt": "Галакси — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-galaksi-desktop-e1d9e4a88175ccde.webp",
+        "alt": "Галакси — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Galaxi_canonical_v3_05_site_d3c49132ea.webp",
+          "src": "/uploads/designer-r01-galaksi-ref-03-b3e5d01659bde2ce.webp",
           "alt": "Галакси — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-04-8770f40a54671e20.webp",
+          "alt": "Галакси — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-galaksi-ref-05-44bff058d0b47ed2.webp",
+          "alt": "Галакси — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-galaksi-ref-06-0cba92457346d110.webp",
+          "alt": "Галакси — слои матраса"
         }
       ],
       "features": [
@@ -515,11 +802,58 @@
         "Пружинный",
         "Средний"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-discovery-mobile-5c5859b576eb8652.webp",
+        "alt": "Дискавери — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-discovery-desktop-93df0a9b082d75ba.webp",
+        "alt": "Дискавери — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
           "alt": "Дискавери — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-discovery-gallery-02-0686ffc935340a9c.webp",
+          "alt": "Дискавери — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-discovery-gallery-03-9862bf425d218ac5.webp",
+          "alt": "Дискавери — вид сверху"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-discovery-ref-02-93ce8c43cb52f057.webp",
+          "alt": "Дискавери — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-discovery-ref-01-a27308f16efd9705.webp",
+          "alt": "Дискавери — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-discovery-ref-03-c58eb9e78fdf3d22.webp",
+          "alt": "Дискавери — слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-discovery-v1-04-d22b712102fa58c5.avif",
+          "alt": "Дискавери — чехол и угол",
+          "fallbackSrc": "/uploads/designer-r01-discovery-v1-04-d22b712102fa58c5.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-discovery-v2-03-f135723df21a051e.avif",
+          "alt": "Дискавери — боковина",
+          "fallbackSrc": "/uploads/designer-r01-discovery-v2-03-f135723df21a051e.jpg"
         }
       ],
       "features": [
@@ -555,11 +889,46 @@
         "Пружинный",
         "Жесткий"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-davos-mobile-8f223ab55f3a6477.webp",
+        "alt": "Давос — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-davos-desktop-f58c00d99a591926.webp",
+        "alt": "Давос — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
           "alt": "Давос — вид сверху"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-davos-gallery-02-ab35ab44ef3f7499.webp",
+          "alt": "Давос — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-ref-03-2fda4faf51e64611.webp",
+          "alt": "Давос — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-04-8770f40a54671e20.webp",
+          "alt": "Давос — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-ref-05-3cd5dd247828a683.webp",
+          "alt": "Давос — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-ref-06-596ecf77fbbb5bb1.webp",
+          "alt": "Давос — слои матраса"
         }
       ],
       "features": [
@@ -596,11 +965,56 @@
         "Пружинный",
         "Разная жесткость сторон"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-davos-mix-mobile-84d730ff6477e386.webp",
+        "alt": "Давос Микс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-davos-mix-desktop-00e491f0c35a19fd.webp",
+        "alt": "Давос Микс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
           "alt": "Давос Микс — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
+          "alt": "Давос Микс — вид сверху"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
+          "alt": "Давос Микс — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-davos-mix-gallery-04-130502114e73b797.webp",
+          "alt": "Давос Микс — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-03-eae36717422b7d0c.webp",
+          "alt": "Давос Микс — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-04-8770f40a54671e20.webp",
+          "alt": "Давос Микс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-05-98f96af3120c9b93.webp",
+          "alt": "Давос Микс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-davos-mix-ref-06-497f2d77e8e8e830.webp",
+          "alt": "Давос Микс — слои матраса"
         }
       ],
       "features": [
@@ -639,16 +1053,45 @@
         "Разная жесткость сторон",
         "Пружинный"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-elio-mobile-22bdc7b2482cc74d.webp",
+        "alt": "Элио — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-elio-desktop-cd40df6de0b439f9.webp",
+        "alt": "Элио — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
           "alt": "Элио — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-03-513094c91bbfb9d7.webp",
+          "alt": "Элио — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-04-39e48d8341ac64fb.webp",
+          "alt": "Элио — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-05-cea82d2200a0b4cd.webp",
+          "alt": "Элио — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-06-784bce25f97e1749.webp",
+          "alt": "Элио — слои матраса"
         }
       ],
       "features": [
-        "edgeSupport",
-        "dualFirmness"
+        "edgeSupport"
       ]
     },
     {
@@ -723,11 +1166,31 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-premier-lux-mobile-d5ef90324bd9abb1.webp",
+        "alt": "Премьер Люкс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-premier-lux-desktop-9420bfe3916117a5.webp",
+        "alt": "Премьер Люкс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Premier_Lux_canonical_v3_05_site_3aa66df0e7.webp",
+          "src": "/uploads/designer-r01-premier-lux-ref-02-188d1025c114448f.webp",
           "alt": "Премьер Люкс — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-premier-lux-ref-01-c6a3817537ac5287.webp",
+          "alt": "Премьер Люкс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-premier-lux-ref-03-81b2f4f19a809832.webp",
+          "alt": "Премьер Люкс — слои матраса"
         }
       ],
       "features": [
@@ -764,11 +1227,41 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-imprint-mobile-7d9a3c5e4d56f366.webp",
+        "alt": "Импринт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-imprint-desktop-126f2475dc9663ac.webp",
+        "alt": "Импринт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
           "alt": "Импринт — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imprint-ref-03-f18b91fcba1349a8.webp",
+          "alt": "Импринт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-elio-ref-04-39e48d8341ac64fb.webp",
+          "alt": "Импринт — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imprint-ref-05-ddec65500632d9de.webp",
+          "alt": "Импринт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-imprint-ref-06-8acc5f10269f8e9e.webp",
+          "alt": "Импринт — слои матраса"
         }
       ],
       "features": [
@@ -805,16 +1298,45 @@
         "Пружинный",
         "Разная жесткость сторон"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-relax-plus-mobile-245d59f7452d0b93.webp",
+        "alt": "Релакс Плюс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-relax-plus-desktop-643ee11789f2cdbc.webp",
+        "alt": "Релакс Плюс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
           "alt": "Релакс Плюс — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-03-ef54a38257e9e24b.webp",
+          "alt": "Релакс Плюс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-relax-plus-ref-04-0e944f479c2ef361.webp",
+          "alt": "Релакс Плюс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-05-16c3439f046a5939.webp",
+          "alt": "Релакс Плюс — вид с торца"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-06-d6cbefed7ddf58f7.webp",
+          "alt": "Релакс Плюс — строчка и кант"
         }
       ],
       "features": [
-        "edgeSupport",
-        "dualFirmness"
+        "edgeSupport"
       ]
     },
     {
@@ -847,11 +1369,41 @@
         "Пружинный",
         "Разная жесткость сторон"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-twin-mobile-2e114ed44cf3958f.webp",
+        "alt": "Твин — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-twin-desktop-43889af1ccd7f006.webp",
+        "alt": "Твин — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
           "alt": "Твин — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-03-ef54a38257e9e24b.webp",
+          "alt": "Твин — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-twin-ref-04-e0a46c5bea2325d4.webp",
+          "alt": "Твин — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-05-16c3439f046a5939.webp",
+          "alt": "Твин — вид с торца"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-06-d6cbefed7ddf58f7.webp",
+          "alt": "Твин — строчка и кант"
         }
       ],
       "features": [
@@ -930,11 +1482,46 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-advance-mobile-154907560c68f0ca.webp",
+        "alt": "Эдванс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-advance-desktop-9d48f92d6f00b3d5.webp",
+        "alt": "Эдванс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
           "alt": "Эдванс — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-advance-gallery-02-5034d5a5b351903d.webp",
+          "alt": "Эдванс — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-03-ef54a38257e9e24b.webp",
+          "alt": "Эдванс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-04-679dd5f2527db7d7.webp",
+          "alt": "Эдванс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-05-16c3439f046a5939.webp",
+          "alt": "Эдванс — вид с торца"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-06-d6cbefed7ddf58f7.webp",
+          "alt": "Эдванс — строчка и кант"
         }
       ]
     },
@@ -968,11 +1555,41 @@
         "Разная жесткость сторон",
         "Пружинный"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-optima-mobile-3b67e3b26a625b89.webp",
+        "alt": "Оптима — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-optima-desktop-52b6b3ee2dc2e852.webp",
+        "alt": "Оптима — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
           "alt": "Оптима — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-03-ef54a38257e9e24b.webp",
+          "alt": "Оптима — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-optima-ref-04-3cd03e5aef533635.webp",
+          "alt": "Оптима — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-05-16c3439f046a5939.webp",
+          "alt": "Оптима — вид с торца"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-06-d6cbefed7ddf58f7.webp",
+          "alt": "Оптима — строчка и кант"
         }
       ],
       "features": [
@@ -1007,11 +1624,41 @@
       "tags": [
         "Пружинный"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-dynamic-mobile-857005fd6a20c5b5.webp",
+        "alt": "Динамик — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-dynamic-desktop-6232faa890d5a852.webp",
+        "alt": "Динамик — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
           "alt": "Динамик — средний план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-03-ef54a38257e9e24b.webp",
+          "alt": "Динамик — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-dynamic-ref-04-766f69ab11c2be24.webp",
+          "alt": "Динамик — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-05-16c3439f046a5939.webp",
+          "alt": "Динамик — вид с торца"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-advance-ref-06-d6cbefed7ddf58f7.webp",
+          "alt": "Динамик — строчка и кант"
         }
       ]
     },
@@ -1045,11 +1692,41 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-lider-mobile-cf9d675005b523e2.webp",
+        "alt": "Лидер Грей Софт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-lider-desktop-f0e406f5c8107180.webp",
+        "alt": "Лидер Грей Софт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
           "alt": "Лидер Грей Софт — вид сверху"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-lider-ref-03-115eeb125e2f2797.webp",
+          "alt": "Лидер Грей Софт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-04-8f427e3955ccebf1.webp",
+          "alt": "Лидер Грей Софт — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-lider-ref-05-887c4cbd7fc58d73.webp",
+          "alt": "Лидер Грей Софт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-lider-ref-06-1e365fd096da16a7.webp",
+          "alt": "Лидер Грей Софт — слои матраса"
         }
       ],
       "features": [
@@ -1086,11 +1763,41 @@
         "Пружинный",
         "Жесткий"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-gravity-mobile-087274b9fb2987d4.webp",
+        "alt": "Гравити Грей Софт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-gravity-desktop-ad83075579b081bd.webp",
+        "alt": "Гравити Грей Софт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
           "alt": "Гравити Грей Софт — вид сбоку"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-03-5e240b913a09fa52.webp",
+          "alt": "Гравити Грей Софт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-04-8f427e3955ccebf1.webp",
+          "alt": "Гравити Грей Софт — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-05-d46b3a18e1d67500.webp",
+          "alt": "Гравити Грей Софт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-06-9fcea67da6c38991.webp",
+          "alt": "Гравити Грей Софт — слои матраса"
         }
       ],
       "features": [
@@ -1128,11 +1835,36 @@
         "Средняя жесткость",
         "Пружинный"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-magic-mobile-368352789b2f04ec.webp",
+        "alt": "Мэджик Грей Софт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-magic-desktop-4aa019c179ae129f.webp",
+        "alt": "Мэджик Грей Софт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/TREND_Magic_canonical_v3_05_site_cd6bf3d488.webp",
+          "src": "/uploads/designer-r01-magic-ref-03-2ab73d043e270a14.webp",
           "alt": "Мэджик Грей Софт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-gravity-ref-04-8f427e3955ccebf1.webp",
+          "alt": "Мэджик Грей Софт — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-magic-ref-05-ec108ca27f60661b.webp",
+          "alt": "Мэджик Грей Софт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-magic-ref-06-f5065cf5c44d9e02.webp",
+          "alt": "Мэджик Грей Софт — слои матраса"
         }
       ]
     },
@@ -1159,11 +1891,41 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-supreme-grey-soft-mobile-72356eb3be143b1a.webp",
+        "alt": "Суприм Грей Софт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-supreme-grey-soft-desktop-3792ee5faf3837d9.webp",
+        "alt": "Суприм Грей Софт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
           "alt": "Суприм Грей Софт — вид сверху"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp",
+          "alt": "Суприм Грей Софт — общий план"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-supreme-grey-soft-ref-02-fadf93a59f6b1367.webp",
+          "alt": "Суприм Грей Софт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-supreme-grey-soft-ref-01-e5d06c20a3d1308d.webp",
+          "alt": "Суприм Грей Софт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-supreme-grey-soft-ref-03-4fe1a0d228f435df.webp",
+          "alt": "Суприм Грей Софт — слои матраса"
         }
       ],
       "features": [
@@ -1193,11 +1955,36 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-balance-comfort-mobile-6df78b409299a5a7.webp",
+        "alt": "Баланс Кофморт — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-balance-comfort-desktop-bbbc9b5fb88a93a8.webp",
+        "alt": "Баланс Кофморт — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
           "alt": "Баланс Кофморт — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-comfort-ref-02-147791add3482922.webp",
+          "alt": "Баланс Кофморт — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-comfort-ref-01-1b5262df2a33d706.webp",
+          "alt": "Баланс Кофморт — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-comfort-ref-03-2f7d32eff30f9d66.webp",
+          "alt": "Баланс Кофморт — слои матраса"
         }
       ]
     },
@@ -1223,6 +2010,38 @@
       "tags": [
         "Пружинный",
         "Средняя жесткость"
+      ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-bliss-mobile-5331c268f0304ac2.webp",
+        "alt": "Блисс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-bliss-desktop-6e7574c0bf73d453.webp",
+        "alt": "Блисс — обложка"
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-bliss-ref-03-8d24f9f571285ec8.webp",
+          "alt": "Блисс — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-04-4c4160d333fc2c85.webp",
+          "alt": "Блисс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-bliss-ref-05-cf20b0e3f6e544b7.webp",
+          "alt": "Блисс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-bliss-ref-06-09b762a2bde22c62.webp",
+          "alt": "Блисс — слои матраса"
+        }
       ]
     },
     {
@@ -1248,11 +2067,41 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "pageCoverMobile": {
+        "type": "image",
+        "src": "/uploads/designer-balance-mobile-1911a4667aa5f10b.webp",
+        "alt": "Баланс — обложка"
+      },
+      "pageCoverDesktop": {
+        "type": "image",
+        "src": "/uploads/designer-balance-desktop-1bb806804ec9db54.webp",
+        "alt": "Баланс — обложка"
+      },
       "gallery": [
         {
           "type": "image",
           "src": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
           "alt": "Баланс — угол"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-03-54d993c891300a30.webp",
+          "alt": "Баланс — верхние слои матраса"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-04-4c4160d333fc2c85.webp",
+          "alt": "Баланс — угол матраса с биркой"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-05-a6078ce234c8a855.webp",
+          "alt": "Баланс — разрез угла"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/designer-r01-balance-ref-06-e7c880339ab46253.webp",
+          "alt": "Баланс — слои матраса"
         }
       ]
     }

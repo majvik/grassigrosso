@@ -4,6 +4,7 @@ import {
   delay,
   startCatalogChromeSession,
 } from './lib/catalog-chrome-session.mjs'
+import { gzipSync } from 'node:zlib'
 import { shouldRunBrowserSmoke } from './lib/catalog-smoke-env.mjs'
 
 const baseUrl = String(process.env.CATALOG_PERF_BASE_URL || process.env.CATALOG_UI_BASE_URL || 'http://127.0.0.1:5174').replace(/\/+$/, '')
@@ -18,7 +19,9 @@ const BUDGET = {
   maxEagerImages: Number(process.env.CATALOG_PERF_MAX_EAGER || 2),
   maxUploadRequests: Number(process.env.CATALOG_PERF_MAX_UPLOADS || 10),
   maxDomNodes: Number(process.env.CATALOG_PERF_MAX_DOM_NODES || 1300),
-  maxListingJsonBytes: Number(process.env.CATALOG_PERF_MAX_LISTING_JSON || 28000),
+  maxListingJsonBytes: Number(process.env.CATALOG_PERF_MAX_LISTING_JSON || 49152),
+  maxCatalogMetadataBytes: 28000,
+  maxListingGzipBytes: 8192,
 }
 
 let session = null
@@ -85,7 +88,16 @@ async function waitFor(evaluate, label, expression, timeoutMs = 30000) {
 }
 
 function assertListingPayload(listingPayload) {
-  const listingBytes = Buffer.byteLength(JSON.stringify(listingPayload), 'utf8')
+  const rawListing = JSON.stringify(listingPayload)
+  const listingBytes = Buffer.byteLength(rawListing, 'utf8')
+  // Preserve the pre-slider budget on non-gallery metadata. New budget is for
+  // image descriptors only (no eager pixels); exercise the real DOM/network below.
+  const textPayload = { ...listingPayload, items: (listingPayload.items || []).map(({ gallery, pageCoverMobile, pageCoverDesktop, ...p }) => p) }
+  const metadataBytes = Buffer.byteLength(JSON.stringify(textPayload))
+  const gzipBytes = gzipSync(rawListing).length
+  if (metadataBytes > BUDGET.maxCatalogMetadataBytes || gzipBytes > BUDGET.maxListingGzipBytes) {
+    failures.push(`listing metadata ${metadataBytes} / gzip ${gzipBytes} exceeds performance target`)
+  }
   if (listingBytes > BUDGET.maxListingJsonBytes) {
     failures.push(`listing JSON ${listingBytes} B exceeds budget ${BUDGET.maxListingJsonBytes} B`)
   }

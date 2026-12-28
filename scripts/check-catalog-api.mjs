@@ -301,10 +301,16 @@ if (listingProducts) {
     failures.push('/api/catalog/products?view=listing: missing view=listing marker')
   }
   for (const product of listingItems) {
-    if (Array.isArray(product.gallery) && product.gallery.length > 1) {
-      failures.push(
-        `/api/catalog/products?view=listing: ${product.slug || '(unknown)'} gallery must have at most 1 item`,
-      )
+    const full = (products?.items || []).find((p) => p.slug === product.slug)
+    const source = (image) => image?.fallbackSrc || image?.src || null
+    if (!full || JSON.stringify((product.gallery || []).map(source)) !== JSON.stringify((full.gallery || []).map(source))) {
+      failures.push(`listing ${product.slug}: ordered gallery sources differ from the product`)
+    }
+    for (const key of ['pageCoverMobile', 'pageCoverDesktop']) {
+      if (source(product[key]) !== source(full?.[key])) failures.push(`listing ${product.slug}: missing or wrong approved ${key}`)
+    }
+    for (const image of [...(product.gallery || []),product.pageCoverMobile,product.pageCoverDesktop].filter(Boolean)) {
+      if (image.sources || image.formats) failures.push(`listing ${product.slug}: heavy responsive source data leaked`)
     }
     if (Object.hasOwn(product, 'pageCharacteristicsViewerEnabled')) {
       failures.push(`/api/catalog/products?view=listing: ${product.slug || '(unknown)'} must omit the product page viewer setting`)
@@ -319,9 +325,6 @@ if (listingProducts) {
   }
 
   const orient = listingItems.find((product) => product.slug === 'orient')
-  if (orient && Array.isArray(orient.gallery) && orient.gallery.length !== 1) {
-    failures.push('/api/catalog/products?view=listing: orient must expose exactly 1 gallery slide')
-  }
   if (orient?.gallery?.[0]?.sources) {
     failures.push('/api/catalog/products?view=listing: gallery items must not include sources[]')
   }

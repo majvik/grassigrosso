@@ -1,0 +1,35 @@
+{
+  "aspect": {
+    "documentId": "bamjeohn3lfgj3gp6rz0v3mk",
+    "gallery": [
+      {
+        "filename": "aspect_0b78cde0d6.png",
+        "sha256": "8cc654f4b595d87faf10ad24786b3aa4e9ee677373e13c41cf06678edd820ab2"
+      }
+    ],
+    "desktop": null,
+    "mobile": null
+  },
+  "premier": {
+    "documentId": "mjlthrwlgapzthywx8rfxzpi",
+    "gallery": [
+      {
+        "filename": "premier_2c2d5c8a99.png",
+        "sha256": "21e508aa6831d72427e853f6e8d77b9345f31373e21a00257c0f37eec937639e"
+      }
+    ],
+    "desktop": null,
+    "mobile": null
+  },
+  "relax-trend": {
+    "documentId": "uyn2njagifinkaknitc8hr61",
+    "gallery": [
+      {
+        "filename": "relax_trend_55248b6852.png",
+        "sha256": "8b817b057d914062053f1e42528cee703f60a6567d9f9a6e18bac745514f5ddd"
+      }
+    ],
+    "desktop": null,
+    "mobile": null
+  }
+}

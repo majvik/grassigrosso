@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { createPortal } from 'react-dom'
 
 import { CatalogHelpSection, CATALOG_FAQ_ITEMS } from '@/components/catalog-page/layout'
@@ -54,6 +54,27 @@ function ProductMedia({ media, eager = false, alt, slotId = 'product-slider', si
 
 function TextWithBreaks({ text }: { text: string }) {
   return <>{text.split(/<br\s*\/?\s*>|\n/gi).map((line, index) => <span key={`${index}-${line}`}>{index > 0 && <br />}{line}</span>)}</>
+}
+
+// Unlike the historic Davos artwork (outlined glyphs), this SVG is populated by the CMS.
+function CoverWordmark({ title, hasLocation }: { title: string; hasLocation: boolean }) {
+  const textRef = useRef<SVGTextElement>(null)
+  const [inkWidth, setInkWidth] = useState(Math.max(100, title.length * 80))
+  useLayoutEffect(() => {
+    let active = true
+    const measure = () => {
+      if (!active || !textRef.current) return
+      const length = textRef.current.getComputedTextLength()
+      if (length > 0) setInkWidth(Math.ceil(length) + 3)
+    }
+    measure()
+    void document.fonts.ready.then(measure)
+    return () => { active = false }
+  }, [title])
+  return <svg className={styles.coverWordmark} data-product-cover-title data-has-location={hasLocation}
+    role="img" aria-label={title} viewBox={`-1 0 ${inkWidth} 122`} preserveAspectRatio="xMinYMax meet">
+    <text ref={textRef} x="0" y="96" fill="currentColor">{title}</text>
+  </svg>
 }
 
 function ProductPrototypeSlider({ media, productName, onOpenGallery }: { media: CatalogProductMediaItem[]; productName: string; onOpenGallery: (items: CatalogProductMediaItem[], index: number) => void }) {
@@ -360,30 +381,35 @@ export function ProductPagePrototype() {
     })
     .filter((value): value is readonly [number, number] => Boolean(value))
   const layers = String(product?.layersCatalog || '').split('\n').map((line) => line.replace(/^\s*\d+[.)]\s*/, '').trim()).filter(Boolean)
-  const coverLocation = product?.pageCoverLocation
-  const characteristicsMedia = product?.pageCharacteristicsMedia?.length
-    ? product.pageCharacteristicsMedia
-    : [EMPTY_PRODUCT_MEDIA]
-  const characteristicsColumns = characteristicsMedia.length === 6 ? 3 : characteristicsMedia.length === 4 ? 2 : 1
-  const characteristicsSizes = `(max-width: 900px) calc((100vw - 80px) / ${characteristicsColumns}), calc((50vw - 64px) / ${characteristicsColumns} + 48px)`
+  const passport = product?.pageCoverLocation
+  const coverTitle = passport?.coverTitle?.trim() || product?.name?.trim()
+  const locationLines = [passport?.place, passport?.coordinates, passport?.dateTime, passport?.sunPosition]
+    .map(line => line?.trim() || '').filter(Boolean)
+  const coverLocation = locationLines.length > 0
+  const locationCaption = passport?.locationStatus === 'study' ? 'Предложенная локация и свет'
+    : passport?.locationStatus === 'passport' ? 'Из паспорта интерьера' : 'Локация и положение солнца'
+  const characteristicsMedia = (product?.pageCharacteristicsMedia || []).filter(item => item.src || item.fallbackSrc)
+  const characteristicsSizes = (index: number) => {
+    const count = characteristicsMedia.length
+    const columns = count === 6 ? 3 : count === 4 || (count === 3 && index > 0) ? 2 : 1
+    return `(max-width: 900px) calc((100vw - 80px) / ${columns}), calc((50vw - 64px) / ${columns} + 48px)`
+  }
 
   return (
     <>
-      <figure className={`${styles.productCover} product-cover-image`} data-product-cover-image>
+      <figure className={`${styles.productCover} product-cover-image`} data-product-cover-image
+        data-cover-present={Boolean(product?.pageCoverDesktop?.src || product?.pageCoverMobile?.src)}
+        data-cover-passport={Boolean(passport?.coverTitle?.trim())}>
         <CatalogPageCover
           product
           desktop={product?.pageCoverDesktop}
           mobile={product?.pageCoverMobile}
           alt={product?.pageCoverDesktop?.alt || `Матрас ${productName} в интерьере`}
         />
-        {coverLocation && <div className={styles.coverLocation} data-product-cover-location>
+        {coverTitle && <CoverWordmark title={coverTitle} hasLocation={coverLocation} />}
+        {coverLocation && <div className={styles.coverLocation} data-product-cover-location role="group" title={locationCaption} aria-label={locationCaption}>
           <img className={styles.coverLocationLine} src={PRODUCT_COVER_LOCATION_LINE_SRC} alt="" aria-hidden="true" />
-          <p>
-            <TextWithBreaks text={coverLocation.place || ''} /><br />
-            <TextWithBreaks text={coverLocation.coordinates || ''} /><br />
-            <TextWithBreaks text={coverLocation.dateTime || ''} /><br />
-            <TextWithBreaks text={coverLocation.sunPosition || ''} />
-          </p>
+          <p>{locationLines.map((line, index) => <span key={index}>{line}</span>)}</p>
         </div>}
         <a className={styles.coverBack} href="/catalog" data-product-cover-back aria-label="Назад в каталог">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -440,7 +466,7 @@ export function ProductPagePrototype() {
                 <CatalogFirmnessScale side1={product?.firmnessSide1} side2={product?.firmnessSide2} />
               </div>
             </div>
-            <section className={styles.characteristicsBlock} data-product-info-band>
+            <section className={styles.characteristicsBlock} data-product-info-band data-has-characteristics-media={characteristicsMedia.length > 0}>
               <div className={styles.characteristicsText}>
                 <h3 className={styles.characteristicsTitle}>Характеристики</h3>
                 <p className={styles.sizeCardsLabel}>Размеры, см</p>
@@ -463,11 +489,10 @@ export function ProductPagePrototype() {
                   </div>
                 </dl>
               </div>
-              <figure className={styles.characteristicsMedia} data-media-count={characteristicsMedia.length}>
+              {characteristicsMedia.length > 0 && <figure className={styles.characteristicsMedia} data-media-count={characteristicsMedia.length}>
                 {characteristicsMedia.map((item, index) => {
-                  const galleryItems = characteristicsMedia.filter((entry) => Boolean(entry.src))
-                  const key = item.fallbackSrc || item.src || `characteristics-placeholder-${index}`
-                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" sizes={characteristicsSizes} />
+                  const key = item.fallbackSrc || item.src
+                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" sizes={characteristicsSizes(index)} />
                   if (product?.pageCharacteristicsViewerEnabled !== true) {
                     return <div className={styles.characteristicsMediaItem} key={key}>{media}</div>
                   }
@@ -479,14 +504,14 @@ export function ProductPagePrototype() {
                       aria-label={`Открыть изображение характеристики ${index + 1} во весь экран`}
                       key={key}
                       onClick={() => {
-                        if (galleryItems.length) openFullscreenGallery(galleryItems, index)
+                        openFullscreenGallery(characteristicsMedia, index)
                       }}
                     >
                       {media}
                     </button>
                   )
                 })}
-              </figure>
+              </figure>}
             </section>
             <EditorialGallery materials={product?.pageMaterials || []} />
             <section className={styles.positionCta} data-product-position-cta>

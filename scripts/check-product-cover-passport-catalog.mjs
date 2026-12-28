@@ -1,0 +1,59 @@
+// Local end-to-end gate: compare every product route to its independently supplied designer export.
+// Usage: node scripts/check-product-cover-passport-catalog.mjs http://127.0.0.1:5174 /path/to/designer-current.json
+import assert from 'node:assert/strict'
+import fs from 'node:fs/promises'
+import { startCatalogChromeSession, cleanupChromeSession, delay } from './lib/catalog-chrome-session.mjs'
+
+const [origin, sourcePath] = process.argv.slice(2)
+assert(origin && sourcePath && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin), 'Provide a local preview origin and the approved source export')
+const [source, res] = await Promise.all([fs.readFile(sourcePath,'utf8').then(JSON.parse), fetch(origin+'/api/catalog/products')])
+assert.equal(res.status,200)
+const {items} = await res.json()
+const records = new Map(source.rows.map(row => [row.strapiDocumentId,row]))
+assert.equal(records.size,29)
+assert.equal(items.length,32)
+let reviewed=0
+const sessions=[]
+try {
+  const session=await startCatalogChromeSession('about:blank','')
+  sessions.push(session)
+  const {cdp}=session
+  await cdp.send('Network.enable')
+  await cdp.send('Network.setBlockedURLs',{urls:['https://*','http://mc.yandex.*']})
+  let errors=[]
+  session.socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text); if(m.method==='Network.responseReceived' && m.params.response.status>=400){const u=new URL(m.params.response.url);if(u.hostname==='127.0.0.1')errors.push(m.params.response.status+' '+u.pathname.slice(0,120))}})
+  for(const width of [390,1900]) {
+    await cdp.send('Emulation.setDeviceMetricsOverride',{width,height:960,deviceScaleFactor:1,mobile:false})
+    for(const product of items){
+      errors=[]
+      const truth=records.get(product.strapiDocumentId)
+      const title=truth?.model||product.name
+      const query='?product='+encodeURIComponent(product.slug)
+      await cdp.send('Page.navigate',{url:origin+'/catalog'+query})
+      let ready=false
+      for(let i=0;i<350 && !ready;i++){
+        await delay(50);ready=await cdp.evaluate(`location.search===${JSON.stringify(query)} && !!document.querySelector('[data-product-cover-title] text')`).catch(()=>false)
+      }
+      if(!ready){const page=await cdp.evaluate("({url:location.href,title:document.title,body:document.body?.dataset.page,visible:document.body?.innerText.slice(0,100)})");throw Error(product.slug+' did not render '+JSON.stringify({page,errors:errors.slice(0,4)}))}
+      const d=await cdp.evaluate(`(async()=>{
+        await document.fonts.ready;await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
+        const hero=document.querySelector('[data-product-cover-image]'),t=hero.querySelector('[data-product-cover-title] text'),g=hero.querySelector('[data-product-cover-location]')
+        const a=t.getBoundingClientRect(),b=g?.getBoundingClientRect(),h=hero.getBoundingClientRect()
+        const band=document.querySelector('[data-product-info-band]'); const grid=band.querySelector('figure[data-media-count]'); const images=band.querySelectorAll('figure img').length
+        return {images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
+      })()`)
+      const label=product.slug+'@'+width
+      assert.equal(d.title,title,label+' name')
+      const expected=product.pageCharacteristicsMedia?.length||0
+      assert.equal(d.images,expected,label+' cutaways')
+      assert.equal(d.grid,expected>0,label+' empty figure')
+      if(!expected){assert.equal(d.buttons,0,label+' fake viewer');assert.equal(d.columns,1,label+' empty column')}
+      assert.equal(d.hasOrphan,false,label+' empty map indicator')
+      assert.deepEqual(d.lines,truth?.location.lines||[],label+' authored location metadata')
+      assert(d.geometry,label+' overlapping/clipped captions')
+      if(truth){assert.equal(d.reason,truth.location.status==='study'?'Предложенная локация и свет':'Из паспорта интерьера',label);reviewed++}
+    }
+  }
+  assert.equal(reviewed,58)
+  console.log('Verified 32 live local product routes × 390/1900 px: 29 exact named passports and 3 correct fallbacks, all real cutaways, no empty gallery or column, no blank pins, overlaps or cropped titles.')
+} finally {for(const session of sessions)cleanupChromeSession(session)}

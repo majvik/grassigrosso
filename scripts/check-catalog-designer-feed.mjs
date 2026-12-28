@@ -20,8 +20,8 @@ assert.equal(new Set(manifest.models.map((model) => model.documentId)).size, 29,
 const textFallbacks = {
   balance: { pageDescription: 'Беспружинный матрас. Высота 17 см.', coverDescription: 'Хлопковый тик, стёганный на синтепоне' },
   bliss: { pageDescription: 'Пружинный матрас. Высота 20 см.', coverDescription: 'Хлопковый тик, стёганный на синтепоне' },
-  orient: { pageDescription: 'Пружинный матрас. Высота 19 см.', coverDescription: 'Жаккард, стёганный на синтепоне' },
-  'orient-plus': { pageDescription: 'Пружинный матрас. Высота 20 см.', coverDescription: 'Жаккард, стёганный на синтепоне' },
+  orient: { pageDescription: 'Пружинный матрас. Высота 19 см.', coverDescription: 'Хлопковый тик, стёганный на синтепоне' },
+  'orient-plus': { pageDescription: 'Пружинный матрас. Высота 20 см.', coverDescription: 'Хлопковый тик, стёганный на синтепоне' },
 }
 const mediaUrl = (media) => media?.fallbackSrc || media?.src
 

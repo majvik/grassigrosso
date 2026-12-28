@@ -111,6 +111,8 @@ export type CatalogProduct = {
   pageCoverDesktop?: CatalogProductMediaItem | null
   pageCoverMobile?: CatalogProductMediaItem | null
   pageCoverLocation?: {
+    coverTitle?: string | null
+    locationStatus?: 'study' | 'passport' | null
     place?: string | null
     coordinates?: string | null
     dateTime?: string | null
@@ -168,8 +170,9 @@ export type CatalogProductsFetchResult = {
   source: CatalogFeedSource
 }
 
-const SESSION_CATALOG_PRODUCTS_LISTING_KEY = 'catalog:products:listing'
-const SESSION_CATALOG_PRODUCTS_FULL_KEY = 'catalog:products:full'
+// Old browser fallbacks predate the passport's complete gallery and covers.
+const SESSION_CATALOG_PRODUCTS_LISTING_KEY = 'catalog:products:listing:v2'
+const SESSION_CATALOG_PRODUCTS_FULL_KEY = 'catalog:products:full:v2'
 
 async function fetchJson<T>(path: string): Promise<T> {
   const response = await fetch(path, { headers: { Accept: 'application/json' } })

@@ -80,3 +80,19 @@ test('keeps an embedded tag when no independent tag bounds are available', async
   assert.deepEqual([coverMobile.width, coverMobile.height], [64, 64])
   assert.ok(await containsTag(path.join(output, coverMobile.filename)))
 })
+
+
+test('embedded covers with measured label bounds are cropped without matte padding', async (context) => {
+  const { frame, output } = await createFixture(context)
+  const { models: [{ coverDesktop, coverMobile }] } = await prepareCatalogDesignerMedia([{
+    slug: 'fixture', documentId: 'identifier', label: 'embedded', cover: frame, gallery: [],
+  }], output, 1)
+  assert.deepEqual([coverDesktop.width, coverDesktop.height], [63, 27])
+  assert.deepEqual([coverMobile.width, coverMobile.height], [36, 36])
+  for (const asset of [coverDesktop, coverMobile]) {
+    assert.ok(await containsTag(path.join(output, asset.filename)))
+    const { data, info } = await sharp(path.join(output, asset.filename)).removeAlpha().raw().toBuffer({ resolveWithObject: true })
+    const pixel = (x,y) => data[(y * info.width + x) * info.channels]
+    for (const [x,y] of [[0,0],[0,info.height-1],[info.width-1,0],[info.width-1,info.height-1]]) assert.ok(pixel(x,y) < 120, 'unexpected grey matte')
+  }
+})

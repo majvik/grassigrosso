@@ -68,7 +68,7 @@ function frameCrop(frame, width, height, bounds) {
 
 function coverMaster(bytes, frame, slot, tag) {
   // Without a measured tag boundary, retain the whole selected composition.
-  const crop = tag === 'embedded' ? null : frameCrop(frame, slot.width, slot.height, frame.tagBounds)
+  const crop = tag === 'embedded' && !frame.tagBounds ? null : frameCrop(frame, slot.width, slot.height, frame.tagBounds)
   const source = sharp(bytes)
   if (!crop) {
     const { width, height } = getResponsiveRasterDimensions(frame.width, frame.height, slot.width2x, slot.height2x, 'contain')

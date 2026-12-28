@@ -115,7 +115,7 @@ module.exports = {
       { name: 'Усиленный периметр', slug: 'edgeSupport' },
       { name: 'Разная жесткость сторон', slug: 'dualFirmness' },
     ];
-    const featureOptionsBySlug = await ensureRows('api::feature-option.feature-option', standardFeatures);
+    await ensureRows('api::feature-option.feature-option', standardFeatures);
 
     const featureRepo = strapi.db.query('api::feature-option.feature-option');
     const allowedFeatureSlugs = new Set(standardFeatures.map((row) => row.slug));
@@ -247,8 +247,6 @@ module.exports = {
       },
     });
 
-    const dualFirmnessFeature = featureOptionsBySlug.get('dualFirmness');
-
     const assignedCommerceKeys = new Set(
       products.map((product) => String(product.commerce_key || '').trim()).filter(Boolean)
     );
@@ -266,7 +264,6 @@ module.exports = {
 
     let linkedProducts = 0;
     let commerceKeysBackfilled = 0;
-    let dualFirmnessFeatureLinked = 0;
     let fillingOptionsLinked = 0;
     for (const product of products) {
       const data = {};
@@ -296,19 +293,7 @@ module.exports = {
         if (fillingIds.length) data.filling_options = fillingIds;
       }
 
-      const firmnessSlug =
-        product.firmness_option?.slug
-        || mapFirmness(product.firmness);
-      if (firmnessSlug === 'dualFirmness' && dualFirmnessFeature?.id) {
-        const featureRows = Array.isArray(product.features) ? product.features : [];
-        const hasDualFirmnessFeature = featureRows.some((row) => row?.slug === 'dualFirmness');
-        if (!hasDualFirmnessFeature) {
-          const featureIds = featureRows.map((row) => row.id).filter(Boolean);
-          data.features = [...featureIds, dualFirmnessFeature.id];
-          dualFirmnessFeatureLinked += 1;
-        }
-      }
-
+      // Firmness and explicitly assigned product features are independent client fields.
       const layersText = String(product.layers_catalog || '').trim();
       if (layersText && !hasFillingRelations && !data.filling_options?.length) {
         const fillingIds = [...inferFillingSlugsFromLayers(layersText)]
@@ -490,6 +475,6 @@ module.exports = {
       strapi.log.warn(`Catalog bootstrap: pages CMS admin label sync skipped: ${e.message}`);
     }
 
-    strapi.log.info(`Catalog bootstrap: ensured filter dictionaries and backfilled ${linkedProducts} products (${commerceKeysBackfilled} commerce keys, ${dualFirmnessFeatureLinked} dual-firmness feature links, ${fillingOptionsLinked} filling links from layers)`);
+    strapi.log.info(`Catalog bootstrap: ensured filter dictionaries and backfilled ${linkedProducts} products (${commerceKeysBackfilled} commerce keys, ${fillingOptionsLinked} filling links from layers)`);
   },
 };
