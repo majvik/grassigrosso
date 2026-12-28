@@ -10,6 +10,7 @@ import { CatalogFirmnessScale } from '@/components/ui/CatalogFirmnessScale'
 import { formatConstructionType } from '@/catalog/catalog-modal'
 import { getCatalogProductsFullFeed, type CatalogProduct, type CatalogProductMediaItem } from '@/catalog/catalog-api'
 import { CatalogPageCover } from '@/components/ui/CatalogPageCover'
+import { getCatalogListingGallery } from '@/catalog/catalog-card-media'
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture'
 import styles from './ProductPagePrototype.module.css'
 
@@ -533,13 +534,13 @@ export function ProductPagePrototype() {
                 {relatedCollectionProducts.map((relatedProduct) => {
                   const relatedSlug = String(relatedProduct.slug || '')
                   const relatedName = String(relatedProduct.name || relatedSlug)
-                  const relatedMedia = relatedProduct.gallery?.[0]
+                  const relatedMedia = getCatalogListingGallery(relatedProduct)[0]
                   const relatedTags = Array.isArray(relatedProduct.tags) ? relatedProduct.tags.map(String).filter(Boolean) : []
                   return <article className={styles.collectionCard} key={relatedSlug}>
                     <a className={styles.collectionCardMedia} href={`/catalog?product=${encodeURIComponent(relatedSlug)}`} aria-label={`Открыть ${relatedName}`}>
-                      {relatedMedia
+                      {relatedMedia?.type === 'image'
                         ? <ProductMedia media={relatedMedia} alt={`Матрас ${relatedName}`} slotId="catalog-card" />
-                        : <ResponsivePicture src={String(relatedProduct.imageUrl || '')} slotId="catalog-card" alt={`Матрас ${relatedName}`} catalogFallback />}
+                        : <ResponsivePicture src={String(relatedMedia?.posterFallbackSrc || relatedMedia?.poster || relatedProduct.imageUrl || '')} slotId="catalog-card" alt={`Матрас ${relatedName}`} catalogFallback />}
                     </a>
                     <div className={styles.collectionCardBody}>
                       <h3><a href={`/catalog?product=${encodeURIComponent(relatedSlug)}`}>{relatedName}</a></h3>

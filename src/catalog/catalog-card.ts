@@ -2,6 +2,7 @@ import type { CatalogProduct } from './catalog-api'
 import { formatCatalogPriceRub } from './catalog-price'
 import { SITE_CAPABILITIES } from '@/config/site-mode'
 import { buildCatalogProductMediaHtml } from './catalog-product-gallery'
+import { getCatalogListingGallery } from './catalog-card-media'
 import {
   STANDARD_MATTRESS_SIZES,
   buildStandardMattressSizesFromLegacy,
@@ -46,15 +47,7 @@ export function buildCatalogueCardHtml(item: CatalogProduct): string {
   const firmnessSide1 = Number(item.firmnessSide1)
   const firmnessSide2 = Number(item.firmnessSide2)
   const mattressType = item.mattressType || 'nospring'
-  const gallery = Array.isArray(item.gallery) ? item.gallery : []
-  // The mobile passport cover is the designer's square, tag-safe crop. Keep
-  // the detail gallery untouched and use the same order for slim and full feeds.
-  const cover = [item.pageCoverMobile, item.pageCoverDesktop]
-    .find((image) => image?.type === 'image' && Boolean(image.src))
-  const coverUrls = new Set([cover?.src, cover?.fallbackSrc].filter(Boolean))
-  const listingGallery = cover
-    ? [cover, ...gallery.filter((media) => !coverUrls.has(media.src) && !coverUrls.has(media.fallbackSrc))]
-    : gallery
+  const listingGallery = getCatalogListingGallery(item)
   const mediaHtml = buildCatalogProductMediaHtml(listingGallery, { productSlug }, {
     imageUrl: item.imageUrl,
     imageAlt: item.imageAlt || `Коллекция ${item.name || ''}`,

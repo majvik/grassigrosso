@@ -39,6 +39,7 @@ scripts/prepare-catalog-selected-listing-covers.mjs
 scripts/update-catalog-from-xlsx.py
 server.cjs
 src/catalog/catalog-api.ts
+src/catalog/catalog-card-media.ts
 src/catalog/catalog-card.ts
 src/components/pages/ProductPagePrototype.module.css
 src/components/pages/ProductPagePrototype.tsx

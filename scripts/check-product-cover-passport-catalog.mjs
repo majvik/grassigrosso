@@ -10,6 +10,13 @@ const [source, res] = await Promise.all([fs.readFile(sourcePath,'utf8').then(JSO
 assert.equal(res.status,200)
 const {items} = await res.json()
 const records = new Map(source.rows.map(row => [row.strapiDocumentId,row]))
+const {models: approvedMedia} = JSON.parse(await fs.readFile(new URL('./fixtures/catalog-designer-media.json',import.meta.url),'utf8'))
+const coverById = new Map(approvedMedia.map(row => [row.documentId, '/uploads/'+row.coverMobile.filename]))
+const firstBySlug = new Map(items.map(item => {
+  const first = item.gallery?.find(media => media.src)
+  const expected = coverById.get(item.strapiDocumentId) || first?.fallbackSrc || first?.src || item.imageUrl
+  return [item.slug, new URL(expected,origin).pathname]
+}))
 assert.equal(records.size,29)
 assert.equal(items.length,32)
 let reviewed=0
@@ -40,10 +47,15 @@ try {
         const hero=document.querySelector('[data-product-cover-image]'),t=hero.querySelector('[data-product-cover-title] text'),g=hero.querySelector('[data-product-cover-location]')
         const a=t.getBoundingClientRect(),b=g?.getBoundingClientRect(),h=hero.getBoundingClientRect()
         const band=document.querySelector('[data-product-info-band]'); const grid=band.querySelector('figure[data-media-count]'); const images=band.querySelectorAll('figure img').length
-        return {images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
+        const related=[...document.querySelectorAll('[data-related-collection] article')].map(card => {
+          const a=card.querySelector('a[href*="?product="]'),img=a?.querySelector('img')
+          return {slug:new URL(a.href).searchParams.get('product'),original:img?.dataset.originalSrc?new URL(img.dataset.originalSrc,location.href).pathname:'',images:a.querySelectorAll('img').length,fit:img&&getComputedStyle(img).objectFit,slider:!!card.querySelector('[data-catalog-gallery-dot],[data-catalog-gallery-slide],video')}
+        })
+        return {related,images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
       })()`)
       const label=product.slug+'@'+width
       assert.equal(d.title,title,label+' name')
+      for(const card of d.related){assert.equal(card.original,firstBySlug.get(card.slug),label+' related '+card.slug+' first catalogue frame');assert.equal(card.images,1,label+' related image count');assert.equal(card.fit,'cover',label+' related coverage');assert.equal(card.slider,false,label+' related slider') }
       const expected=product.pageCharacteristicsMedia?.length||0
       assert.equal(d.images,expected,label+' cutaways')
       assert.equal(d.grid,expected>0,label+' empty figure')
@@ -55,5 +67,5 @@ try {
     }
   }
   assert.equal(reviewed,58)
-  console.log('Verified 32 live local product routes × 390/1900 px: 29 exact named passports and 3 correct fallbacks, all real cutaways, no empty gallery or column, no blank pins, overlaps or cropped titles.')
+  console.log('Verified 32 live local product routes × 390/1900 px: 29 exact named passports and 3 correct fallbacks, all real cutaways, no empty gallery or column, no blank pins, overlaps or cropped titles, static related covers identical to listing.')
 } finally {for(const session of sessions)cleanupChromeSession(session)}
