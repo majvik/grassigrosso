@@ -58,7 +58,6 @@ LOCAL_DOWNLOAD_LINKS.md
 # Private operational notes, handoffs and plans are local only.
 # Keep versioned source data/contracts consumed by scripts available.
 /docs/*
-!/docs/catalog-import/
 !/docs/commerce/
 !/docs/pages-cms/
 
@@ -111,7 +110,7 @@ LOCAL_DOWNLOAD_LINKS.md
 /.gsd/
 /.planning/
 /.superpowers/
-/pdf/products.pdf
+/pdf/
 
 # Local generated contract check reports
 /docs/pages-cms/results/
