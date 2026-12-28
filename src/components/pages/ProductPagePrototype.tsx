@@ -12,6 +12,7 @@ import { getCatalogProductsFullFeed, type CatalogProduct, type CatalogProductMed
 import { CatalogPageCover } from '@/components/ui/CatalogPageCover'
 import { getCatalogListingGallery } from '@/catalog/catalog-card-media'
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture'
+import { CoverFluidBlur } from './CoverFluidBlur'
 import styles from './ProductPagePrototype.module.css'
 
 const PRODUCT_COVER_LOCATION_LINE_SRC = '/product-page-prototype/cover-location-line.svg'
@@ -427,7 +428,7 @@ export function ProductPagePrototype() {
           mobile={product?.pageCoverMobile}
           alt={product?.pageCoverDesktop?.alt || `Матрас ${productName} в интерьере`}
         />
-        {coverMuted && <div className={styles.coverBlurVeil} data-product-cover-blur aria-hidden="true" />}
+        {coverMuted && <CoverFluidBlur />}
         {coverTitle && <CoverWordmark title={coverTitle} hasLocation={coverLocation} />}
         {coverLocation && <div className={styles.coverLocation} data-product-cover-location role="group" title={locationCaption} aria-label={locationCaption}>
           <img className={styles.coverLocationLine} src={PRODUCT_COVER_LOCATION_LINE_SRC} alt="" aria-hidden="true" />

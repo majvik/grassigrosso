@@ -62,7 +62,7 @@ try {
       })()`)
       const label=product.slug+'@'+width
       assert.equal(d.title,title,label+' name')
-      assert.equal(d.blur,product.pageCoverMuted===true,label+' CMS blur flag')
+      assert.equal(d.blur,product.pageCoverMuted===true && width>900,label+' desktop-only CMS blur flag')
       assert.equal(d.blurOutsideHero,d.blur?1:0,label+' hero-only effect')
       for(const card of d.related){assert.equal(card.original,firstBySlug.get(card.slug),label+' related '+card.slug+' first catalogue frame');assert.equal(card.images,1,label+' related image count');assert.equal(card.fit,'cover',label+' related coverage');assert.equal(card.slot,'collection-card',label+' related high-resolution slot');assert.ok(card.sizes,label+' related responsive width descriptors');assert.equal(card.slider,false,label+' related slider') }
       const selection=expectedCharacteristics(product),expected=selection.media.length

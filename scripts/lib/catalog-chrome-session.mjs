@@ -14,7 +14,7 @@ export function createChromeSession(targetUrl, options = {}) {
 
   const chrome = spawn(chromePath, [
     '--headless=new',
-    '--disable-gpu',
+    ...(process.env.CATALOG_CHROME_WEBGL === '1' ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--disable-gpu']),
     '--no-first-run',
     '--no-default-browser-check',
     '--disable-extensions',

@@ -29,6 +29,10 @@ RUN VITE_YANDEX_MAPS_API_KEY="${YANDEX_MAPS_BROWSER_ARG}" npm run build
 
 RUN npm prune --omit=dev --no-audit --fund=false --no-update-notifier --loglevel=error
 
+# Keep originals and all linked CMS media, but exclude unassigned library variants
+# from the runtime layer; identical files share hardlinks.
+RUN node scripts/prepare-runtime-public.mjs . /app/runtime-public
+
 
 # ---------- runtime stage ----------
 FROM node:22-slim
@@ -73,7 +77,7 @@ COPY --from=build /app/strapi-catalog/src ./strapi-catalog/src
 COPY --from=build /app/strapi-catalog/config ./strapi-catalog/config
 COPY --from=build /app/strapi-catalog/scripts ./strapi-catalog/scripts
 COPY --from=build /app/strapi-catalog/types ./strapi-catalog/types
-COPY --from=build /app/strapi-catalog/public ./strapi-catalog/public
+COPY --from=build /app/runtime-public ./strapi-catalog/public
 COPY --from=build /app/strapi-catalog/database ./strapi-catalog/database
 COPY --from=build /app/strapi-catalog/favicon.png ./strapi-catalog/favicon.png
 COPY --from=build /app/strapi-catalog/jsconfig.json ./strapi-catalog/jsconfig.json

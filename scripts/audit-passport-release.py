@@ -17,7 +17,7 @@ def path_of(url):
     assert not p.is_absolute() and '..' not in p.parts
     return UP/p
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--write-nul',type=Path);args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--write-nul',type=Path);parser.add_argument('--runtime-public',type=Path,help='Verify compact staged Strapi public directory');args=parser.parse_args()
     git=subprocess.check_output(['git','-C',str(ROOT),'ls-files','-z','strapi-catalog/public/uploads']).split(b'\0')
     tracked={ROOT/os.fsdecode(x) for x in git if x}
     refs={path_of(u) for p in (ROOT/'public').glob('*.snapshot.json') for u in urls(read(p))}
@@ -66,6 +66,17 @@ def main():
     if miss or unexpected:
         for p in sorted(set(miss)|unexpected)[:10]:print(p.relative_to(ROOT))
         raise SystemExit(1)
+    if args.runtime_public:
+        import hashlib
+        staged=args.runtime_public.resolve()/'uploads'
+        check=refs|expected|{p for p in UP.iterdir() if p.is_file()}
+        for original in check:
+            candidate=staged/original.relative_to(UP)
+            if not candidate.is_file() or candidate.stat().st_size!=original.stat().st_size:
+                raise SystemExit(f'Runtime stage missing/different: {original.relative_to(UP)}')
+            if not os.path.samefile(original,candidate) and hashlib.file_digest(original.open('rb'),'sha256').digest()!=hashlib.file_digest(candidate.open('rb'),'sha256').digest():
+                raise SystemExit(f'Runtime stage content mismatch: {original.relative_to(UP)}')
+        print(f'Runtime stage: {len(check)} direct/derivative/master byte identities verified')
     new=sorted(all_assets-tracked)
     stats=[p.stat() for p in new]
     size=sum(s.st_size for s in stats);inodes={(s.st_dev,s.st_ino):s.st_size for s in stats}

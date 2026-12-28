@@ -29,17 +29,20 @@ assert(
   'public server must start before the blocking Strapi readiness wait',
 )
 assert(
-  /app\.listen\(PORT, '0\.0\.0\.0'/.test(fs.readFileSync(new URL('../server.cjs', import.meta.url), 'utf8')),
+  /app\.listen\(PORT, listenHost/.test(fs.readFileSync(new URL('../server.cjs', import.meta.url), 'utf8')) && /listenHost = !isProd[^\n]*'127\.0\.0\.1' : '0\.0\.0\.0'/.test(fs.readFileSync(new URL('../server.cjs', import.meta.url), 'utf8')),
   'public server must bind to 0.0.0.0',
 )
 
-for (const required of ['dist', 'src', 'config', 'scripts', 'types', 'public', 'database']) {
+for (const required of ['dist', 'src', 'config', 'scripts', 'types', 'database']) {
   assert(
     dockerfile.includes(`/app/strapi-catalog/${required} ./strapi-catalog/${required}`),
     `runtime copy missing strapi-catalog/${required}`,
   )
 }
 
+assert(dockerfile.includes('RUN node scripts/prepare-runtime-public.mjs . /app/runtime-public'), 'runtime media staging missing')
+assert(dockerfile.includes('COPY --from=build /app/runtime-public ./strapi-catalog/public'), 'runtime must copy compact staged uploads')
+assert(!dockerfile.includes('COPY --from=build /app/strapi-catalog/public ./strapi-catalog/public'), 'full unfiltered public copy is forbidden')
 assert(dockerfile.includes('COPY --from=build /app/src/media/responsive-media-slots.json ./src/media/responsive-media-slots.json'), 'runtime Strapi upload generator requires the media slot registry')
 assert(dockerfile.includes('/app/strapi-catalog/package.json'), 'runtime Strapi package.json copy missing')
 assert(dockerfile.includes('/app/strapi-catalog/package-lock.json'), 'runtime Strapi lockfile copy missing')
