@@ -13,6 +13,9 @@ docs/catalog-passport-handoff.md
 docs/catalog-sanitation-*.md
 docs/catalog-passport-dev-files.txt
 docs/superpowers
+client-documents
+outputs
+skill-archives
 node_modules
 strapi-catalog/node_modules
 dist

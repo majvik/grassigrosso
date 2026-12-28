@@ -98,3 +98,7 @@ LOCAL_DOWNLOAD_LINKS.md
 .mcp.json
 .bg-shell/
 .claude/settings.local.json
+
+# Generated local deliverables and unrelated skill archives
+/outputs/
+/skill-archives/
