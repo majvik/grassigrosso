@@ -32,6 +32,7 @@ RUN npm prune --omit=dev --no-audit --fund=false --no-update-notifier --loglevel
 # Keep originals and all linked CMS media, but exclude unassigned library variants
 # from the runtime layer; identical files share hardlinks.
 RUN node scripts/prepare-runtime-public.mjs . /app/runtime-public
+RUN node scripts/partition-runtime-public.mjs /app/runtime-public /app/runtime-public-layers
 
 
 # ---------- runtime stage ----------
@@ -77,7 +78,19 @@ COPY --from=build /app/strapi-catalog/src ./strapi-catalog/src
 COPY --from=build /app/strapi-catalog/config ./strapi-catalog/config
 COPY --from=build /app/strapi-catalog/scripts ./strapi-catalog/scripts
 COPY --from=build /app/strapi-catalog/types ./strapi-catalog/types
-COPY --from=build /app/runtime-public ./strapi-catalog/public
+# Avoid a single multi-GB registry blob. Each copy merges disjoint paths.
+COPY --from=build /app/runtime-public-layers/00/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/01/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/02/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/03/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/04/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/05/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/06/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/07/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/08/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/09/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/10/ ./strapi-catalog/public/
+COPY --from=build /app/runtime-public-layers/11/ ./strapi-catalog/public/
 COPY --from=build /app/strapi-catalog/database ./strapi-catalog/database
 COPY --from=build /app/strapi-catalog/favicon.png ./strapi-catalog/favicon.png
 COPY --from=build /app/strapi-catalog/jsconfig.json ./strapi-catalog/jsconfig.json

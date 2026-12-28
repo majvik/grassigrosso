@@ -41,7 +41,9 @@ for (const required of ['dist', 'src', 'config', 'scripts', 'types', 'database']
 }
 
 assert(dockerfile.includes('RUN node scripts/prepare-runtime-public.mjs . /app/runtime-public'), 'runtime media staging missing')
-assert(dockerfile.includes('COPY --from=build /app/runtime-public ./strapi-catalog/public'), 'runtime must copy compact staged uploads')
+assert(!dockerfile.includes('COPY --from=build /app/runtime-public ./strapi-catalog/public'), 'monolithic runtime media layer is forbidden')
+assert(dockerfile.includes('node scripts/partition-runtime-public.mjs /app/runtime-public /app/runtime-public-layers'), 'runtime media partition step missing')
+for (let i=0;i<12;i++) assert(dockerfile.includes(`COPY --from=build /app/runtime-public-layers/${String(i).padStart(2,'0')}/ ./strapi-catalog/public/`), `missing independent media layer ${i}`)
 assert(!dockerfile.includes('COPY --from=build /app/strapi-catalog/public ./strapi-catalog/public'), 'full unfiltered public copy is forbidden')
 assert(dockerfile.includes('COPY --from=build /app/src/media/responsive-media-slots.json ./src/media/responsive-media-slots.json'), 'runtime Strapi upload generator requires the media slot registry')
 assert(dockerfile.includes('/app/strapi-catalog/package.json'), 'runtime Strapi package.json copy missing')
