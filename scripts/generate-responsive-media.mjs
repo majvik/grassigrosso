@@ -85,36 +85,6 @@ export async function generateSlotPlaceholders(outputDir = path.join(repoRoot, '
   return generated
 }
 
-async function generateProductPrototypeVariants(selectedSlot = '') {
-  const sourceDir = path.join(repoRoot, 'public/product-page-prototype')
-  const outputDir = path.join(sourceDir, 'responsive')
-  const slots = new Map((await loadSlotRegistry()).map((slot) => [slot.id, slot]))
-  const files = (await fs.readdir(sourceDir)).filter((name) => /\.(png|jpe?g)$/i.test(name))
-  const generated = []
-  for (const filename of files) {
-    const source = path.join(sourceDir, filename)
-    const basename = path.basename(filename, path.extname(filename))
-    const slotIds = filename.startsWith('related-')
-      ? ['catalog-card']
-      : ['product-slider', 'product-slider-wide', 'product-fullscreen', 'product-fullscreen-mobile', 'product-characteristics', 'product-material']
-    for (const slotId of slotIds) {
-      if (selectedSlot && slotId !== selectedSlot) continue
-      const slot = slots.get(slotId)
-      if (!slot) continue
-      const result = await generateResponsiveVariants({
-        source,
-        outputDir,
-        basename: `${basename}--${slotId}`,
-        width: slot.width,
-        height: slot.height,
-        fit: slot.fit,
-      })
-      generated.push(...result.outputs)
-    }
-  }
-  return generated
-}
-
 export async function findRasterMaster(uploadsDir, filename) {
   const parsed = path.parse(filename)
   const candidates = /\.(avif|webp)$/i.test(parsed.ext)
@@ -234,12 +204,11 @@ async function main() {
   if (!Number.isInteger(jobs) || jobs < 1 || jobs > 8) throw new Error('Expected --jobs between 1 and 8')
   if (slot && !(await loadSlotRegistry()).some(({ id }) => id === slot)) throw new Error(`Unknown media slot: ${slot}`)
   const placeholders = only ? [] : await generateSlotPlaceholders(undefined, slot)
-  const productVariants = only || process.argv.includes('--catalog-only') ? [] : await generateProductPrototypeVariants(slot)
   const catalogVariants = await generateCatalogSnapshotVariants(only, slot, jobs)
   if (!only && !slot && catalogVariants.skipped.length === 0) {
     await writeCatalogVariantWidths(catalogVariants.widths)
   }
-  console.log(`[responsive-media] generated placeholders: ${placeholders.length}; product variants: ${productVariants.length}; catalog variants: ${catalogVariants.generated.length}; skipped: ${catalogVariants.skipped.length}`)
+  console.log(`[responsive-media] generated placeholders: ${placeholders.length}; catalog variants: ${catalogVariants.generated.length}; skipped: ${catalogVariants.skipped.length}`)
   if (catalogVariants.skipped.length) console.warn(catalogVariants.skipped.join('\n'))
 }
 

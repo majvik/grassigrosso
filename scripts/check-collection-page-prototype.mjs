@@ -25,6 +25,7 @@ requireText(component, "window.requestAnimationFrame(updateParallax)", 'requestA
 requireText(component, "prefers-reduced-motion: reduce", 'reduced-motion parallax guard')
 requireText(component, 'data-collection-products', 'collection product list')
 requireText(component, 'slotId="collection-card"', 'collection-specific responsive image slot')
+requireText(component, 'getCatalogListingGallery(product)[0]', 'collection uses identical approved first frame as catalogue and related cards')
 requireText(component, 'calc(100vw - 32px)', 'collection image width below the stacking breakpoint')
 requireText(component, 'tags.map', 'product tags')
 requireText(css, 'aspect-ratio: 21 / 9', 'wide hero ratio')
@@ -37,26 +38,13 @@ for (const forbidden of ['fetch(', '/api/', '/uploads/', 'usePageCms']) {
   if (component.includes(forbidden)) failures.push(`Collection prototype must stay CMS/API independent: ${forbidden}`)
 }
 
-const basenames = [
-  'imperio_8069a3faa1',
-  'luxor_adb0d9305d',
-  'galaksi_29d31b0292',
-  'discovery_caf02c8839',
-  'davos_f60728f139',
-  'davos_interior_pilot_01_37e208e0c8',
-  'davos_product_studio_pilot_01_605d8327e4',
-]
-
-for (const basename of basenames) {
-  for (const extension of ['avif', 'webp', 'png']) {
-    const file = path.join(root, 'public/collection-page-prototype', `${basename}.${extension}`)
-    if (!fs.existsSync(file)) failures.push(`Missing collection prototype media: ${path.relative(root, file)}`)
-  }
+const legacyDir = path.join(root, 'public/collection-page-prototype')
+if (fs.existsSync(legacyDir) && fs.readdirSync(legacyDir, { recursive: true }).some(name => /\.(png|jpe?g|avif|webp)$/i.test(name))) {
+  failures.push('Obsolete collection prototype raster files must not ship')
 }
-
 if (failures.length) {
   console.error(failures.map((failure) => `- ${failure}`).join('\n'))
   process.exit(1)
 }
 
-console.log(`Collection page prototype contract ok: ${basenames.length * 3} local media files, no CMS/API coupling.`)
+console.log("Collection page prototype contract ok: catalogue covers, no obsolete raster assets.")

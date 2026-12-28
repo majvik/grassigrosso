@@ -166,46 +166,12 @@ for (const forbidden of ['fetch(', '/api/', '/uploads/', 'usePageCms']) {
   if (component.includes(forbidden)) failures.push(`Prototype must stay CMS/API independent: ${forbidden}`)
 }
 
-const basenames = [
-  'davos_f60728f139',
-  'davos_product_extreme_macro_pilot_03_c9cc9e687e',
-  'davos_product_studio_pilot_01_605d8327e4',
-  'davos_interior_pilot_01_37e208e0c8',
-  'davos_material_textile_top_01_8162c06b96',
-  'davos_material_layers_detail_01',
-  'davos_gallery_knit_detail_01',
-  'davos_gallery_coir_detail_02',
-  'davos_gallery_dark_textile_03',
-  'davos_gallery_quilt_detail_04',
-  'davos_gallery_foam_detail_05',
-  'imperio_8069a3faa1',
-  'luxor_adb0d9305d',
-  'galaksi_29d31b0292',
-]
-
-for (const basename of basenames) {
-  for (const extension of ['avif', 'webp', 'png']) {
-    const file = path.join(root, 'public/product-page-prototype', `${basename}.${extension}`)
-    if (!fs.existsSync(file)) failures.push(`Missing static prototype media: ${path.relative(root, file)}`)
-  }
-}
-
-const relatedProductBasenames = [
-  'related-imperio-interior',
-  'related-luxor-interior',
-  'related-galaksi-interior',
-]
-
-for (const basename of relatedProductBasenames) {
-  for (const extension of ['avif', 'webp', 'jpg']) {
-    const file = path.join(root, 'public/product-page-prototype', `${basename}.${extension}`)
-    if (!fs.existsSync(file)) failures.push(`Missing prototype-only related product media: ${path.relative(root, file)}`)
-  }
-}
-
+const oldPrototypeMedia = fs.readdirSync(path.join(root, 'public/product-page-prototype'), { recursive: true })
+  .filter(name => /\.(png|jpe?g|avif|webp)$/i.test(name))
+if (oldPrototypeMedia.length) failures.push('Obsolete static product prototype raster files must not be shipped')
 if (failures.length) {
   console.error(failures.map((failure) => `- ${failure}`).join('\n'))
   process.exit(1)
 }
 
-console.log(`Product page prototype contract ok: CMS media with neutral placeholders; ${(basenames.length + relatedProductBasenames.length) * 3} legacy prototype files remain unreferenced.`)
+console.log("Product page prototype contract ok: real CMS media, no obsolete prototype raster files.")

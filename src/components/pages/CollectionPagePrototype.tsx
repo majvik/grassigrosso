@@ -4,6 +4,7 @@ import { getCatalogProductsFullFeed, type CatalogProduct } from '@/catalog/catal
 import { formatConstructionType } from '@/catalog/catalog-modal'
 import { CatalogFirmnessScale } from '@/components/ui/CatalogFirmnessScale'
 import { CatalogPageCover } from '@/components/ui/CatalogPageCover'
+import { getCatalogListingGallery } from '@/catalog/catalog-card-media'
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture'
 import { copyTextWithToast, flashCatalogShareLinkCopiedLabel } from '@/catalog/catalog-share'
 
@@ -103,7 +104,7 @@ export function CollectionPagePrototype({ collectionSlug = 'relax' }: { collecti
           const name = product.name || product.slug || ''
           const href = `/catalog?product=${encodeURIComponent(product.slug || '')}`
           const tags = product.tags?.filter((tag): tag is string => typeof tag === 'string' && Boolean(tag)) || []
-          const media = product.gallery?.[0]
+          const media = getCatalogListingGallery(product)[0]
           const image = media?.type === 'image'
             ? media.fallbackSrc || media.src
             : media?.posterFallbackSrc || media?.poster || product.imageUrl || ''

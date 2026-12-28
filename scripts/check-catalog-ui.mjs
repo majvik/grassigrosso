@@ -600,6 +600,7 @@ try {
       && !![...(products?.querySelectorAll('dt') || [])].find((field) => field.textContent.trim() === 'Тип конструкции')
       && !![...(products?.querySelectorAll('dt') || [])].find((field) => field.textContent.trim() === 'Нагрузка')
       && !!products?.querySelector('a[href="/catalog?product=imperio"]')
+      && products.querySelector('a[href="/catalog?product=imperio"][aria-label] img')?.dataset.originalSrc.includes(${JSON.stringify(coverStemFor('imperio','mobile'))})
       && !products.querySelector('a[href="/catalog?product=hard-format"]')
       && !document.querySelector('.catalogue-new-sidebar, .catalogue-new-results')
   })()`, 15000)
