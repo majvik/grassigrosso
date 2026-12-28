@@ -18,7 +18,7 @@ const PRODUCT_COVER_LOCATION_LINE_SRC = '/product-page-prototype/cover-location-
 const PRODUCT_MEDIA_PLACEHOLDER_SRC = '/media-placeholders/product-slider.png'
 const EMPTY_PRODUCT_MEDIA: CatalogProductMediaItem = { type: 'image', src: '', alt: '' }
 
-function ProductMedia({ media, eager = false, alt, slotId = 'product-slider', sizes }: { media: CatalogProductMediaItem; eager?: boolean; alt: string; slotId?: 'product-slider' | 'product-characteristics' | 'product-material' | 'product-fullscreen' | 'catalog-card'; sizes?: string }) {
+function ProductMedia({ media, eager = false, alt, slotId = 'product-slider', sizes }: { media: CatalogProductMediaItem; eager?: boolean; alt: string; slotId?: 'product-slider' | 'product-characteristics' | 'product-material' | 'product-fullscreen' | 'catalog-card' | 'collection-card'; sizes?: string }) {
   if (media.type === 'video') {
     return (
       <video
@@ -384,12 +384,31 @@ export function ProductPagePrototype() {
   const layers = String(product?.layersCatalog || '').split('\n').map((line) => line.replace(/^\s*\d+[.)]\s*/, '').trim()).filter(Boolean)
   const passport = product?.pageCoverLocation
   const coverTitle = passport?.coverTitle?.trim() || product?.name?.trim()
+  const coverMuted = product?.pageCoverMuted === true && Boolean(product?.pageCoverDesktop?.src || product?.pageCoverMobile?.src)
+  const relatedCoverSizes = '(max-width: 900px) 84vw, calc((100vw - 96px) / 3)'
   const locationLines = [passport?.place, passport?.coordinates, passport?.dateTime, passport?.sunPosition]
     .map(line => line?.trim() || '').filter(Boolean)
   const coverLocation = locationLines.length > 0
   const locationCaption = passport?.locationStatus === 'study' ? 'Предложенная локация и свет'
     : passport?.locationStatus === 'passport' ? 'Из паспорта интерьера' : 'Локация и положение солнца'
-  const characteristicsMedia = (product?.pageCharacteristicsMedia || []).filter(item => item.src || item.fallbackSrc)
+  const authoredCharacteristics = (product?.pageCharacteristicsMedia || []).filter(item => item.src || item.fallbackSrc)
+  const characteristicsFallback: { item: CatalogProductMediaItem; slot: 'product-slider' | 'product-material' }[] = []
+  if (!authoredCharacteristics.length) {
+    const gallery = (product?.gallery || []).filter(item => item.type === 'image' && (item.src || item.fallbackSrc))
+    const materials = (product?.pageMaterials || []).map(material => material.image).filter(item => item?.type === 'image' && (item.src || item.fallbackSrc))
+    const seen = new Set<string>()
+    for (let index = 0; index < Math.max(gallery.length, materials.length) && characteristicsFallback.length < 4; index++) {
+      for (const [item, slot] of [[gallery[index], 'product-slider'], [materials[index], 'product-material']] as const) {
+        if (!item || characteristicsFallback.length === 4) continue
+        const key = (item.fallbackSrc || item.src).split(/[?#]/)[0]
+        if (seen.has(key)) continue
+        seen.add(key)
+        characteristicsFallback.push({ item, slot })
+      }
+    }
+  }
+  const characteristicsMedia = authoredCharacteristics.length ? authoredCharacteristics : characteristicsFallback.map(({item}) => item)
+  const characteristicsSource = authoredCharacteristics.length ? 'authored' : 'fallback'
   const characteristicsSizes = (index: number) => {
     const count = characteristicsMedia.length
     const columns = count === 6 ? 3 : count === 4 || (count === 3 && index > 0) ? 2 : 1
@@ -400,13 +419,15 @@ export function ProductPagePrototype() {
     <>
       <figure className={`${styles.productCover} product-cover-image`} data-product-cover-image
         data-cover-present={Boolean(product?.pageCoverDesktop?.src || product?.pageCoverMobile?.src)}
-        data-cover-passport={Boolean(passport?.coverTitle?.trim())}>
+        data-cover-passport={Boolean(passport?.coverTitle?.trim())}
+        data-cover-muted={coverMuted ? true : undefined}>
         <CatalogPageCover
           product
           desktop={product?.pageCoverDesktop}
           mobile={product?.pageCoverMobile}
           alt={product?.pageCoverDesktop?.alt || `Матрас ${productName} в интерьере`}
         />
+        {coverMuted && <div className={styles.coverBlurVeil} data-product-cover-blur aria-hidden="true" />}
         {coverTitle && <CoverWordmark title={coverTitle} hasLocation={coverLocation} />}
         {coverLocation && <div className={styles.coverLocation} data-product-cover-location role="group" title={locationCaption} aria-label={locationCaption}>
           <img className={styles.coverLocationLine} src={PRODUCT_COVER_LOCATION_LINE_SRC} alt="" aria-hidden="true" />
@@ -490,11 +511,11 @@ export function ProductPagePrototype() {
                   </div>
                 </dl>
               </div>
-              {characteristicsMedia.length > 0 && <figure className={styles.characteristicsMedia} data-media-count={characteristicsMedia.length}>
+              {characteristicsMedia.length > 0 && <figure className={styles.characteristicsMedia} data-media-count={characteristicsMedia.length} data-media-source={characteristicsSource} aria-label={characteristicsSource === 'fallback' ? 'Фотографии и материалы этой модели' : 'Изображения характеристик'}>
                 {characteristicsMedia.map((item, index) => {
                   const key = item.fallbackSrc || item.src
-                  const media = <ProductMedia media={item} alt={`${productName} — характеристики`} slotId="product-characteristics" sizes={characteristicsSizes(index)} />
-                  if (product?.pageCharacteristicsViewerEnabled !== true) {
+                  const media = <ProductMedia media={item} alt={`${productName} — ${characteristicsSource === 'fallback' ? 'фото или материал' : 'характеристики'}`} slotId={characteristicsFallback[index]?.slot || 'product-characteristics'} sizes={characteristicsSizes(index)} />
+                  if (characteristicsSource === 'fallback' || product?.pageCharacteristicsViewerEnabled !== true) {
                     return <div className={styles.characteristicsMediaItem} key={key}>{media}</div>
                   }
                   return (
@@ -539,8 +560,8 @@ export function ProductPagePrototype() {
                   return <article className={styles.collectionCard} key={relatedSlug}>
                     <a className={styles.collectionCardMedia} href={`/catalog?product=${encodeURIComponent(relatedSlug)}`} aria-label={`Открыть ${relatedName}`}>
                       {relatedMedia?.type === 'image'
-                        ? <ProductMedia media={relatedMedia} alt={`Матрас ${relatedName}`} slotId="catalog-card" />
-                        : <ResponsivePicture src={String(relatedMedia?.posterFallbackSrc || relatedMedia?.poster || relatedProduct.imageUrl || '')} slotId="catalog-card" alt={`Матрас ${relatedName}`} catalogFallback />}
+                        ? <ProductMedia media={relatedMedia} alt={`Матрас ${relatedName}`} slotId="collection-card" sizes={relatedCoverSizes} />
+                        : <ResponsivePicture src={String(relatedMedia?.posterFallbackSrc || relatedMedia?.poster || relatedProduct.imageUrl || '')} slotId="collection-card" sizes={relatedCoverSizes} alt={`Матрас ${relatedName}`} catalogFallback />}
                     </a>
                     <div className={styles.collectionCardBody}>
                       <h3><a href={`/catalog?product=${encodeURIComponent(relatedSlug)}`}>{relatedName}</a></h3>

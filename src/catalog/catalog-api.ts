@@ -110,6 +110,7 @@ export type CatalogProduct = {
   collectionPageCoverMobile?: CatalogProductMediaItem | null
   pageCoverDesktop?: CatalogProductMediaItem | null
   pageCoverMobile?: CatalogProductMediaItem | null
+  pageCoverMuted?: boolean
   pageCoverLocation?: {
     coverTitle?: string | null
     locationStatus?: 'study' | 'passport' | null

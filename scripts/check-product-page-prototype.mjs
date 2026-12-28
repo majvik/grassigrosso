@@ -47,7 +47,7 @@ forbidText(component, 'DAVOS_CHARACTERISTICS_MEDIA', 'hardcoded Davos characteri
 forbidText(component, 'fallbackToDavos', 'Davos-specific slider fallback flag')
 forbidText(component, 'useDavosFallback', 'Davos-specific product fallback flag')
 requireText(component, 'ResponsivePicture', 'shared responsive raster component')
-requireText(component, 'slotId="product-characteristics"', 'characteristics responsive slot')
+requireText(component, "characteristicsFallback[index]?.slot || 'product-characteristics'", 'characteristics responsive slot or existing authentic photo slot')
 requireText(component, 'slotId="product-material"', 'materials responsive slot')
 requireText(component, 'media.length ? media : [EMPTY_PRODUCT_MEDIA]', 'empty product gallery renders one neutral placeholder')
 requireText(pageCover, 'media={mobileQuery}', 'responsive mobile cover source')

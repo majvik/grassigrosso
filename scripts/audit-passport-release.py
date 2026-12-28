@@ -44,6 +44,8 @@ def main():
         for role in ('Desktop','Mobile'):
             for prefix in ('pageCover','collectionPageCover'):
                 expect(p.get(prefix+role),['product-cover-'+role.lower()])
+        first=next((m for m in [p.get('pageCoverMobile'),p.get('pageCoverDesktop'),*p['gallery']] if m and m.get('type')=='image' and m.get('src')),None)
+        expect(first,['collection-card'])
         for i,m in enumerate(p['gallery']):
             expect(m,['catalog-card','product-slider','product-slider-wide','product-fullscreen','product-fullscreen-mobile']+(['collection-card'] if i==0 else []))
         for m in p.get('pageCharacteristicsMedia',[]):expect(m,['product-characteristics','product-fullscreen','product-fullscreen-mobile'])

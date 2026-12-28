@@ -15,10 +15,6 @@
     1440,
     1600
   ],
-  "/uploads/responsive/designer-advance-gallery-01-5b5c60d338b9977c--collection-card": [
-    768,
-    900
-  ],
   "/uploads/responsive/designer-advance-gallery-01-5b5c60d338b9977c--product-fullscreen": [
     1024,
     1600
@@ -43,6 +39,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-advance-mobile-154907560c68f0ca--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-advance-mobile-154907560c68f0ca--product-cover-mobile": [
     900,
     900
@@ -50,10 +50,6 @@
   "/uploads/responsive/designer-balance-comfort-desktop-bbbc9b5fb88a93a8--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-balance-comfort-gallery-01-030a375d50ab323e--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-balance-comfort-gallery-01-030a375d50ab323e--product-fullscreen": [
     1024,
@@ -67,6 +63,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-balance-comfort-mobile-6df78b409299a5a7--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-balance-comfort-mobile-6df78b409299a5a7--product-cover-mobile": [
     900,
     900
@@ -74,10 +74,6 @@
   "/uploads/responsive/designer-balance-desktop-1bb806804ec9db54--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-balance-gallery-01-a68dcf1647f1ffc8--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-balance-gallery-01-a68dcf1647f1ffc8--product-fullscreen": [
     1024,
@@ -91,6 +87,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-balance-mobile-1911a4667aa5f10b--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-balance-mobile-1911a4667aa5f10b--product-cover-mobile": [
     900,
     900
@@ -99,6 +99,10 @@
     1440,
     1664
   ],
+  "/uploads/responsive/designer-bliss-mobile-5331c268f0304ac2--collection-card": [
+    768,
+    936
+  ],
   "/uploads/responsive/designer-bliss-mobile-5331c268f0304ac2--product-cover-mobile": [
     900,
     936
@@ -106,10 +110,6 @@
   "/uploads/responsive/designer-davos-desktop-f58c00d99a591926--product-cover-desktop": [
     1440,
     1824
-  ],
-  "/uploads/responsive/designer-davos-gallery-01-3e38c0d19593ea62--collection-card": [
-    768,
-    1260
   ],
   "/uploads/responsive/designer-davos-gallery-01-3e38c0d19593ea62--product-slider-wide": [
     768,
@@ -130,10 +130,6 @@
   "/uploads/responsive/designer-davos-mix-desktop-00e491f0c35a19fd--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-01-b0b199c7f7c60a8b--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-davos-mix-gallery-01-b0b199c7f7c60a8b--product-fullscreen": [
     1024,
@@ -175,9 +171,17 @@
     768,
     1152
   ],
+  "/uploads/responsive/designer-davos-mix-mobile-84d730ff6477e386--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-davos-mix-mobile-84d730ff6477e386--product-cover-mobile": [
     900,
     900
+  ],
+  "/uploads/responsive/designer-davos-mobile-8f223ab55f3a6477--collection-card": [
+    768,
+    1026
   ],
   "/uploads/responsive/designer-davos-mobile-8f223ab55f3a6477--product-cover-mobile": [
     900,
@@ -186,10 +190,6 @@
   "/uploads/responsive/designer-discovery-desktop-93df0a9b082d75ba--product-cover-desktop": [
     1440,
     2240
-  ],
-  "/uploads/responsive/designer-discovery-gallery-01-65413b38c0367193--collection-card": [
-    768,
-    1260
   ],
   "/uploads/responsive/designer-discovery-gallery-01-65413b38c0367193--product-slider-wide": [
     768,
@@ -215,6 +215,10 @@
     768,
     1260
   ],
+  "/uploads/responsive/designer-discovery-mobile-5c5859b576eb8652--collection-card": [
+    768,
+    1260
+  ],
   "/uploads/responsive/designer-discovery-mobile-5c5859b576eb8652--product-cover-mobile": [
     900,
     1260
@@ -222,10 +226,6 @@
   "/uploads/responsive/designer-dynamic-desktop-6232faa890d5a852--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-dynamic-gallery-01-f1a8b7e620969cd6--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-dynamic-gallery-01-f1a8b7e620969cd6--product-fullscreen": [
     1024,
@@ -239,6 +239,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-dynamic-mobile-857005fd6a20c5b5--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-dynamic-mobile-857005fd6a20c5b5--product-cover-mobile": [
     900,
     900
@@ -246,10 +250,6 @@
   "/uploads/responsive/designer-elio-desktop-cd40df6de0b439f9--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-elio-gallery-01-079550466af0a135--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-elio-gallery-01-079550466af0a135--product-fullscreen": [
     1024,
@@ -263,6 +263,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-elio-mobile-22bdc7b2482cc74d--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-elio-mobile-22bdc7b2482cc74d--product-cover-mobile": [
     900,
     900
@@ -270,10 +274,6 @@
   "/uploads/responsive/designer-evolution-desktop-e5f2bfc62d455079--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-evolution-gallery-01-baa43a454a41320f--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-evolution-gallery-01-baa43a454a41320f--product-fullscreen": [
     1024,
@@ -311,6 +311,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-evolution-mobile-63af13e2e7d017cc--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-evolution-mobile-63af13e2e7d017cc--product-cover-mobile": [
     900,
     900
@@ -318,6 +322,10 @@
   "/uploads/responsive/designer-galaksi-desktop-e1d9e4a88175ccde--product-cover-desktop": [
     1440,
     2240
+  ],
+  "/uploads/responsive/designer-galaksi-mobile-5ee1cd148c13cbf3--collection-card": [
+    768,
+    1260
   ],
   "/uploads/responsive/designer-galaksi-mobile-5ee1cd148c13cbf3--product-cover-mobile": [
     900,
@@ -327,11 +335,11 @@
     1440,
     2240
   ],
-  "/uploads/responsive/designer-grand-gallery-01-adb87be786d2da6f--collection-card": [
+  "/uploads/responsive/designer-grand-gallery-01-adb87be786d2da6f--product-slider-wide": [
     768,
     1260
   ],
-  "/uploads/responsive/designer-grand-gallery-01-adb87be786d2da6f--product-slider-wide": [
+  "/uploads/responsive/designer-grand-mobile-04e95eda30c036d9--collection-card": [
     768,
     1260
   ],
@@ -342,10 +350,6 @@
   "/uploads/responsive/designer-gravity-desktop-ad83075579b081bd--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-gravity-gallery-01-10dde4f1986a15b0--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-gravity-gallery-01-10dde4f1986a15b0--product-fullscreen": [
     1024,
@@ -359,6 +363,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-gravity-mobile-087274b9fb2987d4--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-gravity-mobile-087274b9fb2987d4--product-cover-mobile": [
     900,
     900
@@ -367,6 +375,10 @@
     1440,
     1600
   ],
+  "/uploads/responsive/designer-hard-format-mobile-8a30455cd1abac83--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-hard-format-mobile-8a30455cd1abac83--product-cover-mobile": [
     900,
     900
@@ -374,10 +386,6 @@
   "/uploads/responsive/designer-imperio-desktop-43d4a3b486bb6722--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-imperio-gallery-01-1c60883d2a1581e1--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-imperio-gallery-01-1c60883d2a1581e1--product-fullscreen": [
     1024,
@@ -415,6 +423,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-imperio-mobile-8c055dfcf8d9b97f--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-imperio-mobile-8c055dfcf8d9b97f--product-cover-mobile": [
     900,
     900
@@ -422,10 +434,6 @@
   "/uploads/responsive/designer-imprint-desktop-126f2475dc9663ac--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-imprint-gallery-01-afa9da9010b7f143--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-imprint-gallery-01-afa9da9010b7f143--product-fullscreen": [
     1024,
@@ -439,6 +447,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-imprint-mobile-7d9a3c5e4d56f366--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-imprint-mobile-7d9a3c5e4d56f366--product-cover-mobile": [
     900,
     900
@@ -447,11 +459,11 @@
     1440,
     2240
   ],
-  "/uploads/responsive/designer-lider-gallery-01-ca19879cb06c5413--collection-card": [
+  "/uploads/responsive/designer-lider-gallery-01-ca19879cb06c5413--product-slider-wide": [
     768,
     1260
   ],
-  "/uploads/responsive/designer-lider-gallery-01-ca19879cb06c5413--product-slider-wide": [
+  "/uploads/responsive/designer-lider-mobile-cf9d675005b523e2--collection-card": [
     768,
     1260
   ],
@@ -462,10 +474,6 @@
   "/uploads/responsive/designer-luxor-desktop-c13b46300f380041--product-cover-desktop": [
     1440,
     1519
-  ],
-  "/uploads/responsive/designer-luxor-gallery-01-7fc5d3e265411205--collection-card": [
-    768,
-    1260
   ],
   "/uploads/responsive/designer-luxor-gallery-01-7fc5d3e265411205--product-slider-wide": [
     768,
@@ -479,6 +487,10 @@
     768,
     981
   ],
+  "/uploads/responsive/designer-luxor-mobile-5f8d47939b9addc1--collection-card": [
+    768,
+    855
+  ],
   "/uploads/responsive/designer-luxor-mobile-5f8d47939b9addc1--product-cover-mobile": [
     855,
     855
@@ -487,6 +499,10 @@
     1440,
     2240
   ],
+  "/uploads/responsive/designer-magic-mobile-368352789b2f04ec--collection-card": [
+    768,
+    1260
+  ],
   "/uploads/responsive/designer-magic-mobile-368352789b2f04ec--product-cover-mobile": [
     900,
     1260
@@ -494,10 +510,6 @@
   "/uploads/responsive/designer-optima-desktop-52b6b3ee2dc2e852--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-optima-gallery-01-4c23af6768624495--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-optima-gallery-01-4c23af6768624495--product-fullscreen": [
     1024,
@@ -511,6 +523,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-optima-mobile-3b67e3b26a625b89--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-optima-mobile-3b67e3b26a625b89--product-cover-mobile": [
     900,
     900
@@ -518,6 +534,10 @@
   "/uploads/responsive/designer-orient-desktop-f5f7fb3328132420--product-cover-desktop": [
     1440,
     1600
+  ],
+  "/uploads/responsive/designer-orient-mobile-32ac4715180a486b--collection-card": [
+    768,
+    900
   ],
   "/uploads/responsive/designer-orient-mobile-32ac4715180a486b--product-cover-mobile": [
     900,
@@ -527,6 +547,10 @@
     1440,
     1664
   ],
+  "/uploads/responsive/designer-orient-plus-mobile-642e233d30769b06--collection-card": [
+    768,
+    936
+  ],
   "/uploads/responsive/designer-orient-plus-mobile-642e233d30769b06--product-cover-mobile": [
     900,
     936
@@ -534,10 +558,6 @@
   "/uploads/responsive/designer-ortofoam-plus-desktop-7df4523effa2665b--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-gallery-01-133de9ef53450fa6--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-ortofoam-plus-gallery-01-133de9ef53450fa6--product-fullscreen": [
     1024,
@@ -551,6 +571,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-ortofoam-plus-mobile-e64b9c3037d5e485--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-ortofoam-plus-mobile-e64b9c3037d5e485--product-cover-mobile": [
     900,
     900
@@ -558,10 +582,6 @@
   "/uploads/responsive/designer-ortofoam-standard-desktop-e8982312fc6a2608--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-gallery-01-be7a3154519436fb--collection-card": [
-    768,
-    936
   ],
   "/uploads/responsive/designer-ortofoam-standard-gallery-01-be7a3154519436fb--product-fullscreen": [
     1024,
@@ -575,6 +595,10 @@
     768,
     936
   ],
+  "/uploads/responsive/designer-ortofoam-standard-mobile-335e35b6f86f8031--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-ortofoam-standard-mobile-335e35b6f86f8031--product-cover-mobile": [
     900,
     900
@@ -582,6 +606,10 @@
   "/uploads/responsive/designer-premier-lux-desktop-9420bfe3916117a5--product-cover-desktop": [
     1440,
     1600
+  ],
+  "/uploads/responsive/designer-premier-lux-mobile-d5ef90324bd9abb1--collection-card": [
+    768,
+    900
   ],
   "/uploads/responsive/designer-premier-lux-mobile-d5ef90324bd9abb1--product-cover-mobile": [
     900,
@@ -1947,10 +1975,6 @@
     1440,
     1600
   ],
-  "/uploads/responsive/designer-relax-plus-gallery-01-cbb8e609fafdb7d5--collection-card": [
-    768,
-    900
-  ],
   "/uploads/responsive/designer-relax-plus-gallery-01-cbb8e609fafdb7d5--product-fullscreen": [
     1024,
     1600
@@ -1963,6 +1987,10 @@
     768,
     900
   ],
+  "/uploads/responsive/designer-relax-plus-mobile-245d59f7452d0b93--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-relax-plus-mobile-245d59f7452d0b93--product-cover-mobile": [
     900,
     900
@@ -1971,6 +1999,10 @@
     1440,
     1600
   ],
+  "/uploads/responsive/designer-sky-foam-mobile-6e7d0940d5f11e14--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-sky-foam-mobile-6e7d0940d5f11e14--product-cover-mobile": [
     900,
     900
@@ -1978,10 +2010,6 @@
   "/uploads/responsive/designer-supreme-grey-soft-desktop-3792ee5faf3837d9--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab--product-fullscreen": [
     1024,
@@ -2007,6 +2035,10 @@
     768,
     909
   ],
+  "/uploads/responsive/designer-supreme-grey-soft-mobile-72356eb3be143b1a--collection-card": [
+    768,
+    900
+  ],
   "/uploads/responsive/designer-supreme-grey-soft-mobile-72356eb3be143b1a--product-cover-mobile": [
     900,
     900
@@ -2014,10 +2046,6 @@
   "/uploads/responsive/designer-twin-desktop-43889af1ccd7f006--product-cover-desktop": [
     1440,
     1600
-  ],
-  "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--collection-card": [
-    768,
-    900
   ],
   "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--product-fullscreen": [
     1024,
@@ -2028,6 +2056,10 @@
     900
   ],
   "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/designer-twin-mobile-2e114ed44cf3958f--collection-card": [
     768,
     900
   ],

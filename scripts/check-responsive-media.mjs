@@ -63,7 +63,7 @@ const downloadSnapshot = JSON.parse(await fs.readFile(path.resolve('public/downl
 for (const slide of downloadSnapshot.slides || []) await expectUploadVariants(slide, 'download-catalog')
 const productsSnapshot = JSON.parse(await fs.readFile(path.resolve('public/catalog-products.snapshot.json'), 'utf8'))
 for (const product of productsSnapshot.items || []) {
-  const firstImage = product.gallery?.find((media) => media.type === 'image')
+  const firstImage = [product.pageCoverMobile, product.pageCoverDesktop, ...(product.gallery || [])].find((media) => media?.type === 'image' && media.src)
   await expectUploadVariants(firstImage || { type: 'image', src: product.imageUrl }, 'collection-card')
   for (const media of [product.pageCoverDesktop, product.collectionPageCoverDesktop]) await expectUploadVariants(media, 'product-cover-desktop')
   for (const media of [product.pageCoverMobile, product.collectionPageCoverMobile]) await expectUploadVariants(media, 'product-cover-mobile')

@@ -245,6 +245,7 @@ module.exports = {
       imageAlt,
       pageCoverDesktop: itemFromLegacyMedia(row.page_cover_desktop, '', `${row.name || 'Товар'} — обложка`),
       pageCoverMobile: itemFromLegacyMedia(row.page_cover_mobile, '', `${row.name || 'Товар'} — мобильная обложка`),
+      pageCoverMuted: row.page_cover_muted === true,
       pageCoverLocation: row.page_cover_location ? {
         coverTitle: String(row.page_cover_location.cover_title || '').trim(),
         locationStatus: row.page_cover_location.location_status || null,

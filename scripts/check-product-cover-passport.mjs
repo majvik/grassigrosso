@@ -10,8 +10,11 @@ const feed = JSON.parse(await fs.readFile('public/catalog-products.snapshot.json
 const bySlug = Object.fromEntries(feed.items.map(p => [p.slug, p]))
 const loc = {coverTitle:'Balance',place:'Валенсия, Испания *',coordinates:'39,4699° N  ·  0,3763° W',dateTime:'15.09.2026  ·  09:20 CEST  ·  UTC+2',sunPosition:'Азимут 100,9°  ·  Высота 18,1°',locationStatus:'study'}
 bySlug.balance.pageCoverLocation = loc
+bySlug.balance.pageCoverMuted = true
+bySlug['balance-comfort'].pageCoverMuted = false
 bySlug['balance-comfort'].pageCoverLocation = {...loc, coverTitle:'Balance Comfort',place:'Другое место',locationStatus:'passport'}
 bySlug.aspect.pageCoverLocation = {place:'  ',coordinates:'',dateTime:null}
+bySlug.aspect.gallery=[];bySlug.aspect.pageMaterials=[];bySlug.aspect.pageCharacteristicsMedia=[]
 bySlug.balance.pageCharacteristicsMedia = ['a','b','c'].map(alt=>({...bySlug.balance.gallery[0], src:bySlug.balance.gallery[0].src+'?frame='+alt, fallbackSrc:bySlug.balance.gallery[0].src+'?frame='+alt,alt}))
 bySlug.balance.pageCharacteristicsViewerEnabled = true
 const temporaryCache = await fs.mkdtemp(path.join(os.tmpdir(),'grass-cover-vite-'))
@@ -41,8 +44,25 @@ try {
         const hero=document.querySelector('[data-product-cover-image]'), title=hero.querySelector('[data-product-cover-title]'), pin=hero.querySelector('[data-product-cover-location]'), text=title?.querySelector('text')
         function rect(el){const b=el?.getBoundingClientRect();return b?[b.left,b.top,b.right,b.bottom]:null}
         const cards=[...document.querySelectorAll('[data-product-characteristics-gallery-trigger]')]
-        return {name:text?.textContent,pin:pin?.textContent?.trim(),reason:pin?.getAttribute('title'), shade:getComputedStyle(hero,'::after').backgroundColor, ink:getComputedStyle(title).color,hero:rect(hero),t:rect(text),g:rect(pin),visuals:[...document.querySelectorAll('[data-product-info-band] figure img, [data-product-info-band] button[data-product-characteristics-gallery-trigger]')].length,cols:getComputedStyle(document.querySelector('[data-product-info-band]')).gridTemplateColumns.split(' ').length,tiles:cards.map(rect),alts:cards.map(el=>el.querySelector('img')?.alt)}
+        const blur=hero.querySelector('[data-product-cover-blur]'),photo=hero.querySelector('[data-product-cover-media]'); const bstyle=blur&&getComputedStyle(blur)
+        const effect={present:!!blur,photoFilter:getComputedStyle(photo).filter,veilFilter:bstyle?.backdropFilter,mask:bstyle?.maskImage,background:bstyle?.backgroundColor,animation:bstyle?.animationName,pointer:bstyle?.pointerEvents,titleFilter:getComputedStyle(title).filter,otherEffects:document.querySelectorAll('[data-product-cover-blur]').length}
+
+        return {effect,name:text?.textContent,pin:pin?.textContent?.trim(),reason:pin?.getAttribute('title'), shade:getComputedStyle(hero,'::after').backgroundColor, ink:getComputedStyle(title).color,hero:rect(hero),t:rect(text),g:rect(pin),visuals:[...document.querySelectorAll('[data-product-info-band] figure img, [data-product-info-band] button[data-product-characteristics-gallery-trigger]')].length,cols:getComputedStyle(document.querySelector('[data-product-info-band]')).gridTemplateColumns.split(' ').length,tiles:cards.map(rect),alts:cards.map(el=>el.querySelector('img')?.alt)}
       })()`)
+      if (slug==='balance') {
+        assert(d.effect.present,'CMS switch true must render a blur veil')
+        assert.equal(d.effect.photoFilter,'none','uncovered section of the image must stay sharp')
+        assert(d.effect.veilFilter.includes('blur('),'actual varying blur missing')
+        assert(d.effect.mask.includes('cover-blur-wave.svg'),'no feathered wave alpha mask')
+        assert.equal(d.effect.background,'rgba(0, 0, 0, 0)','no colour overlay')
+        assert.notEqual(d.effect.animation,'none','blur sweep not animated')
+        assert.equal(d.effect.pointer,'none','overlay must not block controls')
+        assert(!d.effect.titleFilter.includes('blur('),'title must be sharp')
+        assert.equal(d.effect.otherEffects,1,'effect only in hero')
+      } else {
+        assert.equal(d.effect.present,false,'false or missing switch must not blur')
+        assert(!d.effect.photoFilter.includes('blur('),'unselected image must remain sharp')
+      }
       assert.equal(d.name,expectedTitle,`${slug}@${width}: model name on SVG cover`)
       const [x,y,r,b]=d.t,[l,top,right,bottom]=d.hero
       assert(x>=l-1 && y>=top && r<=right+1 && b<=bottom+1 && r>x+10,`${slug}@${width} title cropped`)
@@ -62,5 +82,9 @@ try {
       assert(await cdp.evaluate("!!document.querySelector('[data-product-fullscreen-gallery][role=dialog]')"),'viewer does not open')
     }
   }
+  await cdp.send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]})
+  await cdp.send('Page.navigate',{url:`${origin}/catalog?product=balance`})
+  for(let i=0;i<200;i++){if(await cdp.evaluate("!!document.querySelector('[data-product-cover-blur]')").catch(()=>false))break;await delay(60)}
+  assert.equal(await cdp.evaluate("getComputedStyle(document.querySelector('[data-product-cover-blur]')).animationName"),'none','reduced motion is static blur')
   console.log('Product cover passport OK: 3 distinct products × 5 widths, 4 lines, fallback, no overlaps, 3-photo grid/reader.')
 } finally { if(session)cleanupChromeSession(session);await server.close();await fs.rm(temporaryCache,{recursive:true,force:true}) }

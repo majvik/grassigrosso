@@ -6,6 +6,7 @@ const path = require('path');
 const PRODUCT_PAGE_EDIT_ORDER = [
   'page_cover_desktop',
   'page_cover_mobile',
+  'page_cover_muted',
   'page_cover_location',
   'gallery',
   'name',
@@ -27,6 +28,7 @@ const PRODUCT_PAGE_EDIT_ORDER = [
 
 const PRODUCT_PAGE_EDIT_ROWS = [
   [{ name: 'page_cover_desktop', size: 6 }, { name: 'page_cover_mobile', size: 6 }],
+  [{ name: 'page_cover_muted', size: 12 }],
   [{ name: 'page_cover_location', size: 12 }],
   [{ name: 'gallery', size: 12 }],
   [{ name: 'name', size: 6 }, { name: 'collection', size: 6 }],

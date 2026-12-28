@@ -316,6 +316,8 @@ try {
       return page?.querySelector('.catalogue-new-shared-product-title')?.textContent?.trim() === ${JSON.stringify(title)}
         && band?.querySelector('h3')?.textContent.trim() === 'Характеристики'
         && !band.querySelector('picture[data-media-slot="product-characteristics"], [data-product-characteristics-gallery-trigger]')
+        && band.querySelector('figure[data-media-source="fallback"] img')
+        && band.querySelectorAll('figure[data-media-source="fallback"] img').length <= 4
     })()`)
   }
 

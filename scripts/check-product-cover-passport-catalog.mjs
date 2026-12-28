@@ -19,6 +19,13 @@ const firstBySlug = new Map(items.map(item => {
 }))
 assert.equal(records.size,29)
 assert.equal(items.length,32)
+function expectedCharacteristics(item){
+  const authored=(item.pageCharacteristicsMedia||[]).filter(m=>m.src||m.fallbackSrc)
+  if(authored.length)return {source:'authored',media:authored}
+  const paths=new Set(), media=[], gallery=(item.gallery||[]).filter(m=>m.type==='image'&&(m.src||m.fallbackSrc)), materials=(item.pageMaterials||[]).map(x=>x.image).filter(m=>m?.type==='image'&&(m.src||m.fallbackSrc))
+  for(let i=0;i<Math.max(gallery.length,materials.length)&&media.length<4;i++){for(const m of [gallery[i],materials[i]]){if(!m||media.length===4)continue;const key=new URL(m.fallbackSrc||m.src,origin).pathname;if(!paths.has(key)){paths.add(key);media.push(m)}}}
+  return {source:'fallback',media}
+}
 let reviewed=0
 const sessions=[]
 try {
@@ -49,15 +56,19 @@ try {
         const band=document.querySelector('[data-product-info-band]'); const grid=band.querySelector('figure[data-media-count]'); const images=band.querySelectorAll('figure img').length
         const related=[...document.querySelectorAll('[data-related-collection] article')].map(card => {
           const a=card.querySelector('a[href*="?product="]'),img=a?.querySelector('img')
-          return {slug:new URL(a.href).searchParams.get('product'),original:img?.dataset.originalSrc?new URL(img.dataset.originalSrc,location.href).pathname:'',images:a.querySelectorAll('img').length,fit:img&&getComputedStyle(img).objectFit,slider:!!card.querySelector('[data-catalog-gallery-dot],[data-catalog-gallery-slide],video')}
+          return {slug:new URL(a.href).searchParams.get('product'),original:img?.dataset.originalSrc?new URL(img.dataset.originalSrc,location.href).pathname:'',images:a.querySelectorAll('img').length,slot:a.querySelector('picture')?.dataset.mediaSlot,sizes:img?.getAttribute('sizes'),fit:img&&getComputedStyle(img).objectFit,slider:!!card.querySelector('[data-catalog-gallery-dot],[data-catalog-gallery-slide],video')}
         })
-        return {related,images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
+        return {characteristicsSource:grid?.dataset.mediaSource,characteristicsUrls:[...band.querySelectorAll('figure img')].map(img=>new URL(img.dataset.originalSrc,location.href).pathname),blur:!!hero.querySelector('[data-product-cover-blur]'),blurOutsideHero:document.querySelectorAll('[data-product-cover-blur]').length,related,images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
       })()`)
       const label=product.slug+'@'+width
       assert.equal(d.title,title,label+' name')
-      for(const card of d.related){assert.equal(card.original,firstBySlug.get(card.slug),label+' related '+card.slug+' first catalogue frame');assert.equal(card.images,1,label+' related image count');assert.equal(card.fit,'cover',label+' related coverage');assert.equal(card.slider,false,label+' related slider') }
-      const expected=product.pageCharacteristicsMedia?.length||0
-      assert.equal(d.images,expected,label+' cutaways')
+      assert.equal(d.blur,product.pageCoverMuted===true,label+' CMS blur flag')
+      assert.equal(d.blurOutsideHero,d.blur?1:0,label+' hero-only effect')
+      for(const card of d.related){assert.equal(card.original,firstBySlug.get(card.slug),label+' related '+card.slug+' first catalogue frame');assert.equal(card.images,1,label+' related image count');assert.equal(card.fit,'cover',label+' related coverage');assert.equal(card.slot,'collection-card',label+' related high-resolution slot');assert.ok(card.sizes,label+' related responsive width descriptors');assert.equal(card.slider,false,label+' related slider') }
+      const selection=expectedCharacteristics(product),expected=selection.media.length
+      assert.equal(d.images,expected,label+' characteristics photographs')
+      if(expected){assert.equal(d.characteristicsSource,selection.source,label+' source type');assert.deepEqual(d.characteristicsUrls,selection.media.map(m=>new URL(m.fallbackSrc||m.src,origin).pathname),label+' exact own photographs')}
+      if(selection.source==='fallback')assert(expected<=4,label+' fallback limit')
       assert.equal(d.grid,expected>0,label+' empty figure')
       if(!expected){assert.equal(d.buttons,0,label+' fake viewer');assert.equal(d.columns,1,label+' empty column')}
       assert.equal(d.hasOrphan,false,label+' empty map indicator')

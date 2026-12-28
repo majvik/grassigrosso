@@ -255,6 +255,7 @@ function slimCatalogProductsForListing(items) {
       pageCoverDesktop,
       pageCoverMobile,
       pageCoverLocation,
+      pageCoverMuted,
       pageDescription,
       pageCharacteristicsMedia,
       pageCharacteristicsViewerEnabled,

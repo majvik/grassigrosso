@@ -163,7 +163,7 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '', job
       for (const media of mediaItems) if (media?.type === 'image') addSource(media.fallbackSrc || media.src, [slot])
     }
     if (item.imageUrl && !item.gallery?.length) addSource(item.imageUrl, ['catalog-card'])
-    const collectionCard = item.gallery?.find((media) => media.type === 'image')
+    const collectionCard = [item.pageCoverMobile, item.pageCoverDesktop, ...(item.gallery || [])].find((media) => media?.type === 'image' && media.src)
     addSource(collectionCard?.fallbackSrc || collectionCard?.src || item.imageUrl, ['collection-card'])
 
     for (const media of item.gallery || []) {

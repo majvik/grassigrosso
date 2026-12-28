@@ -30,6 +30,7 @@ if ('detail_gallery' in attributes) failures.push('duplicate detail_gallery must
 if (attributes.sort_order?.displayName !== 'Позиция в каталоге') failures.push('sort_order admin label must be "Позиция в каталоге"')
 expectAttribute('page_cover_desktop', { type: 'media', multiple: false })
 expectAttribute('page_cover_mobile', { type: 'media', multiple: false })
+expectAttribute('page_cover_muted', { type: 'boolean', default: false, displayName: 'Приглушить обложку' })
 expectAttribute('page_description', { type: 'text' })
 expectAttribute('page_characteristics_media', { type: 'media', multiple: true })
 expectAttribute('page_characteristics_viewer_enabled', {
@@ -68,6 +69,7 @@ if (!adminSync.includes("const PRODUCT_HIDDEN_FIELDS = new Set(['image_url'])"))
 const orderedPageFields = [
   'page_cover_desktop',
   'page_cover_mobile',
+  'page_cover_muted',
   'page_cover_location',
   'gallery',
   'name',

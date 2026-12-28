@@ -10,6 +10,7 @@ package.json
 public/catalog-products-listing.snapshot.json
 public/catalog-products.snapshot.json
 public/catalog-snapshot.manifest.json
+public/product-page-prototype/cover-blur-wave.svg
 scripts/audit-passport-release.py
 scripts/build-passport-content.py
 scripts/check-catalog-api.mjs
@@ -23,7 +24,9 @@ scripts/check-catalog-ui.mjs
 scripts/check-passport-pages.py
 scripts/check-product-cover-passport-catalog.mjs
 scripts/check-product-cover-passport.mjs
+scripts/check-product-page-cms-schema.mjs
 scripts/check-product-page-prototype.mjs
+scripts/check-responsive-media.mjs
 scripts/fixtures/catalog-designer-media.json
 scripts/fixtures/catalog-designer-selection.json
 scripts/fixtures/catalog-passport-assets.json
@@ -47,6 +50,9 @@ src/media/catalog-variant-widths.json
 strapi-catalog/database/seed/data.db
 strapi-catalog/database/seed/seed-manifest.json
 strapi-catalog/src/api/catalog/controllers/catalog-feed.js
+strapi-catalog/src/api/catalog/utils/sync-pages-cms-admin-labels.js
+strapi-catalog/src/api/product/content-types/product/schema.json
 strapi-catalog/src/components/catalog/product-cover-location.json
 strapi-catalog/src/index.js
 strapi-catalog/types/generated/components.d.ts
+strapi-catalog/types/generated/contentTypes.d.ts

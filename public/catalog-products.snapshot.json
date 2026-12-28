@@ -109,6 +109,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Orient",
         "locationStatus": "study",
@@ -367,6 +368,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Orient Plus",
         "locationStatus": "study",
@@ -611,6 +613,7 @@
       "imageAlt": "Аспект — коллекция Classic",
       "pageCoverDesktop": null,
       "pageCoverMobile": null,
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "",
         "locationStatus": null,
@@ -719,6 +722,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Orto Foam 16",
         "locationStatus": "study",
@@ -882,6 +886,7 @@
           }
         ]
       },
+      "pageCoverMuted": true,
       "pageCoverLocation": {
         "coverTitle": "Orto Foam 20",
         "locationStatus": "study",
@@ -1057,6 +1062,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Hard Format",
         "locationStatus": "study",
@@ -1303,6 +1309,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Sky Foam",
         "locationStatus": "study",
@@ -1601,6 +1608,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Evolution",
         "locationStatus": "passport",
@@ -1908,6 +1916,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Grand",
         "locationStatus": "passport",
@@ -2225,6 +2234,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Imperio",
         "locationStatus": "passport",
@@ -2592,6 +2602,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Luxor",
         "locationStatus": "passport",
@@ -2915,6 +2926,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Galaxi",
         "locationStatus": "study",
@@ -3301,6 +3313,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Discovery",
         "locationStatus": "study",
@@ -3667,6 +3680,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Davos",
         "locationStatus": "passport",
@@ -4015,6 +4029,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Davos Mix",
         "locationStatus": "passport",
@@ -4342,6 +4357,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Elio",
         "locationStatus": "passport",
@@ -4650,6 +4666,7 @@
       "imageAlt": "Премьер — коллекция Relax",
       "pageCoverDesktop": null,
       "pageCoverMobile": null,
+      "pageCoverMuted": false,
       "pageCoverLocation": null,
       "pageDescription": "Обе стороны матраса имеют одинаковую жёсткость. Пена Flexi смягчает поверхность, кокосовая койра под ней добавляет упругости, а в центре — блок из 1000 пружин на спальное место. Пена Flexi также входит в объёмную стёжку трикотажного чехла, поэтому мягкость ощущается уже при первом касании.",
       "pageCharacteristicsMedia": [],
@@ -4763,6 +4780,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Premier Lux",
         "locationStatus": "passport",
@@ -5089,6 +5107,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Imprint",
         "locationStatus": "passport",
@@ -5425,6 +5444,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Relax Plus",
         "locationStatus": "passport",
@@ -5738,6 +5758,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Twin",
         "locationStatus": "passport",
@@ -6005,6 +6026,7 @@
       "imageAlt": "Релакс — коллекция Trend",
       "pageCoverDesktop": null,
       "pageCoverMobile": null,
+      "pageCoverMuted": false,
       "pageCoverLocation": null,
       "pageDescription": "Пена Flexi лежит с обеих сторон пружинного блока. На одной стороне под пеной добавлен сантиметр кокосовой койры, поэтому она ощущается плотнее — 6 из 10. Вторая сторона мягче — 4 из 10. Трикотажный чехол с объёмной стёжкой дополнен боковиной из рогожки.",
       "pageCharacteristicsMedia": [],
@@ -6155,6 +6177,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Advance",
         "locationStatus": "passport",
@@ -6468,6 +6491,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Optima",
         "locationStatus": "passport",
@@ -6778,6 +6802,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Dynamic",
         "locationStatus": "passport",
@@ -7072,6 +7097,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Leader",
         "locationStatus": "passport",
@@ -7380,6 +7406,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Gravity",
         "locationStatus": "passport",
@@ -7674,6 +7701,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Magic",
         "locationStatus": "passport",
@@ -7993,6 +8021,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Supreme",
         "locationStatus": "passport",
@@ -8279,6 +8308,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Balance Comfort",
         "locationStatus": "study",
@@ -8511,6 +8541,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Bliss",
         "locationStatus": "study",
@@ -8738,6 +8769,7 @@
           }
         ]
       },
+      "pageCoverMuted": false,
       "pageCoverLocation": {
         "coverTitle": "Balance",
         "locationStatus": "study",

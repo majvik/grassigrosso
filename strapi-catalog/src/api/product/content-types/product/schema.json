@@ -205,6 +205,12 @@
         "files"
       ]
     },
+    "page_cover_muted": {
+      "displayName": "Приглушить обложку",
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
     "page_cover_location": {
       "displayName": "Подпись места съёмки на обложке",
       "type": "component",

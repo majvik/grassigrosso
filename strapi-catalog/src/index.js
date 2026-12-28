@@ -233,6 +233,10 @@ module.exports = {
 
     const productRepo = strapi.db.query('api::product.product');
     await productRepo.updateMany({
+      where: { page_cover_muted: { $null: true } },
+      data: { page_cover_muted: false },
+    });
+    await productRepo.updateMany({
       where: { page_characteristics_viewer_enabled: { $null: true } },
       data: { page_characteristics_viewer_enabled: false },
     });

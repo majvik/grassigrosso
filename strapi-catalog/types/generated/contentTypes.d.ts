@@ -1401,6 +1401,9 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       false
     >;
     page_cover_mobile: Schema.Attribute.Media<'images' | 'files'>;
+    page_cover_muted: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<false>;
     page_description: Schema.Attribute.Text;
     page_materials: Schema.Attribute.Component<
       'catalog.product-material-slide',
