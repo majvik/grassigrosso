@@ -25,7 +25,7 @@ function removeDbSidecars(dbPath) {
  */
 async function createSqliteBackup(dbPath, backupDir, label = 'pages-cms-seed') {
   if (!fs.existsSync(dbPath)) throw new Error(`Missing DB: ${dbPath}`);
-  fs.mkdirSync(backupDir, { recursive: true });
+  fs.mkdirSync(backupDir, { recursive: true, mode: 0o700 });
   const stamp = new Date().toISOString().replace(/[:.]/g, '-');
   const backupPath = path.join(backupDir, `data.db.before-${label}.${stamp}`);
   const lastPath = path.join(backupDir, `data.db.last-before-${label}`);
@@ -45,7 +45,9 @@ async function createSqliteBackup(dbPath, backupDir, label = 'pages-cms-seed') {
   if (!fs.existsSync(backupPath)) {
     throw new Error(`SQLite backup did not create file: ${backupPath}`);
   }
+  fs.chmodSync(backupPath, 0o600);
   fs.copyFileSync(backupPath, lastPath);
+  fs.chmodSync(lastPath, 0o600);
   return { backupPath, lastPath };
 }
 

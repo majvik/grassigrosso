@@ -115,6 +115,11 @@
         "status": "study",
         "linesDigest": "9fd9324442f67377a52edf37c828cb508aa9d6a55b862e818d41f0a9835b0f89",
         "titleDigest": "6b3bc35a054f637e3d76ae2af266eda4385e851b0529828dccc93f4dcb8ebc44"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "a32158f17c3e82c26f99f925": {
@@ -228,6 +233,11 @@
         "status": "study",
         "linesDigest": "1c6474d23378664c56d868b2f4c731272aa4c5caed5e6a854a572cfca3e90276",
         "titleDigest": "18972085c9231ae8564c83c3db41e85082945c2678c71d037f6b2a0654878711"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "idwi3r5dfmnh7b8druhzvzgy": {
@@ -349,6 +359,11 @@
         "status": "study",
         "linesDigest": "6b1305a9b42d0b63b2d7196d27b552ca1ba635803f17cce20fa262dd7cdc7c43",
         "titleDigest": "8e1b9e2f1982290ba28ac4673664c5b403807498120c253fb8e21e0265d780a1"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "z8vbe3etuspz9hbev61r0muq": {
@@ -476,6 +491,11 @@
         "status": "study",
         "linesDigest": "90cc104e9ba0049bd6815e0486fefcb67150a3ac0a56aeb0c64149396cbdeea2",
         "titleDigest": "95cbef8448787108dd23a5fbfd252b760cd8ff136333aee7c628bd29bc7d7d78"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "7f610421c5c90d1f309cdefa": {
@@ -589,6 +609,11 @@
         "status": "study",
         "linesDigest": "e738a48d743db5722f19fcf8d5d8d5973ae4a3f9b790593ccd1654858c5f13bc",
         "titleDigest": "bb6bbc07f12cdd5ba67e42526436e88ea9d58fe397c9750719a5253e83637321"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "nr6dz83tzwo7seolygjacfap": {
@@ -723,6 +748,11 @@
         "status": "passport",
         "linesDigest": "01c98a451f395c874dbd1262723bb845cc3e00cdd19c15e2cc157217ce0eb94a",
         "titleDigest": "1716d7296c5883652acd7f2113d335094ee274b92a8f5b0a59e093140ca1f8a9"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "eccdrbwq43uwlx384oidf2bl": {
@@ -781,6 +811,11 @@
         "status": "study",
         "linesDigest": "99e786ed7f3c5cf0cf92fea9d2c17ab03281a78f2648ac071cb73659aa58cc3a",
         "titleDigest": "ea7e7f18294e2af4a640556aa30b4edd2d381ed616ab3a25b3524d6e49f0c81a"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "fni720x5u2s9393dwc2p6ok6": {
@@ -843,6 +878,11 @@
         "status": "study",
         "linesDigest": "3ce92400bf09c318f89d88b0a229efdd8760ade126bd25c0edd8fa886b3b71d5",
         "titleDigest": "f110e1754d95c66c3c438d0983ddc8fc8631a3deb0501f7788933939090ab7bf"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "gwp2ztuz21c0dmush31jkvjl": {
@@ -955,6 +995,11 @@
         "status": "study",
         "linesDigest": "238e0a2d8024c6324698cced109ef30dbd0db7ceed9709d61bdf9df68d7acd7b",
         "titleDigest": "15fbef5f7182709718e32f3fd17b345ecca93cf313c4ad99eef066f0e68097e1"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "pgq7dru1vxa1og4tiejb08nj": {
@@ -1071,6 +1116,11 @@
         "status": "study",
         "linesDigest": "85161c509977a00a1b0b04dcd7c271557bac53b3e37c602445ac04a70af4c07d",
         "titleDigest": "82db62f3de269c7beb45b47e13a1c2acbe50aa3ba588eb82f187177495f673f5"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "n8bh382mzxw6n7trsk3xxzq8": {
@@ -1223,6 +1273,11 @@
         "status": "passport",
         "linesDigest": "9c39c6bda728f7d814db909664018d7e2ae161f5a703d7ae417fbc2cd67878bc",
         "titleDigest": "767500bdc0dac6ac0a35331b55cd13af95f221e0326677009fb39d9c095b02f9"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "fl7z85pbvsd17087xrirunn5": {
@@ -1366,6 +1421,11 @@
         "status": "study",
         "linesDigest": "6a8a04808017adeb843d34adf1afd5b92f0d46e5ea61b5cc0ebd04c43e516acb",
         "titleDigest": "3fcb4964a0c20d6814d0b23b98e0b07d0464520cb012d2e8d52ff37624fe383c"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "z1fhmenv18ji0s1dpsi8gvhd": {
@@ -1512,6 +1572,11 @@
         "status": "passport",
         "linesDigest": "fdf7c3834435ce23c24420ca5db89789839b32a7eac18da5e234f790afec3501",
         "titleDigest": "59c173784d6e0b0af84d33f1e6767029621ad74e491b4621aaa5091a9b6a6ebb"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "s3k70cbxrlg1knj6cn6jujcw": {
@@ -1680,6 +1745,11 @@
         "status": "passport",
         "linesDigest": "696a6fa0fc80b2fd983632587b9525f0ebcab725085302994129c68c3822a7e5",
         "titleDigest": "d39e9aab0fc33f35742921d2c0b14a39f0d0dace87fffb8521b32536d90daa57"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "z5ozppncye1hpojg8qf7hiva": {
@@ -1853,6 +1923,11 @@
         "status": "study",
         "linesDigest": "0ae5c88b8eb63580cecb9ca2f19119eb181d97ec07965e46157eb6a849e2800b",
         "titleDigest": "f12dac4ba59065a3ec69fcd4f85561568dab8c713fa5ce9dac8898dc14a16400"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "kbigzzreeegvtrfot8cztl50": {
@@ -2021,6 +2096,11 @@
         "status": "passport",
         "linesDigest": "c1afda55262f6a245fe42fd2ed4bb2354d114d61b553c52a08604308a66ae40e",
         "titleDigest": "9cbc47e4cce82d9faf4220f13c1c424f021967d30072757e3a7f92c6ee4dbc1f"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "crpfge1saaezmxwe32vwee2j": {
@@ -2171,6 +2251,11 @@
         "status": "passport",
         "linesDigest": "848366ca80957376e82b8fc613688b11b0b85de2279471286ccd7a1a681567d5",
         "titleDigest": "1d0610cdac8612daa50378ee63f748972f8c528be50600ce3107003c351462ea"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "kpw8k1rzc2q66hihdb3vmvv2": {
@@ -2323,6 +2408,11 @@
         "status": "passport",
         "linesDigest": "cf666343d6d2abf0c5efdc55e4df4a8a27219367e46e56179495e598c55ad7e1",
         "titleDigest": "5fd2d685c8c66ec805938c7a45a7dd92c93043409df94fb081238804354fe240"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "fqjpd0h6m714fu67uwio4l2t": {
@@ -2457,6 +2547,11 @@
         "status": "passport",
         "linesDigest": "477bb9b02960a6b2288941cba290964af2e31c0248c149be729326950162d40c",
         "titleDigest": "d517001a38e94829ac8f12fa7cf7a9d7aea5a1d440c181ae611209c1610e37c1"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "rtwp1rpzc5tgauevifa7tqt1": {
@@ -2594,6 +2689,11 @@
         "status": "passport",
         "linesDigest": "06fbb7613f61478f216894f5133aa54b509fa44f0418e7205da18371c980e447",
         "titleDigest": "38e7850ffeff127e9bc63ad05d9b319ee62a7aa8bb7ca92adbf2797e873e1ff2"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "i4tovqylpd1iun59mh0pkpzg": {
@@ -2746,6 +2846,11 @@
         "status": "passport",
         "linesDigest": "d916dc4a5810aedb7d33595fb4b25c6c10afb2e8a97fb62e84df5b07d1556248",
         "titleDigest": "af0eb2fd7c79230260cf5554c03f3007dffe070a6a7a53ada552a0f40e86c04a"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "c1kmuw2bg0maovtj4lt6u61k": {
@@ -2890,6 +2995,11 @@
         "status": "passport",
         "linesDigest": "3c779bc5207750d6f4dda7cb5a3056d925538862939c2ea8ec537c0252c54f02",
         "titleDigest": "d03030e7cb1936be5367e43c11a06e05bab86d084b19bf834473fb9e4ac7ffe2"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "oioyfeozac97w9rpqdsfy7o8": {
@@ -3021,6 +3131,11 @@
         "status": "passport",
         "linesDigest": "8b90dcb0cc4a1b323c092b4ff1feda480c950c11061a9cc826423cb58ca2f52d",
         "titleDigest": "b19ac8762e127316546afb54984e38c5abd9920e16975954fa3fb96abd2f845d"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "n8nm04li88sn5dvk1wkhpy68": {
@@ -3161,6 +3276,11 @@
         "status": "passport",
         "linesDigest": "17bdc2d9fa5cd3e83fb931dbdb13b49ba7995d9d3c430fd0872d56f1f7c90067",
         "titleDigest": "8189bd2ee3f00092eb49b349ce7342f2d46de88902d260b031080229feafe7a0"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "xgvlun41y84sh55pk53ov39h": {
@@ -3300,6 +3420,11 @@
         "status": "passport",
         "linesDigest": "35f0433856f6c11340d8e31f475ec578d2e795a49ec001850025636374b761ed",
         "titleDigest": "1dc460c1a2791a4c6fd26ce584f8ed90d5f607606544f3faa5319752a3ee9735"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "qrwmcwrbefwtg89amqcdzn73": {
@@ -3437,6 +3562,11 @@
         "status": "passport",
         "linesDigest": "2717c148eceb33a8171eeb43db8f5adae181678688664e07baf5a846e3d6a976",
         "titleDigest": "7f2d1ffaed126ac689270b115ad4b3d78a9c932a817bd730886caaf0b3650fa5"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "61395d8b537b1d3cf7b07bc0": {
@@ -3574,6 +3704,11 @@
         "status": "passport",
         "linesDigest": "d70f89af63554cf2dd0eb5a55e4cca0fbcc971c9a62654f7e2d86df2fa028e8a",
         "titleDigest": "099b59c23baab1907700576d922f620b3b637ccde51ad71ed83a3ee62eadf996"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "glqgd2uepshxn1u8ecxt953i": {
@@ -3711,6 +3846,11 @@
         "status": "passport",
         "linesDigest": "f2d32f5103dfdf013330b5ba0718b3d4bc3f70db46d3b2ff2410305853552e40",
         "titleDigest": "6cd7901ce01f6a7c83e6dc47ada622c3e1afb6f7bf9af59ee604386d610775f0"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     },
     "ivu2ryslozcd5nl54dm20t2b": {
@@ -3854,6 +3994,11 @@
         "status": "passport",
         "linesDigest": "2542b73ce0b13e2edb35a5f97149e6e2996bd85388128ba85e9ca6c05a163216",
         "titleDigest": "9398eedad2c24cfa10efb686ed58c9d3092018a987e765c93226f1559d1b97a1"
+      },
+      "publication": {
+        "blocked": false,
+        "publish": false,
+        "status": "NEEDS-QA"
       }
     }
   }

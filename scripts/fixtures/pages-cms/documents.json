@@ -20,7 +20,7 @@
       "request_aria_label": "Запросить декларацию",
       "kind": "certificate",
       "file": {
-        "url": "/documents/Deklaraciya.pdf"
+        "url": "/documents/Декларация.pdf"
       }
     },
     {
@@ -32,7 +32,7 @@
       "request_aria_label": "Запросить сертификат",
       "kind": "certificate",
       "file": {
-        "url": "/documents/Sertifikat.pdf"
+        "url": "/documents/СертификатСоответствия.pdf"
       }
     },
     {
@@ -44,7 +44,7 @@
       "request_aria_label": "Запросить свидетельство",
       "kind": "certificate",
       "file": {
-        "url": "/documents/Trademark.pdf"
+        "url": "/documents/СвидетельствоНаТоварныйЗнак.pdf"
       }
     }
   ],
@@ -74,7 +74,7 @@
       "request_aria_label": "Запросить презентацию компании",
       "kind": "company",
       "file": {
-        "url": "/documents/presentation.pdf"
+        "url": "/documents/Grassigrosso-company.pdf"
       }
     }
   ],

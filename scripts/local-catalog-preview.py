@@ -19,8 +19,11 @@ def serve():
     seed=ROOT/'strapi-catalog/database/seed/data.db';db=CACHE/'catalog.db';checksum=hashlib.sha256(seed.read_bytes()).hexdigest();mark=CACHE/'seed.sha256'
     if not db.exists() or not mark.exists() or checksum!=mark.read_text().strip():
         if db.exists():
-            backup=CACHE/f'catalog-before-seed-{time.time_ns()}.db'
+            backup_dir=pathlib.Path(os.environ.get('GRASSI_BACKUP_DIR',str(ROOT.parent/'grassigrosso-backups'))) / 'preview-backups'
+            backup_dir.mkdir(parents=True,exist_ok=True,mode=0o700)
+            backup=backup_dir/f'catalog-before-seed-{time.time_ns()}.db'
             with sqlite3.connect(db) as old,sqlite3.connect(backup) as out:old.backup(out)
+            backup.chmod(0o600)
         with sqlite3.connect(f'{seed.as_uri()}?mode=ro',uri=True) as src,sqlite3.connect(db) as dst:src.backup(dst)
         mark.write_text(checksum+'\n')
     env=dict(os.environ);env.update({k:'' for k in ['BOT_TOKEN','CHAT_ID','CHAT_IDS','SMTP_HOST','SMTP_USER','SMTP_PASS','MAIL_FROM','MAIL_TO','STRAPI_TOKEN']})

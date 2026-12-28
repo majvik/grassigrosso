@@ -32,7 +32,9 @@ const dbPath = process.env.DATABASE_FILENAME
         : path.join(strapiRoot, process.env.DATABASE_FILENAME),
     )
   : defaultDbPath
-const backupDir = path.join(strapiRoot, '.tmp/pages-cms-seed-backups')
+const backupDir = process.env.GRASSI_BACKUP_DIR
+  ? path.resolve(process.env.GRASSI_BACKUP_DIR, 'pages-cms-seed-backups')
+  : path.resolve(root, '..', 'grassigrosso-backups', 'pages-cms-seed-backups')
 const uploadsDir = path.join(strapiRoot, 'public/uploads')
 const fixturesDir = path.join(root, 'scripts/fixtures/pages-cms')
 const siteChromeFixturePath = path.join(fixturesDir, 'site-chrome.json')

@@ -9,11 +9,17 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
-const sourceDir = path.join(
-  root,
-  'client-documents/personal-data-policy/corrected/to update',
-)
-const outDir = path.join(root, 'src/pages/legal-defaults')
+// Client originals belong outside the checkout. Explicit paths let a reviewer
+// regenerate into a temporary directory instead of changing accepted defaults.
+const sourceDir = process.env.LEGAL_SOURCE_DIR
+  ? path.resolve(process.env.LEGAL_SOURCE_DIR)
+  : path.join(root, 'client-documents/personal-data-policy/corrected/to update')
+const outDir = process.env.LEGAL_OUTPUT_DIR
+  ? path.resolve(process.env.LEGAL_OUTPUT_DIR)
+  : path.join(root, 'src/pages/legal-defaults')
+if (!fs.existsSync(sourceDir)) {
+  throw new Error('Legal Markdown source missing. Set LEGAL_SOURCE_DIR to the approved private source folder.')
+}
 
 const MONTHS = {
   января: '01',

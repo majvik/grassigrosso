@@ -187,7 +187,7 @@ export const INDEX_PAGE_DEFAULTS: IndexPageContent = {
     request_label: 'Запросить',
     request_aria_label: 'Запросить презентацию компании',
     kind: 'company',
-    file: media('/documents/presentation.pdf'),
+    file: media('/documents/Grassigrosso-company.pdf'),
   },
   collections_title: 'Коллекции',
   collections_subtitle:
@@ -379,7 +379,7 @@ export const INDEX_PAGE_DEFAULTS: IndexPageContent = {
       request_label: 'ЗАПРОСИТЬ',
       request_aria_label: 'Запросить декларацию',
       kind: 'certificate',
-      file: media('/documents/Deklaraciya.pdf'),
+      file: media('/documents/Декларация.pdf'),
     },
   ],
 }

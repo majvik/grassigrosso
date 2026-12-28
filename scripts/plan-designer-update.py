@@ -72,7 +72,9 @@ def normalize(src, hashes):
         result[doc] = {"slug": slug, "cover": cover, "interiors": interiors, "gallery": gallery,
                        "cutaways": cutaways, "materials": materials,
                        "location": {"status": loc["status"], "linesDigest": digest(loc["lines"]),
-                                    "titleDigest": digest(row["model"])}}
+                                    "titleDigest": digest(row["model"])},
+                       "publication": {"blocked": bool(row["blocked"]), "publish": bool(row["publish"]),
+                                       "status": row["status"]}}
     if len(result) != len(by_key): raise ValueError("Designer rows and model count differ")
     return {"version":1,"models":result}
 
@@ -112,7 +114,7 @@ def compare(old, new):
         if unknown: pending.append({"slug":b["slug"],"sourcePaths":sorted(unknown)})
     return {"modelsBefore":len(by_old),"modelsAfter":len(by_new),"changedModels":len(changes),
             "changes":changes,"unverifiedModels":len(pending),"unverifiedMedia":pending,
-            "note":"Review only. Missing hashes do not mean unchanged; verify downloaded originals. Never overwrite client CSV text."}
+            "note":"Review only. Missing hashes do not mean unchanged; verify downloaded originals. Publication/blocked changes need human review. Never overwrite client CSV text."}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
