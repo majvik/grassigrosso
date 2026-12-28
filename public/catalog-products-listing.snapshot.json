@@ -155,9 +155,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/ortofoam_standard_50cf10ea6d.avif",
-          "alt": "Ортофоам Стандарт — коллекция Flexi",
-          "fallbackSrc": "/uploads/ortofoam_standard_50cf10ea6d.png"
+          "src": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
+          "alt": "Орто Фоам — общий план"
         }
       ]
     },
@@ -192,9 +191,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/ortofoam_plus_160ac099ba.avif",
-          "alt": "Ортофоам Плюс — коллекция Flexi",
-          "fallbackSrc": "/uploads/ortofoam_plus_160ac099ba.png"
+          "src": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
+          "alt": "Орто Фоам Плюс — общий план"
         }
       ]
     },
@@ -317,8 +315,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
-          "alt": "Эволюшен — верхние слои матраса"
+          "src": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
+          "alt": "Эволюшен — общий план"
         }
       ]
     },
@@ -356,8 +354,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
-          "alt": "Гранд — верхние слои матраса"
+          "src": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
+          "alt": "Гранд — средний план"
         }
       ]
     },
@@ -395,8 +393,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
-          "alt": "Империо — верхние слои матраса"
+          "src": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
+          "alt": "Империо — вид сбоку"
         }
       ],
       "features": [
@@ -437,8 +435,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
-          "alt": "Люксор — верхние слои матраса"
+          "src": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
+          "alt": "Люксор — средний план"
         }
       ],
       "features": [
@@ -520,8 +518,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
-          "alt": "Дискавери — верхние слои матраса"
+          "src": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
+          "alt": "Дискавери — общий план"
         }
       ],
       "features": [
@@ -560,8 +558,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
-          "alt": "RELAX_Davos_canonical-v3-05.webp"
+          "src": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
+          "alt": "Давос — вид сверху"
         }
       ],
       "features": [
@@ -601,8 +599,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
-          "alt": "Давос Микс — верхние слои матраса"
+          "src": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
+          "alt": "Давос Микс — угол"
         }
       ],
       "features": [
@@ -644,8 +642,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
-          "alt": "Элио — верхние слои матраса"
+          "src": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
+          "alt": "Элио — общий план"
         }
       ],
       "features": [
@@ -769,8 +767,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
-          "alt": "Импринт — верхние слои матраса"
+          "src": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
+          "alt": "Импринт — вид сбоку"
         }
       ],
       "features": [
@@ -810,9 +808,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/relax_plus_e0c55db1b5.avif",
-          "alt": "Релакс Плюс — коллекция Relax",
-          "fallbackSrc": "/uploads/relax_plus_e0c55db1b5.png"
+          "src": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
+          "alt": "Релакс Плюс — вид сбоку"
         }
       ],
       "features": [
@@ -853,9 +850,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/twin_32ba60f7b8.avif",
-          "alt": "Твин — коллекция Trend",
-          "fallbackSrc": "/uploads/twin_32ba60f7b8.png"
+          "src": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
+          "alt": "Твин — общий план"
         }
       ],
       "features": [
@@ -937,9 +933,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/advance_3b197e92a3.avif",
-          "alt": "Эдванс — коллекция Trend",
-          "fallbackSrc": "/uploads/advance_3b197e92a3.png"
+          "src": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
+          "alt": "Эдванс — общий план"
         }
       ]
     },
@@ -976,9 +971,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/optima_36d543128e.avif",
-          "alt": "Оптима — коллекция Trend",
-          "fallbackSrc": "/uploads/optima_36d543128e.png"
+          "src": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
+          "alt": "Оптима — вид сбоку"
         }
       ],
       "features": [
@@ -1016,9 +1010,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/dynamic_2522e44e03.avif",
-          "alt": "Динамик — коллекция Trend",
-          "fallbackSrc": "/uploads/dynamic_2522e44e03.png"
+          "src": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
+          "alt": "Динамик — средний план"
         }
       ]
     },
@@ -1055,8 +1048,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
-          "alt": "Лидер Грей Софт — верхние слои матраса"
+          "src": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
+          "alt": "Лидер Грей Софт — вид сверху"
         }
       ],
       "features": [
@@ -1096,8 +1089,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
-          "alt": "Гравити Грей Софт — верхние слои матраса"
+          "src": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
+          "alt": "Гравити Грей Софт — вид сбоку"
         }
       ],
       "features": [
@@ -1169,8 +1162,8 @@
       "gallery": [
         {
           "type": "image",
-          "src": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
-          "alt": "Суприм Грей Софт — верхние слои матраса"
+          "src": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
+          "alt": "Суприм Грей Софт — вид сверху"
         }
       ],
       "features": [
@@ -1199,6 +1192,13 @@
       "tags": [
         "Беспружинный",
         "Средняя жесткость"
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
+          "alt": "Баланс Кофморт — угол"
+        }
       ]
     },
     {
@@ -1247,6 +1247,13 @@
       "tags": [
         "Беспружинный",
         "Средняя жесткость"
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
+          "alt": "Баланс — угол"
+        }
       ]
     }
   ],

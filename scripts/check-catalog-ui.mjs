@@ -63,12 +63,23 @@ async function waitFor(evaluate, label, expression, timeoutMs = 10000) {
   return value
 }
 
+function mediaStem(url) {
+  const filename = new URL(url, baseUrl).pathname.split('/').pop()
+  return filename.replace(/\.[^.]+$/, '')
+}
+
 try {
   if (!runBrowser) {
     console.log(`Catalog UI smoke skipped for remote deploy: ${baseUrl}/catalog`)
     console.log('Use Cursor browser MCP (navigate + snapshot/CDP) for full UI checks on Timeweb dev/prod.')
     process.exit(0)
   }
+
+  const feedResponse = await fetch(`${baseUrl}/api/catalog/products`)
+  if (!feedResponse.ok) throw new Error(`catalog feed returned HTTP ${feedResponse.status}`)
+  const feed = await feedResponse.json()
+  const productsBySlug = new Map(feed.items.map((item) => [item.slug, item]))
+  const primaryGalleryStem = (slug) => mediaStem(productsBySlug.get(slug).gallery[0].src)
 
   session = await startCatalogChromeSession(baseUrl)
   session.chrome.on('exit', (code, signal) => {
@@ -139,7 +150,7 @@ try {
     const image = document.querySelector('[data-catalog-card-media][data-product-slug="davos"] img')
     if (!image || !image.complete || image.naturalWidth === 0) return false
     const current = new URL(image.currentSrc || image.src, location.href).pathname
-    return current.startsWith('/uploads/') && current.includes('RELAX_Davos_canonical_v3_05_')
+    return current.startsWith(${JSON.stringify(`/uploads/responsive/${primaryGalleryStem('davos')}--catalog-card`)})
       ? {
           current,
           usesOnlyCardSizes: [...image.parentElement.querySelectorAll('[srcset]')]
@@ -268,17 +279,19 @@ try {
     [800, 900, 'mobile', 'product-slider-wide'],
     [390, 700, 'mobile', 'product-slider'],
   ]) {
+    const coverField = coverSlot === 'mobile' ? 'pageCoverMobile' : 'pageCoverDesktop'
+    const coverStem = mediaStem(productsBySlug.get('magic')[coverField].src)
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 2, mobile: coverSlot === 'mobile' })
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=magic` })
     await waitFor(evaluate, `Magic uses its own gallery and characteristics at ${width}px`, `(() => {
       const cover = document.querySelector('img[data-product-cover-media]')
       const slider = document.querySelector('picture[data-media-slot="product-slider"] img')
       const characteristics = [...document.querySelectorAll('picture[data-media-slot="product-characteristics"] img')]
-      const loaded = (image, slot) => image?.complete && image.naturalWidth > 0
-        && image.currentSrc.includes('/uploads/responsive/TREND_Magic_canonical_')
+      const loaded = (image, stem, slot) => image?.complete && image.naturalWidth > 0
+        && new URL(image.currentSrc, location.href).pathname.startsWith('/uploads/responsive/' + stem)
         && image.currentSrc.includes('--' + slot)
-      if (!loaded(cover, ${JSON.stringify(`product-cover-${coverSlot}`)})) return false
-      if (!loaded(slider, ${JSON.stringify(sliderSlot)})) {
+      if (!loaded(cover, ${JSON.stringify(coverStem)}, ${JSON.stringify(`product-cover-${coverSlot}`)})) return false
+      if (!loaded(slider, 'TREND_Magic_canonical_', ${JSON.stringify(sliderSlot)})) {
         slider?.scrollIntoView({ block: 'center' })
         return false
       }
@@ -288,7 +301,7 @@ try {
         && ![...slider.parentElement.querySelectorAll('[srcset]')].some((source) => source.srcset.includes('--product-fullscreen'))
         && !performance.getEntriesByType('resource').some(({name}) => name.includes('TREND_Magic_canonical_v3_05_') && name.includes('--product-fullscreen'))
         && characteristics.length === 4
-        && characteristics.every((image) => loaded(image, 'product-characteristics'))
+        && characteristics.every((image) => loaded(image, 'TREND_Magic_canonical_', 'product-characteristics'))
     })()`, 30000)
     await evaluate(`document.querySelector('[data-product-slider-gallery-trigger]')?.click()`)
     const modalSlot = width <= 540 ? 'product-fullscreen-mobile' : 'product-fullscreen'
@@ -408,10 +421,11 @@ try {
       && [...page.querySelectorAll('dd')].some((cell) => cell.textContent.trim() === 'Пружинный, Двусторонний')
   })()`)
 
-  for (const [slug, name, type, sliderPrefix] of [
-    ['supreme-grey-soft', 'Суприм Грей Софт', 'Пружинный, Двусторонний', '/uploads/responsive/TREND_Supreme_canonical_v3_05_'],
-    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный, Двусторонний', '/media-placeholders/product-slider'],
+  for (const [slug, name, type] of [
+    ['supreme-grey-soft', 'Суприм Грей Софт', 'Пружинный, Двусторонний'],
+    ['balance-comfort', 'Баланс Кофморт', 'Беспружинный, Двусторонний'],
   ]) {
+    const sliderPrefix = `/uploads/responsive/${primaryGalleryStem(slug)}--product-slider-wide`
     await send('Page.navigate', { url: `${baseUrl}/catalog?product=${slug}` })
     await waitFor(evaluate, `${slug} opens with its Strapi characteristics and expected slider image`, `(() => {
       const page = document.querySelector('.catalogue-new-shared-product:not([hidden])')

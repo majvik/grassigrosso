@@ -74,10 +74,34 @@
       ],
       "imageUrl": "/uploads/orient_2c3e41f94d.avif",
       "imageAlt": "Ориент — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Ориент — обложка",
+        "src": "/uploads/designer-orient-desktop-f5f7fb3328132420.webp",
+        "fallbackSrc": "/uploads/designer-orient-desktop-f5f7fb3328132420.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-orient-desktop-f5f7fb3328132420.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Ориент — обложка",
+        "src": "/uploads/designer-orient-mobile-32ac4715180a486b.webp",
+        "fallbackSrc": "/uploads/designer-orient-mobile-32ac4715180a486b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-orient-mobile-32ac4715180a486b.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
-      "pageDescription": "",
+      "pageDescription": "Пружинный матрас. Высота 19 см.",
       "pageCharacteristicsMedia": [],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
@@ -166,10 +190,34 @@
       ],
       "imageUrl": "/uploads/orient_plus_833986e934.avif",
       "imageAlt": "Ориент Плюс — коллекция Classic",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Ориент Плюс — обложка",
+        "src": "/uploads/designer-orient-plus-desktop-805869e859ee0c0d.webp",
+        "fallbackSrc": "/uploads/designer-orient-plus-desktop-805869e859ee0c0d.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-orient-plus-desktop-805869e859ee0c0d.webp",
+            "width": 2185
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Ориент Плюс — обложка",
+        "src": "/uploads/designer-orient-plus-mobile-54868593af3ee3de.webp",
+        "fallbackSrc": "/uploads/designer-orient-plus-mobile-54868593af3ee3de.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-orient-plus-mobile-54868593af3ee3de.webp",
+            "width": 1664
+          }
+        ]
+      },
       "pageCoverLocation": null,
-      "pageDescription": "",
+      "pageDescription": "Пружинный матрас. Высота 20 см.",
       "pageCharacteristicsMedia": [],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
@@ -309,6 +357,19 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Орто Фоам — общий план",
+          "src": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
+          "fallbackSrc": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
+              "width": 1664
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "Ортофоам Стандарт — коллекция Flexi",
           "src": "/uploads/ortofoam_standard_50cf10ea6d.avif",
           "fallbackSrc": "/uploads/ortofoam_standard_50cf10ea6d.png",
@@ -351,10 +412,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/ortofoam_standard_50cf10ea6d.avif",
-      "imageAlt": "Ортофоам Стандарт — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
+      "imageAlt": "Орто Фоам — общий план",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Орто Фоам — обложка",
+        "src": "/uploads/designer-ortofoam-standard-desktop-e8982312fc6a2608.webp",
+        "fallbackSrc": "/uploads/designer-ortofoam-standard-desktop-e8982312fc6a2608.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-ortofoam-standard-desktop-e8982312fc6a2608.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Орто Фоам — обложка",
+        "src": "/uploads/designer-ortofoam-standard-mobile-335e35b6f86f8031.webp",
+        "fallbackSrc": "/uploads/designer-ortofoam-standard-mobile-335e35b6f86f8031.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-ortofoam-standard-mobile-335e35b6f86f8031.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Компактный беспружинный матрас высотой 16 см. В его основе 14 сантиметров пены Flexi, которые дают среднюю жёсткость с обеих сторон. Объёмная стёжка трикотажного чехла добавляет мягкости при касании. Модель подойдёт, если хочется сохранить спальное место невысоким.",
       "pageCharacteristicsMedia": [],
@@ -396,6 +481,19 @@
       ],
       "features": [],
       "gallery": [
+        {
+          "type": "image",
+          "alt": "Орто Фоам Плюс — общий план",
+          "src": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
+          "fallbackSrc": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
+              "width": 1600
+            }
+          ]
+        },
         {
           "type": "image",
           "alt": "Ортофоам Плюс — коллекция Flexi",
@@ -440,10 +538,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/ortofoam_plus_160ac099ba.avif",
-      "imageAlt": "Ортофоам Плюс — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
+      "imageAlt": "Орто Фоам Плюс — общий план",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Орто Фоам Плюс — обложка",
+        "src": "/uploads/designer-ortofoam-plus-desktop-7df4523effa2665b.webp",
+        "fallbackSrc": "/uploads/designer-ortofoam-plus-desktop-7df4523effa2665b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-ortofoam-plus-desktop-7df4523effa2665b.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Орто Фоам Плюс — обложка",
+        "src": "/uploads/designer-ortofoam-plus-mobile-e64b9c3037d5e485.webp",
+        "fallbackSrc": "/uploads/designer-ortofoam-plus-mobile-e64b9c3037d5e485.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-ortofoam-plus-mobile-e64b9c3037d5e485.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Беспружинный матрас средней жёсткости подойдёт тем, кто предпочитает более высокое спальное место. Высота модели — 20 см, из них 18 см занимает пена Flexi. Обе стороны имеют одинаковую жёсткость, а трикотажный чехол с объёмной стёжкой дополнен боковиной из рогожки.",
       "pageCharacteristicsMedia": [],
@@ -535,8 +657,32 @@
       ],
       "imageUrl": "/uploads/hard_format_0d6264cc49.avif",
       "imageAlt": "Хард Формат — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Хард Формат — обложка",
+        "src": "/uploads/designer-hard-format-desktop-2ace76289032e798.webp",
+        "fallbackSrc": "/uploads/designer-hard-format-desktop-2ace76289032e798.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-hard-format-desktop-2ace76289032e798.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Хард Формат — обложка",
+        "src": "/uploads/designer-hard-format-mobile-8a30455cd1abac83.webp",
+        "fallbackSrc": "/uploads/designer-hard-format-mobile-8a30455cd1abac83.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-hard-format-mobile-8a30455cd1abac83.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "В основе матраса — 14 сантиметров пены Flexi и слои кокосовой койры. Дополнительный слой пены смягчает одну сторону до 7 из 10. Обратная сторона с койрой ближе к чехлу ощущается плотнее — 8 из 10. Это беспружинный матрас для тех, кто хочет выбирать между двумя близкими уровнями жёсткости.",
       "pageCharacteristicsMedia": [],
@@ -628,8 +774,32 @@
       ],
       "imageUrl": "/uploads/sky_foam_0fbe8b34a5.avif",
       "imageAlt": "Скай Фоам — коллекция Flexi",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Скай Фоам — обложка",
+        "src": "/uploads/designer-sky-foam-desktop-3d321864243fe784.webp",
+        "fallbackSrc": "/uploads/designer-sky-foam-desktop-3d321864243fe784.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-sky-foam-desktop-3d321864243fe784.webp",
+            "width": 2100
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Скай Фоам — обложка",
+        "src": "/uploads/designer-sky-foam-mobile-816c4fb53121f34d.webp",
+        "fallbackSrc": "/uploads/designer-sky-foam-mobile-816c4fb53121f34d.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-sky-foam-mobile-816c4fb53121f34d.webp",
+            "width": 1600
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Чтобы сменить жёсткость, можно перевернуть матрас. На более мягкой стороне четыре сантиметра пены с эффектом памяти постепенно принимают форму тела — жёсткость 4 из 10. С другой стороны поверхность из пены Flexi Orto Medium ощущается упруже — 6 из 10. Конструкция беспружинная.",
       "pageCharacteristicsMedia": [],
@@ -677,7 +847,46 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Эволюшен — верхние слои матраса",
+          "alt": "Эволюшен — общий план",
+          "src": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
+          "fallbackSrc": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — средний план",
+          "src": "/uploads/designer-evolution-gallery-02-617d2c478fec9b89.webp",
+          "fallbackSrc": "/uploads/designer-evolution-gallery-02-617d2c478fec9b89.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-evolution-gallery-02-617d2c478fec9b89.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — угол",
+          "src": "/uploads/designer-evolution-gallery-03-44d243631d10f9d3.webp",
+          "fallbackSrc": "/uploads/designer-evolution-gallery-03-44d243631d10f9d3.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-evolution-gallery-03-44d243631d10f9d3.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эволюшен — фото матраса",
           "src": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
           "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
           "sources": [
@@ -728,31 +937,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/FLEXI_Evolution_canonical_v3_05_site_4a077f3017.webp",
-      "imageAlt": "Эволюшен — верхние слои матраса",
+      "imageUrl": "/uploads/designer-evolution-gallery-01-baa43a454a41320f.webp",
+      "imageAlt": "Эволюшен — общий план",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Эволюшен — матрас целиком",
-        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
-        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
+        "alt": "Эволюшен — обложка",
+        "src": "/uploads/designer-evolution-desktop-e5f2bfc62d455079.webp",
+        "fallbackSrc": "/uploads/designer-evolution-desktop-e5f2bfc62d455079.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_8268f3714f.webp",
-            "width": 2880
+            "src": "/uploads/designer-evolution-desktop-e5f2bfc62d455079.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Эволюшен — матрас целиком",
-        "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
-        "fallbackSrc": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
+        "alt": "Эволюшен — обложка",
+        "src": "/uploads/designer-evolution-mobile-63af13e2e7d017cc.webp",
+        "fallbackSrc": "/uploads/designer-evolution-mobile-63af13e2e7d017cc.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Evolution_canonical_v1_01_site_93e16f6106.webp",
-            "width": 1800
+            "src": "/uploads/designer-evolution-mobile-63af13e2e7d017cc.webp",
+            "width": 900
           }
         ]
       },
@@ -855,7 +1064,20 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Гранд — верхние слои матраса",
+          "alt": "Гранд — средний план",
+          "src": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
+          "fallbackSrc": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гранд — фото матраса",
           "src": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
           "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
           "sources": [
@@ -906,30 +1128,30 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/FLEXI_Grand_canonical_v3_05_site_10b0756b4f.webp",
-      "imageAlt": "Гранд — верхние слои матраса",
+      "imageUrl": "/uploads/designer-grand-gallery-01-adb87be786d2da6f.webp",
+      "imageAlt": "Гранд — средний план",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Гранд — матрас целиком",
-        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
-        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
+        "alt": "Гранд — обложка",
+        "src": "/uploads/designer-grand-desktop-58ff16a4a897f1ee.webp",
+        "fallbackSrc": "/uploads/designer-grand-desktop-58ff16a4a897f1ee.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_8268f3714f.webp",
+            "src": "/uploads/designer-grand-desktop-58ff16a4a897f1ee.webp",
             "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Гранд — матрас целиком",
-        "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
-        "fallbackSrc": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
+        "alt": "Гранд — обложка",
+        "src": "/uploads/designer-grand-mobile-6fb4bedff0439f97.webp",
+        "fallbackSrc": "/uploads/designer-grand-mobile-6fb4bedff0439f97.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/FLEXI_Grand_canonical_v1_01_site_93e16f6106.webp",
+            "src": "/uploads/designer-grand-mobile-6fb4bedff0439f97.webp",
             "width": 1800
           }
         ]
@@ -1036,7 +1258,46 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Империо — верхние слои матраса",
+          "alt": "Империо — вид сбоку",
+          "src": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
+          "fallbackSrc": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — средний план",
+          "src": "/uploads/designer-imperio-gallery-02-f96324ea711b4d9e.webp",
+          "fallbackSrc": "/uploads/designer-imperio-gallery-02-f96324ea711b4d9e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-imperio-gallery-02-f96324ea711b4d9e.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — общий план",
+          "src": "/uploads/designer-imperio-gallery-03-c0c368f44b0424b5.webp",
+          "fallbackSrc": "/uploads/designer-imperio-gallery-03-c0c368f44b0424b5.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-imperio-gallery-03-c0c368f44b0424b5.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Империо — фото матраса",
           "src": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
           "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
           "sources": [
@@ -1087,31 +1348,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Imperio_canonical_v3_05_site_7a09ff7384.webp",
-      "imageAlt": "Империо — верхние слои матраса",
+      "imageUrl": "/uploads/designer-imperio-gallery-01-1c60883d2a1581e1.webp",
+      "imageAlt": "Империо — вид сбоку",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Империо — матрас целиком",
-        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
-        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
+        "alt": "Империо — обложка",
+        "src": "/uploads/designer-imperio-desktop-43d4a3b486bb6722.webp",
+        "fallbackSrc": "/uploads/designer-imperio-desktop-43d4a3b486bb6722.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_88d964c815.webp",
-            "width": 2880
+            "src": "/uploads/designer-imperio-desktop-43d4a3b486bb6722.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Империо — матрас целиком",
-        "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
-        "fallbackSrc": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
+        "alt": "Империо — обложка",
+        "src": "/uploads/designer-imperio-mobile-8c055dfcf8d9b97f.webp",
+        "fallbackSrc": "/uploads/designer-imperio-mobile-8c055dfcf8d9b97f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imperio_canonical_v1_01_site_804c36664d.webp",
-            "width": 1800
+            "src": "/uploads/designer-imperio-mobile-8c055dfcf8d9b97f.webp",
+            "width": 900
           }
         ]
       },
@@ -1215,7 +1476,33 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Люксор — верхние слои матраса",
+          "alt": "Люксор — средний план",
+          "src": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
+          "fallbackSrc": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — общий план",
+          "src": "/uploads/designer-luxor-gallery-02-fe49c5d37bf7569e.webp",
+          "fallbackSrc": "/uploads/designer-luxor-gallery-02-fe49c5d37bf7569e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-luxor-gallery-02-fe49c5d37bf7569e.webp",
+              "width": 1744
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Люксор — фото матраса",
           "src": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
           "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
           "sources": [
@@ -1266,31 +1553,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Luxor_canonical_v3_05_site_a79873d43e.webp",
-      "imageAlt": "Люксор — верхние слои матраса",
+      "imageUrl": "/uploads/designer-luxor-gallery-01-7fc5d3e265411205.webp",
+      "imageAlt": "Люксор — средний план",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Люксор — матрас целиком",
-        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
-        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
+        "alt": "Люксор — обложка",
+        "src": "/uploads/designer-luxor-desktop-e9cd0f34753d7248.webp",
+        "fallbackSrc": "/uploads/designer-luxor-desktop-e9cd0f34753d7248.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_88d964c815.webp",
-            "width": 2880
+            "src": "/uploads/designer-luxor-desktop-e9cd0f34753d7248.webp",
+            "width": 1995
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Люксор — матрас целиком",
-        "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
-        "fallbackSrc": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
+        "alt": "Люксор — обложка",
+        "src": "/uploads/designer-luxor-mobile-1e6b1a27489952db.webp",
+        "fallbackSrc": "/uploads/designer-luxor-mobile-1e6b1a27489952db.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Luxor_canonical_v1_01_site_804c36664d.webp",
-            "width": 1800
+            "src": "/uploads/designer-luxor-mobile-1e6b1a27489952db.webp",
+            "width": 1520
           }
         ]
       },
@@ -1449,27 +1736,27 @@
       "imageAlt": "Галакси — верхние слои матраса",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Галакси — матрас целиком",
-        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
-        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
+        "alt": "Галакси — обложка",
+        "src": "/uploads/designer-galaksi-desktop-e1d9e4a88175ccde.webp",
+        "fallbackSrc": "/uploads/designer-galaksi-desktop-e1d9e4a88175ccde.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_8268f3714f.webp",
-            "width": 2880
+            "src": "/uploads/designer-galaksi-desktop-e1d9e4a88175ccde.webp",
+            "width": 2240
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Галакси — матрас целиком",
-        "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
-        "fallbackSrc": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
+        "alt": "Галакси — обложка",
+        "src": "/uploads/designer-galaksi-mobile-5ee1cd148c13cbf3.webp",
+        "fallbackSrc": "/uploads/designer-galaksi-mobile-5ee1cd148c13cbf3.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Galaxi_canonical_v1_01_site_93e16f6106.webp",
-            "width": 1800
+            "src": "/uploads/designer-galaksi-mobile-5ee1cd148c13cbf3.webp",
+            "width": 1260
           }
         ]
       },
@@ -1574,7 +1861,46 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Дискавери — верхние слои матраса",
+          "alt": "Дискавери — общий план",
+          "src": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
+          "fallbackSrc": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — угол",
+          "src": "/uploads/designer-discovery-gallery-02-0686ffc935340a9c.webp",
+          "fallbackSrc": "/uploads/designer-discovery-gallery-02-0686ffc935340a9c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-discovery-gallery-02-0686ffc935340a9c.webp",
+              "width": 1248
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — вид сверху",
+          "src": "/uploads/designer-discovery-gallery-03-9862bf425d218ac5.webp",
+          "fallbackSrc": "/uploads/designer-discovery-gallery-03-9862bf425d218ac5.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-discovery-gallery-03-9862bf425d218ac5.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Дискавери — фото матраса",
           "src": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
           "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
           "sources": [
@@ -1625,30 +1951,30 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Discovery_canonical_v3_05_site_557587bcec.webp",
-      "imageAlt": "Дискавери — верхние слои матраса",
+      "imageUrl": "/uploads/designer-discovery-gallery-01-65413b38c0367193.webp",
+      "imageAlt": "Дискавери — общий план",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Дискавери — матрас целиком",
-        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
-        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
+        "alt": "Дискавери — обложка",
+        "src": "/uploads/designer-discovery-desktop-ac6a55dcce596c41.webp",
+        "fallbackSrc": "/uploads/designer-discovery-desktop-ac6a55dcce596c41.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_88d964c815.webp",
+            "src": "/uploads/designer-discovery-desktop-ac6a55dcce596c41.webp",
             "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Дискавери — матрас целиком",
-        "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
-        "fallbackSrc": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
+        "alt": "Дискавери — обложка",
+        "src": "/uploads/designer-discovery-mobile-2a9a6c09c1ebf906.webp",
+        "fallbackSrc": "/uploads/designer-discovery-mobile-2a9a6c09c1ebf906.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Discovery_canonical_v1_01_site_804c36664d.webp",
+            "src": "/uploads/designer-discovery-mobile-2a9a6c09c1ebf906.webp",
             "width": 1800
           }
         ]
@@ -1752,6 +2078,32 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Давос — вид сверху",
+          "src": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
+          "fallbackSrc": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос — угол",
+          "src": "/uploads/designer-davos-gallery-02-ab35ab44ef3f7499.webp",
+          "fallbackSrc": "/uploads/designer-davos-gallery-02-ab35ab44ef3f7499.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-gallery-02-ab35ab44ef3f7499.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "RELAX_Davos_canonical-v3-05.webp",
           "src": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
           "fallbackSrc": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
@@ -1803,30 +2155,30 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Davos_canonical_v3_05_site_9aec8e576f.webp",
-      "imageAlt": "RELAX_Davos_canonical-v3-05.webp",
+      "imageUrl": "/uploads/designer-davos-gallery-01-3e38c0d19593ea62.webp",
+      "imageAlt": "Давос — вид сверху",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "RELAX_Davos_canonical-v1-01.webp",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
+        "alt": "Давос — обложка",
+        "src": "/uploads/designer-davos-desktop-3709f75062fb151f.webp",
+        "fallbackSrc": "/uploads/designer-davos-desktop-3709f75062fb151f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_db88d59717.webp",
-            "width": 2880
+            "src": "/uploads/designer-davos-desktop-3709f75062fb151f.webp",
+            "width": 2395
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "RELAX_Davos_canonical-v1-01.webp",
-        "src": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
+        "alt": "Давос — обложка",
+        "src": "/uploads/designer-davos-mobile-188fc8c2c0f34d58.webp",
+        "fallbackSrc": "/uploads/designer-davos-mobile-188fc8c2c0f34d58.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_canonical_v1_01_site_24d847e744.webp",
+            "src": "/uploads/designer-davos-mobile-188fc8c2c0f34d58.webp",
             "width": 1800
           }
         ]
@@ -1937,7 +2289,59 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Давос Микс — верхние слои матраса",
+          "alt": "Давос Микс — угол",
+          "src": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
+          "fallbackSrc": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — вид сверху",
+          "src": "/uploads/designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
+          "fallbackSrc": "/uploads/designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — вид сбоку",
+          "src": "/uploads/designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
+          "fallbackSrc": "/uploads/designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — общий план",
+          "src": "/uploads/designer-davos-mix-gallery-04-130502114e73b797.webp",
+          "fallbackSrc": "/uploads/designer-davos-mix-gallery-04-130502114e73b797.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-davos-mix-gallery-04-130502114e73b797.webp",
+              "width": 2048
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Давос Микс — фото матраса",
           "src": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
           "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
           "sources": [
@@ -1988,31 +2392,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Davos_Mix_canonical_v3_05_site_2c63eba5db.webp",
-      "imageAlt": "Давос Микс — верхние слои матраса",
+      "imageUrl": "/uploads/designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
+      "imageAlt": "Давос Микс — угол",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Давос Микс — матрас целиком",
-        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
+        "alt": "Давос Микс — обложка",
+        "src": "/uploads/designer-davos-mix-desktop-00e491f0c35a19fd.webp",
+        "fallbackSrc": "/uploads/designer-davos-mix-desktop-00e491f0c35a19fd.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_8268f3714f.webp",
-            "width": 2880
+            "src": "/uploads/designer-davos-mix-desktop-00e491f0c35a19fd.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Давос Микс — матрас целиком",
-        "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
-        "fallbackSrc": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
+        "alt": "Давос Микс — обложка",
+        "src": "/uploads/designer-davos-mix-mobile-84d730ff6477e386.webp",
+        "fallbackSrc": "/uploads/designer-davos-mix-mobile-84d730ff6477e386.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Davos_Mix_canonical_v1_01_site_93e16f6106.webp",
-            "width": 1800
+            "src": "/uploads/designer-davos-mix-mobile-84d730ff6477e386.webp",
+            "width": 900
           }
         ]
       },
@@ -2118,7 +2522,20 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Элио — верхние слои матраса",
+          "alt": "Элио — общий план",
+          "src": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
+          "fallbackSrc": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Элио — фото матраса",
           "src": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
           "fallbackSrc": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
           "sources": [
@@ -2169,31 +2586,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Elio_canonical_v3_05_site_de7df2de17.webp",
-      "imageAlt": "Элио — верхние слои матраса",
+      "imageUrl": "/uploads/designer-elio-gallery-01-079550466af0a135.webp",
+      "imageAlt": "Элио — общий план",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Элио — матрас целиком",
-        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
-        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
+        "alt": "Элио — обложка",
+        "src": "/uploads/designer-elio-desktop-cd40df6de0b439f9.webp",
+        "fallbackSrc": "/uploads/designer-elio-desktop-cd40df6de0b439f9.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_88d964c815.webp",
-            "width": 2880
+            "src": "/uploads/designer-elio-desktop-cd40df6de0b439f9.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Элио — матрас целиком",
-        "src": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
-        "fallbackSrc": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
+        "alt": "Элио — обложка",
+        "src": "/uploads/designer-elio-mobile-22bdc7b2482cc74d.webp",
+        "fallbackSrc": "/uploads/designer-elio-mobile-22bdc7b2482cc74d.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Elio_canonical_v1_01_site_804c36664d.webp",
-            "width": 1800
+            "src": "/uploads/designer-elio-mobile-22bdc7b2482cc74d.webp",
+            "width": 900
           }
         ]
       },
@@ -2445,27 +2862,27 @@
       "imageAlt": "Премьер Люкс — верхние слои матраса",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Премьер Люкс — матрас целиком",
-        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
-        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
+        "alt": "Премьер Люкс — обложка",
+        "src": "/uploads/designer-premier-lux-desktop-9420bfe3916117a5.webp",
+        "fallbackSrc": "/uploads/designer-premier-lux-desktop-9420bfe3916117a5.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_8268f3714f.webp",
-            "width": 2880
+            "src": "/uploads/designer-premier-lux-desktop-9420bfe3916117a5.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Премьер Люкс — матрас целиком",
-        "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
-        "fallbackSrc": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
+        "alt": "Премьер Люкс — обложка",
+        "src": "/uploads/designer-premier-lux-mobile-d5ef90324bd9abb1.webp",
+        "fallbackSrc": "/uploads/designer-premier-lux-mobile-d5ef90324bd9abb1.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Premier_Lux_canonical_v1_01_site_93e16f6106.webp",
-            "width": 1800
+            "src": "/uploads/designer-premier-lux-mobile-d5ef90324bd9abb1.webp",
+            "width": 900
           }
         ]
       },
@@ -2569,7 +2986,20 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Импринт — верхние слои матраса",
+          "alt": "Импринт — вид сбоку",
+          "src": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
+          "fallbackSrc": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Импринт — фото матраса",
           "src": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
           "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
           "sources": [
@@ -2620,31 +3050,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/RELAX_Imprint_canonical_v3_05_site_7fc50c5892.webp",
-      "imageAlt": "Импринт — верхние слои матраса",
+      "imageUrl": "/uploads/designer-imprint-gallery-01-afa9da9010b7f143.webp",
+      "imageAlt": "Импринт — вид сбоку",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Импринт — матрас целиком",
-        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
-        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
+        "alt": "Импринт — обложка",
+        "src": "/uploads/designer-imprint-desktop-126f2475dc9663ac.webp",
+        "fallbackSrc": "/uploads/designer-imprint-desktop-126f2475dc9663ac.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_88d964c815.webp",
-            "width": 2880
+            "src": "/uploads/designer-imprint-desktop-126f2475dc9663ac.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Импринт — матрас целиком",
-        "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
-        "fallbackSrc": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
+        "alt": "Импринт — обложка",
+        "src": "/uploads/designer-imprint-mobile-7d9a3c5e4d56f366.webp",
+        "fallbackSrc": "/uploads/designer-imprint-mobile-7d9a3c5e4d56f366.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/RELAX_Imprint_canonical_v1_01_site_804c36664d.webp",
-            "width": 1800
+            "src": "/uploads/designer-imprint-mobile-7d9a3c5e4d56f366.webp",
+            "width": 900
           }
         ]
       },
@@ -2749,6 +3179,19 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Релакс Плюс — вид сбоку",
+          "src": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
+          "fallbackSrc": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "Релакс Плюс — коллекция Relax",
           "src": "/uploads/relax_plus_e0c55db1b5.avif",
           "fallbackSrc": "/uploads/relax_plus_e0c55db1b5.png",
@@ -2791,10 +3234,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/relax_plus_e0c55db1b5.avif",
-      "imageAlt": "Релакс Плюс — коллекция Relax",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
+      "imageAlt": "Релакс Плюс — вид сбоку",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Релакс Плюс — обложка",
+        "src": "/uploads/designer-relax-plus-desktop-643ee11789f2cdbc.webp",
+        "fallbackSrc": "/uploads/designer-relax-plus-desktop-643ee11789f2cdbc.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-relax-plus-desktop-643ee11789f2cdbc.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Релакс Плюс — обложка",
+        "src": "/uploads/designer-relax-plus-mobile-245d59f7452d0b93.webp",
+        "fallbackSrc": "/uploads/designer-relax-plus-mobile-245d59f7452d0b93.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-relax-plus-mobile-245d59f7452d0b93.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Чтобы изменить жёсткость поверхности, достаточно перевернуть матрас. Пена Flexi с дополнительным слоем кокосовой койры даёт более плотную сторону — 7 из 10. Сторона с пеной Flexi без койры мягче — 5 из 10. В основе — 1000 пружин на спальное место и усиленный периметр.",
       "pageCharacteristicsMedia": [],
@@ -2842,6 +3309,19 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Твин — общий план",
+          "src": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
+          "fallbackSrc": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "Твин — коллекция Trend",
           "src": "/uploads/twin_32ba60f7b8.avif",
           "fallbackSrc": "/uploads/twin_32ba60f7b8.png",
@@ -2884,10 +3364,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/twin_32ba60f7b8.avif",
-      "imageAlt": "Твин — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-twin-gallery-01-3109ac937fd66067.webp",
+      "imageAlt": "Твин — общий план",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Твин — обложка",
+        "src": "/uploads/designer-twin-desktop-43889af1ccd7f006.webp",
+        "fallbackSrc": "/uploads/designer-twin-desktop-43889af1ccd7f006.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-twin-desktop-43889af1ccd7f006.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Твин — обложка",
+        "src": "/uploads/designer-twin-mobile-2e114ed44cf3958f.webp",
+        "fallbackSrc": "/uploads/designer-twin-mobile-2e114ed44cf3958f.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-twin-mobile-2e114ed44cf3958f.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "У матраса две заметно разные по жёсткости стороны. На стороне с пеной Flexi поверхность мягче — 4 из 10. На стороне с двухсантиметровым слоем кокосовой койры она плотнее — 7 из 10. Между ними — блок из 500 пружин на спальное место. Чтобы сменить ощущение, достаточно перевернуть матрас.",
       "pageCharacteristicsMedia": [],
@@ -3026,7 +3530,33 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Эдванс — коллекция Trend",
+          "alt": "Эдванс — общий план",
+          "src": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
+          "fallbackSrc": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Эдванс — средний план",
+          "src": "/uploads/designer-advance-gallery-02-5034d5a5b351903d.webp",
+          "fallbackSrc": "/uploads/designer-advance-gallery-02-5034d5a5b351903d.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-advance-gallery-02-5034d5a5b351903d.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "docId test",
           "src": "/uploads/advance_3b197e92a3.avif",
           "fallbackSrc": "/uploads/advance_3b197e92a3.png",
           "sources": [
@@ -3068,10 +3598,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/advance_3b197e92a3.avif",
-      "imageAlt": "Эдванс — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-advance-gallery-01-5b5c60d338b9977c.webp",
+      "imageAlt": "Эдванс — общий план",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Эдванс — обложка",
+        "src": "/uploads/designer-advance-desktop-91037e77b73eca23.webp",
+        "fallbackSrc": "/uploads/designer-advance-desktop-91037e77b73eca23.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-advance-desktop-91037e77b73eca23.webp",
+            "width": 2100
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Эдванс — обложка",
+        "src": "/uploads/designer-advance-mobile-c708773bd21402d2.webp",
+        "fallbackSrc": "/uploads/designer-advance-mobile-c708773bd21402d2.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-advance-mobile-c708773bd21402d2.webp",
+            "width": 1600
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "При перевороте матрас сохраняет среднюю жёсткость. По обе стороны блока из 500 пружин на спальное место повторяются два слоя — упругая кокосовая койра и пена Flexi ближе к чехлу. Поверхность слегка поддаётся при касании и остаётся одинаковой с обеих сторон.",
       "pageCharacteristicsMedia": [],
@@ -3119,6 +3673,19 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Оптима — вид сбоку",
+          "src": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
+          "fallbackSrc": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "Оптима — коллекция Trend",
           "src": "/uploads/optima_36d543128e.avif",
           "fallbackSrc": "/uploads/optima_36d543128e.png",
@@ -3161,10 +3728,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/optima_36d543128e.avif",
-      "imageAlt": "Оптима — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-optima-gallery-01-4c23af6768624495.webp",
+      "imageAlt": "Оптима — вид сбоку",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Оптима — обложка",
+        "src": "/uploads/designer-optima-desktop-52b6b3ee2dc2e852.webp",
+        "fallbackSrc": "/uploads/designer-optima-desktop-52b6b3ee2dc2e852.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-optima-desktop-52b6b3ee2dc2e852.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Оптима — обложка",
+        "src": "/uploads/designer-optima-mobile-3b67e3b26a625b89.webp",
+        "fallbackSrc": "/uploads/designer-optima-mobile-3b67e3b26a625b89.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-optima-mobile-3b67e3b26a625b89.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "Можно выбрать между двумя близкими уровнями жёсткости. Сторона с пеной Flexi и сантиметром кокосовой койры ощущается мягче — 6 из 10. На обратной стороне двухсантиметровый слой койры даёт более плотное ощущение — 7 из 10. Обе стороны опираются на блок из 500 пружин на спальное место.",
       "pageCharacteristicsMedia": [],
@@ -3209,6 +3800,19 @@
       "gallery": [
         {
           "type": "image",
+          "alt": "Динамик — средний план",
+          "src": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
+          "fallbackSrc": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
           "alt": "Динамик — коллекция Trend",
           "src": "/uploads/dynamic_2522e44e03.avif",
           "fallbackSrc": "/uploads/dynamic_2522e44e03.png",
@@ -3251,10 +3855,34 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/dynamic_2522e44e03.avif",
-      "imageAlt": "Динамик — коллекция Trend",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "imageUrl": "/uploads/designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
+      "imageAlt": "Динамик — средний план",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Динамик — обложка",
+        "src": "/uploads/designer-dynamic-desktop-6232faa890d5a852.webp",
+        "fallbackSrc": "/uploads/designer-dynamic-desktop-6232faa890d5a852.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-dynamic-desktop-6232faa890d5a852.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Динамик — обложка",
+        "src": "/uploads/designer-dynamic-mobile-857005fd6a20c5b5.webp",
+        "fallbackSrc": "/uploads/designer-dynamic-mobile-857005fd6a20c5b5.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-dynamic-mobile-857005fd6a20c5b5.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "С каждой стороны жёсткого пружинного матраса лежит двухсантиметровый слой кокосовой койры. Койра даёт плотное ощущение по всей поверхности, а объёмная стёжка трикотажного чехла смягчает касание. Обе стороны устроены одинаково, поэтому после переворота жёсткость останется прежней.",
       "pageCharacteristicsMedia": [],
@@ -3301,7 +3929,20 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Лидер Грей Софт — верхние слои матраса",
+          "alt": "Лидер Грей Софт — вид сверху",
+          "src": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
+          "fallbackSrc": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
+              "width": 2240
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Лидер Грей Софт — фото матраса",
           "src": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
           "fallbackSrc": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
           "sources": [
@@ -3352,30 +3993,30 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/TREND_Leader_canonical_v3_05_site_6d9553386b.webp",
-      "imageAlt": "Лидер Грей Софт — верхние слои матраса",
+      "imageUrl": "/uploads/designer-lider-gallery-01-ca19879cb06c5413.webp",
+      "imageAlt": "Лидер Грей Софт — вид сверху",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Лидер Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
-        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
+        "alt": "Лидер Грей Софт — обложка",
+        "src": "/uploads/designer-lider-desktop-41374e99d1c2a875.webp",
+        "fallbackSrc": "/uploads/designer-lider-desktop-41374e99d1c2a875.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Leader_canonical_v1_01_site_a3f0f27133.webp",
+            "src": "/uploads/designer-lider-desktop-41374e99d1c2a875.webp",
             "width": 2880
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Лидер Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
-        "fallbackSrc": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
+        "alt": "Лидер Грей Софт — обложка",
+        "src": "/uploads/designer-lider-mobile-d94973ad6789f920.webp",
+        "fallbackSrc": "/uploads/designer-lider-mobile-d94973ad6789f920.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Leader_canonical_v1_01_site_3a22b8de2a.webp",
+            "src": "/uploads/designer-lider-mobile-d94973ad6789f920.webp",
             "width": 1800
           }
         ]
@@ -3480,7 +4121,20 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Гравити Грей Софт — верхние слои матраса",
+          "alt": "Гравити Грей Софт — вид сбоку",
+          "src": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
+          "fallbackSrc": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Гравити Грей Софт — фото матраса",
           "src": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
           "fallbackSrc": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
           "sources": [
@@ -3531,31 +4185,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/TREND_Gravity_canonical_v3_05_site_11dfea8d8f.webp",
-      "imageAlt": "Гравити Грей Софт — верхние слои матраса",
+      "imageUrl": "/uploads/designer-gravity-gallery-01-10dde4f1986a15b0.webp",
+      "imageAlt": "Гравити Грей Софт — вид сбоку",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Гравити Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
-        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
+        "alt": "Гравити Грей Софт — обложка",
+        "src": "/uploads/designer-gravity-desktop-ad83075579b081bd.webp",
+        "fallbackSrc": "/uploads/designer-gravity-desktop-ad83075579b081bd.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_a3f0f27133.webp",
-            "width": 2880
+            "src": "/uploads/designer-gravity-desktop-ad83075579b081bd.webp",
+            "width": 1600
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Гравити Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
-        "fallbackSrc": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
+        "alt": "Гравити Грей Софт — обложка",
+        "src": "/uploads/designer-gravity-mobile-087274b9fb2987d4.webp",
+        "fallbackSrc": "/uploads/designer-gravity-mobile-087274b9fb2987d4.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Gravity_canonical_v1_01_site_3a22b8de2a.webp",
-            "width": 1800
+            "src": "/uploads/designer-gravity-mobile-087274b9fb2987d4.webp",
+            "width": 900
           }
         ]
       },
@@ -3713,27 +4367,27 @@
       "imageAlt": "Мэджик Грей Софт — верхние слои матраса",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Мэджик Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
-        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
+        "alt": "Мэджик Грей Софт — обложка",
+        "src": "/uploads/designer-magic-desktop-4aa019c179ae129f.webp",
+        "fallbackSrc": "/uploads/designer-magic-desktop-4aa019c179ae129f.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Magic_canonical_v1_01_site_a3f0f27133.webp",
-            "width": 2880
+            "src": "/uploads/designer-magic-desktop-4aa019c179ae129f.webp",
+            "width": 2240
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Мэджик Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
-        "fallbackSrc": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
+        "alt": "Мэджик Грей Софт — обложка",
+        "src": "/uploads/designer-magic-mobile-368352789b2f04ec.webp",
+        "fallbackSrc": "/uploads/designer-magic-mobile-368352789b2f04ec.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Magic_canonical_v1_01_site_3a22b8de2a.webp",
-            "width": 1800
+            "src": "/uploads/designer-magic-mobile-368352789b2f04ec.webp",
+            "width": 1260
           }
         ]
       },
@@ -3830,7 +4484,33 @@
       "gallery": [
         {
           "type": "image",
-          "alt": "Суприм Грей Софт — верхние слои матраса",
+          "alt": "Суприм Грей Софт — вид сверху",
+          "src": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
+          "fallbackSrc": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
+              "width": 1600
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — общий план",
+          "src": "/uploads/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp",
+          "fallbackSrc": "/uploads/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp",
+              "width": 1616
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "alt": "Суприм Грей Софт — фото матраса",
           "src": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
           "fallbackSrc": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
           "sources": [
@@ -3881,31 +4561,31 @@
           ]
         }
       ],
-      "imageUrl": "/uploads/TREND_Supreme_canonical_v3_05_site_45ea3cc38e.webp",
-      "imageAlt": "Суприм Грей Софт — верхние слои матраса",
+      "imageUrl": "/uploads/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
+      "imageAlt": "Суприм Грей Софт — вид сверху",
       "pageCoverDesktop": {
         "type": "image",
-        "alt": "Суприм Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
-        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
+        "alt": "Суприм Грей Софт — обложка",
+        "src": "/uploads/designer-supreme-grey-soft-desktop-174c63ea6931a7ec.webp",
+        "fallbackSrc": "/uploads/designer-supreme-grey-soft-desktop-174c63ea6931a7ec.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_a3f0f27133.webp",
-            "width": 2880
+            "src": "/uploads/designer-supreme-grey-soft-desktop-174c63ea6931a7ec.webp",
+            "width": 2100
           }
         ]
       },
       "pageCoverMobile": {
         "type": "image",
-        "alt": "Суприм Грей Софт — матрас целиком",
-        "src": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
-        "fallbackSrc": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
+        "alt": "Суприм Грей Софт — обложка",
+        "src": "/uploads/designer-supreme-grey-soft-mobile-5caf8e8fd221caa0.webp",
+        "fallbackSrc": "/uploads/designer-supreme-grey-soft-mobile-5caf8e8fd221caa0.webp",
         "sources": [
           {
             "type": "image/webp",
-            "src": "/uploads/TREND_Supreme_canonical_v1_01_site_3a22b8de2a.webp",
-            "width": 1800
+            "src": "/uploads/designer-supreme-grey-soft-mobile-5caf8e8fd221caa0.webp",
+            "width": 1600
           }
         ]
       },
@@ -3997,11 +4677,49 @@
         "orthoFoam"
       ],
       "features": [],
-      "gallery": [],
-      "imageUrl": "",
-      "imageAlt": "Коллекция Баланс Кофморт",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Баланс Кофморт — угол",
+          "src": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
+          "fallbackSrc": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
+              "width": 1600
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
+      "imageAlt": "Баланс Кофморт — угол",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Баланс Кофморт — обложка",
+        "src": "/uploads/designer-balance-comfort-desktop-bbbc9b5fb88a93a8.webp",
+        "fallbackSrc": "/uploads/designer-balance-comfort-desktop-bbbc9b5fb88a93a8.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-balance-comfort-desktop-bbbc9b5fb88a93a8.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Баланс Кофморт — обложка",
+        "src": "/uploads/designer-balance-comfort-mobile-6df78b409299a5a7.webp",
+        "fallbackSrc": "/uploads/designer-balance-comfort-mobile-6df78b409299a5a7.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-balance-comfort-mobile-6df78b409299a5a7.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
       "pageDescription": "У беспружинного матраса высотой 18 см одинаковая жёсткость с обеих сторон. В центре — десятисантиметровый слой пены Flexi, по обе стороны от него лежат кокосовая койра и ещё по два сантиметра пены. Койра придаёт поверхности упругость, а верхние слои пены смягчают касание.",
       "pageCharacteristicsMedia": [],
@@ -4040,14 +4758,38 @@
       "gallery": [],
       "imageUrl": "",
       "imageAlt": "Коллекция Блисс",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Блисс — обложка",
+        "src": "/uploads/designer-bliss-desktop-6e7574c0bf73d453.webp",
+        "fallbackSrc": "/uploads/designer-bliss-desktop-6e7574c0bf73d453.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-bliss-desktop-6e7574c0bf73d453.webp",
+            "width": 1664
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Блисс — обложка",
+        "src": "/uploads/designer-bliss-mobile-5331c268f0304ac2.webp",
+        "fallbackSrc": "/uploads/designer-bliss-mobile-5331c268f0304ac2.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-bliss-mobile-5331c268f0304ac2.webp",
+            "width": 936
+          }
+        ]
+      },
       "pageCoverLocation": null,
-      "pageDescription": "",
+      "pageDescription": "Пружинный матрас. Высота 20 см.",
       "pageCharacteristicsMedia": [],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
-      "coverDescription": "",
+      "coverDescription": "Хлопковый тик, стёганный на синтепоне",
       "layersCatalog": "",
       "tags": [
         "Пружинный",
@@ -4077,17 +4819,55 @@
         "coir"
       ],
       "features": [],
-      "gallery": [],
-      "imageUrl": "",
-      "imageAlt": "Коллекция Баланс",
-      "pageCoverDesktop": null,
-      "pageCoverMobile": null,
+      "gallery": [
+        {
+          "type": "image",
+          "alt": "Баланс — угол",
+          "src": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
+          "fallbackSrc": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
+          "sources": [
+            {
+              "type": "image/webp",
+              "src": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
+              "width": 1600
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/uploads/designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
+      "imageAlt": "Баланс — угол",
+      "pageCoverDesktop": {
+        "type": "image",
+        "alt": "Баланс — обложка",
+        "src": "/uploads/designer-balance-desktop-1bb806804ec9db54.webp",
+        "fallbackSrc": "/uploads/designer-balance-desktop-1bb806804ec9db54.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-balance-desktop-1bb806804ec9db54.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "pageCoverMobile": {
+        "type": "image",
+        "alt": "Баланс — обложка",
+        "src": "/uploads/designer-balance-mobile-1911a4667aa5f10b.webp",
+        "fallbackSrc": "/uploads/designer-balance-mobile-1911a4667aa5f10b.webp",
+        "sources": [
+          {
+            "type": "image/webp",
+            "src": "/uploads/designer-balance-mobile-1911a4667aa5f10b.webp",
+            "width": 900
+          }
+        ]
+      },
       "pageCoverLocation": null,
-      "pageDescription": "",
+      "pageDescription": "Беспружинный матрас. Высота 17 см.",
       "pageCharacteristicsMedia": [],
       "pageCharacteristicsViewerEnabled": false,
       "pageMaterials": [],
-      "coverDescription": "",
+      "coverDescription": "Хлопковый тик, стёганный на синтепоне",
       "layersCatalog": "",
       "tags": [
         "Беспружинный",
