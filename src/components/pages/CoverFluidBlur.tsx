@@ -119,7 +119,7 @@ export function CoverFluidBlur() {
       gl.uniform2f(u.u_uvScale,sx,sy);gl.uniform2f(u.u_uvOffset,(1-sx)*fraction(position[0],.5),(1-sy)*(1-fraction(position[1],.5)))
       gl.uniform2f(u.u_pixel,sx/w,sy/h);gl.uniform1f(u.u_aspect,a)
       gl.uniform2f(u.u_pointer,current.x,current.y);gl.uniform1f(u.u_time,time)
-      gl.drawArrays(gl.TRIANGLE_STRIP,0,4)
+      gl.drawArrays(gl.TRIANGLE_STRIP,0,4);gl.flush()
       view.dataset.coverFluidReady='true';view.dataset.fluidFrame=String(++frame)
     }
     const tick=(now:number)=>{
@@ -135,17 +135,33 @@ export function CoverFluidBlur() {
         paint()}
       raf=requestAnimationFrame(tick)
     }
-    const sync=()=>{if(reduce.matches){if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;holdUntil=0;paint()}
+    let lastPointerX=NaN,lastPointerY=NaN
+    const sync=()=>{if(reduce.matches){lastPointerX=NaN;lastPointerY=NaN;if(raf)cancelAnimationFrame(raf);raf=0;last=0;time=0;current.x=current.y=.5;holdUntil=0;paint()}
       else if(visible&&!document.hidden&&!lost&&!raf)raf=requestAnimationFrame(tick)}
-    const pointer=(e:PointerEvent)=>{if(reduce.matches||e.pointerType==='touch')return;holdUntil=performance.now()+pointerHoldMs;const b=host.getBoundingClientRect();current.x=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width));current.y=1-Math.min(1,Math.max(0,(e.clientY-b.top)/b.height))}
-    const leave=()=>{holdUntil=0}
+    // Safari can throttle/stop the animation callback while the hero still
+    // receives mouse events. Submit pointer-driven frames directly, and use
+    // capture plus legacy mousemove so the actual hit target cannot swallow
+    // cursor movement. The autonomous loop still owns the idle drift.
+    const pointer=(e:MouseEvent|PointerEvent)=>{
+      if(reduce.matches||('pointerType' in e && e.pointerType==='touch')||lost)return
+      const b=host.getBoundingClientRect()
+      if(!b.width||!b.height||e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)return
+      if(e.clientX===lastPointerX&&e.clientY===lastPointerY)return
+      lastPointerX=e.clientX;lastPointerY=e.clientY
+      holdUntil=performance.now()+pointerHoldMs
+      current.x=(e.clientX-b.left)/b.width
+      current.y=1-(e.clientY-b.top)/b.height
+      visible=true
+      paint();sync()
+    }
+    const leave=()=>{holdUntil=0;lastPointerX=NaN;lastPointerY=NaN}
     const onLoad=()=>{source='';paint();sync()}
     const onLost=(e:Event)=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);raf=0;delete view.dataset.coverFluidReady}
     const observer=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{rootMargin:'100px'});observer.observe(host)
     const resize=new ResizeObserver(()=>{paint();sync()});resize.observe(host)
-    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true});host.addEventListener('pointerenter',pointer,{passive:true});host.addEventListener('pointerleave',leave)
+    photo.addEventListener('load',onLoad);host.addEventListener('pointermove',pointer,{passive:true,capture:true});host.addEventListener('mousemove',pointer,{passive:true,capture:true});host.addEventListener('pointerenter',pointer,{passive:true});host.addEventListener('pointerleave',leave)
     view.addEventListener('webglcontextlost',onLost);reduce.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);paint();sync()
-    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer);host.removeEventListener('pointerenter',pointer);host.removeEventListener('pointerleave',leave);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
+    return ()=>{if(raf)cancelAnimationFrame(raf);observer.disconnect();resize.disconnect();photo.removeEventListener('load',onLoad);host.removeEventListener('pointermove',pointer,true);host.removeEventListener('mousemove',pointer,true);host.removeEventListener('pointerenter',pointer);host.removeEventListener('pointerleave',leave);view.removeEventListener('webglcontextlost',onLost);reduce.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);gl.deleteTexture(texture);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs)}
   }, [desktop])
   if(!desktop)return null
   return <canvas ref={canvas} className={styles.coverBlurVeil} data-product-cover-blur aria-hidden="true" />
