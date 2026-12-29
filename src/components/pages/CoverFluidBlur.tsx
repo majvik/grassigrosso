@@ -51,7 +51,10 @@ void main(){
   c+=texture2D(u_photo,uv+vec2(-s.x,s.y)*.71)*.08;
   c+=texture2D(u_photo,uv+vec2(s.x,-s.y)*.71)*.08;
   c+=texture2D(u_photo,uv-vec2(s.x,s.y)*.71)*.08;
-  gl_FragColor=vec4(c.rgb,field*.82);
+  // Use a premultiplied framebuffer: WebKit has composited straight-alpha
+  // WebGL canvases as premultiplied, producing bright/clipped glass edges.
+  float alpha=field*.82;
+  gl_FragColor=vec4(c.rgb*alpha,alpha);
 }`
 
 function compile(gl: WebGLRenderingContext, type: number, source: string) {
@@ -75,7 +78,7 @@ export function CoverFluidBlur() {
     const view = canvas.current, host = view?.parentElement
     const photo = host?.querySelector<HTMLImageElement>('[data-product-cover-media]')
     if (!desktop || !view || !host || !photo) return
-    const gl = view.getContext('webgl', { alpha:true, antialias:false, premultipliedAlpha:false, powerPreference:'low-power' })
+    const gl = view.getContext('webgl', { alpha:true, antialias:false, premultipliedAlpha:true, powerPreference:'low-power' })
     if (!gl) return
     const vs = compile(gl, gl.VERTEX_SHADER, VERTEX), fs = compile(gl, gl.FRAGMENT_SHADER, FRAGMENT)
     const program = gl.createProgram(), buffer = gl.createBuffer(), texture = gl.createTexture()
