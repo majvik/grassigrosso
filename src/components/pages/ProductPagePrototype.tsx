@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent as ReactPointerEvent } from 'react'
 import { createPortal } from 'react-dom'
 
 import { CatalogHelpSection, CATALOG_FAQ_ITEMS } from '@/components/catalog-page/layout'
@@ -279,8 +279,56 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
   const intentTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const galleryItems = materials
+  const breakpoint = galleryItems.length > 3 ? 1280 : 900
+  const [carousel, setCarousel] = useState(() => window.matchMedia(`(max-width: ${breakpoint}px)`).matches)
+  const galleryRef = useRef<HTMLElement>(null)
+  const dragRef = useRef<{ pointerId: number; x: number; left: number; moved: boolean } | null>(null)
+
+  useEffect(() => {
+    const media = window.matchMedia(`(max-width: ${breakpoint}px)`)
+    const sync = () => {
+      setCarousel(media.matches)
+      if (intentTimerRef.current) clearTimeout(intentTimerRef.current)
+      intentTimerRef.current = null
+      setActiveIndex(null)
+      if (!media.matches && galleryRef.current) galleryRef.current.scrollLeft = 0
+    }
+    media.addEventListener('change', sync)
+    sync()
+    return () => media.removeEventListener('change', sync)
+  }, [breakpoint])
+
+  function startDrag(event: ReactPointerEvent<HTMLElement>) {
+    const gallery = event.currentTarget
+    if (!carousel || event.pointerType !== 'mouse' || event.button !== 0 || gallery.scrollWidth <= gallery.clientWidth + 1) return
+    dragRef.current = { pointerId: event.pointerId, x: event.clientX, left: gallery.scrollLeft, moved: false }
+    event.preventDefault()
+    try { gallery.setPointerCapture(event.pointerId) } catch { /* pointer may already be released */ }
+  }
+
+  function moveDrag(event: ReactPointerEvent<HTMLElement>) {
+    const drag = dragRef.current
+    if (!drag || drag.pointerId !== event.pointerId) return
+    const delta = event.clientX - drag.x
+    if (!drag.moved && Math.abs(delta) < 5) return
+    drag.moved = true
+    event.preventDefault()
+    const gallery = event.currentTarget
+    gallery.dataset.dragging = 'true'
+    gallery.scrollLeft = drag.left - delta
+  }
+
+  function endDrag(event: ReactPointerEvent<HTMLElement>) {
+    const drag = dragRef.current
+    if (!drag || drag.pointerId !== event.pointerId) return
+    dragRef.current = null
+    const gallery = event.currentTarget
+    delete gallery.dataset.dragging
+    if (gallery.hasPointerCapture(event.pointerId)) gallery.releasePointerCapture(event.pointerId)
+  }
 
   function scheduleActive(index: number) {
+    if (carousel) return
     if (intentTimerRef.current) clearTimeout(intentTimerRef.current)
     intentTimerRef.current = setTimeout(() => setActiveIndex(index), 100)
   }
@@ -310,9 +358,19 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
   return (
     <section
       className={styles.editorialGallery}
+      ref={galleryRef}
       aria-label="Галерея деталей матраса"
+      tabIndex={carousel ? 0 : undefined}
+      data-layout={carousel ? 'carousel' : 'desktop'}
+      data-dense={galleryItems.length > 5 ? 'true' : 'false'}
+      onPointerDown={startDrag}
+      onPointerMove={moveDrag}
+      onPointerUp={endDrag}
+      onPointerCancel={endDrag}
+      onLostPointerCapture={endDrag}
+      onDragStart={(event) => { if (carousel) event.preventDefault() }}
       data-product-editorial-gallery
-      data-has-active={activeIndex === null ? 'false' : 'true'}
+      data-has-active={carousel || activeIndex === null ? 'false' : 'true'}
       onPointerLeave={clearActive}
     >
       {galleryItems.map((item, index) => {
@@ -323,15 +381,15 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
         return (
         <figure
           className={`${styles.editorialGalleryItem}${activeIndex === index ? ` ${styles.editorialGalleryItemActive}` : ''}`}
-          key={`editorial-${basename}`}
-          role="button"
-          tabIndex={0}
-          aria-expanded={activeIndex === index}
-          onClick={() => toggleActive(index)}
-          onFocus={() => setActiveIndex(index)}
-          onKeyDown={(event) => handleKeyDown(event, index)}
+          key={`editorial-${basename}-${index}`}
+          role={carousel ? undefined : 'button'}
+          tabIndex={carousel ? undefined : 0}
+          aria-expanded={carousel ? undefined : activeIndex === index}
+          onClick={() => { if (!carousel) toggleActive(index) }}
+          onFocus={() => { if (!carousel) setActiveIndex(index) }}
+          onKeyDown={(event) => { if (!carousel) handleKeyDown(event, index) }}
         >
-          <ProductMedia media={item.image} eager={index === 0} alt={title || 'Материал матраса'} slotId="product-material" sizes="(max-width: 900px) 84vw, calc(50vw - 72px)" />
+          <ProductMedia media={item.image} eager={index === 0} alt={title || 'Материал матраса'} slotId="product-material" sizes={carousel ? "(max-width: 900px) 84vw, 32vw" : "calc(50vw - 72px)"} />
           <figcaption className={styles.editorialGalleryCaption}>
             <strong>{title}</strong>
             <span className={styles.editorialGalleryCaptionLead}><TextWithBreaks text={String(lead || '')} /></span>
@@ -340,15 +398,15 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
         </figure>
         )
       })}
-      <div className={styles.editorialGalleryHitAreas} aria-hidden="true">
+      {!carousel && <div className={styles.editorialGalleryHitAreas} aria-hidden="true">
         {galleryItems.map((item, index) => (
           <span
             className={activeIndex === index ? styles.editorialGalleryHitAreaActive : undefined}
-            key={`hit-${item.image.fallbackSrc || item.image.src}`}
+            key={`hit-${item.image.fallbackSrc || item.image.src}-${index}`}
             onPointerEnter={() => scheduleActive(index)}
           />
         ))}
-      </div>
+      </div>}
     </section>
   )
 }

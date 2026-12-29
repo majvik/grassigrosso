@@ -630,6 +630,8 @@
   color: #fff;
   font-size: clamp(14px, 1.1vw, 17px);
   line-height: 1.35;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   pointer-events: none;
 }
 
@@ -694,6 +696,70 @@
   inset: 0;
   display: flex;
   gap: 16px;
+}
+
+/* Only 6+ desktop cards need a subtle scale. At 1920px and wider
+   the original 22/17px typography and padding are fully restored. */
+.editorialGallery[data-layout='desktop'][data-dense='true'] .editorialGalleryItem:not(.editorialGalleryItemActive) .editorialGalleryCaption {
+  padding: clamp(54px, calc(3.4375vw + 10px), 76px) clamp(12px, calc(1.5625vw - 8px), 22px) clamp(15px, calc(1.09375vw + 1px), 22px);
+  font-size: clamp(12.5px, calc(.703125vw + 3.5px), 17px);
+}
+
+.editorialGallery[data-layout='desktop'][data-dense='true'] .editorialGalleryItem:not(.editorialGalleryItemActive) .editorialGalleryCaption strong {
+  font-size: clamp(15px, calc(1.09375vw + 1px), 22px);
+}
+
+.editorialGallery[data-layout='carousel'] {
+  height: auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+  align-items: stretch;
+  cursor: grab;
+}
+
+.editorialGallery[data-layout='carousel']::-webkit-scrollbar { display: none; }
+
+.editorialGallery[data-layout='carousel'] .editorialGalleryItem {
+  flex: 0 0 31%;
+  width: 31%;
+  height: auto;
+  min-height: 280px;
+  aspect-ratio: 1;
+  scroll-snap-align: start;
+  will-change: auto;
+  transition: none;
+  pointer-events: auto;
+  cursor: inherit;
+}
+
+.editorialGallery[data-layout='carousel'] .editorialGalleryItem img {
+  transform: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.editorialGallery[data-layout='carousel'] .editorialGalleryCaption {
+  transform: none;
+  transition: none;
+  padding: 48px 18px 18px;
+}
+
+.editorialGallery[data-layout='carousel'] .editorialGalleryCaptionDetails {
+  max-height: none;
+  margin-top: 10px;
+  opacity: .92;
+  transform: none;
+  transition: none;
+}
+
+.editorialGallery[data-layout='carousel'][data-dragging='true'] {
+  scroll-snap-type: none;
+  cursor: grabbing;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .editorialGalleryHitAreas > span {
@@ -1172,51 +1238,15 @@
     padding: var(--prototype-panel-padding);
   }
 
-  .editorialGallery {
-    height: auto;
+  .editorialGallery[data-layout='carousel'] {
     margin-top: 56px;
     margin-right: calc(-1 * var(--space-page-x-mobile));
     padding-right: var(--space-page-x-mobile);
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-    overscroll-behavior-inline: contain;
   }
 
-  .editorialGallery::-webkit-scrollbar {
-    display: none;
-  }
-
-  .editorialGalleryItem,
-  .editorialGalleryItemActive {
-    flex: 0 0 84%;
+  .editorialGallery[data-layout='carousel'] .editorialGalleryItem {
+    flex-basis: 84%;
     width: 84%;
-    height: auto;
-    aspect-ratio: 1;
-    scroll-snap-align: start;
-    will-change: auto;
-  }
-
-  .editorialGalleryItemActive img {
-    transform: none;
-  }
-
-  .editorialGalleryCaption {
-    transform: none;
-    transition: none;
-  }
-
-  .editorialGalleryCaptionDetails {
-    max-height: 180px;
-    margin-top: 10px;
-    opacity: 0.92;
-    transform: none;
-    transition: none;
-  }
-
-  .editorialGalleryHitAreas {
-    display: none;
   }
 
   .positionCta {
