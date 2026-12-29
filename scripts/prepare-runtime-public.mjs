@@ -48,8 +48,8 @@ function expect(media, slots){
 }
 for(const product of snapshot('catalog-products').items){
   for(const role of ['Desktop','Mobile'])for(const prefix of ['pageCover','collectionPageCover'])expect(product[prefix+role],[`product-cover-${role.toLowerCase()}`])
-  for(const [i,m] of product.gallery.entries())expect(m,['catalog-card','product-slider','product-slider-wide','product-fullscreen','product-fullscreen-mobile',...(i===0?['collection-card']:[])])
-  const first=[product.pageCoverMobile,product.pageCoverDesktop,...product.gallery].find(m=>m?.type==='image'&&m.src)
+  for(const [i,m] of product.gallery.entries())expect(m,['catalog-card','product-slider','product-slider-wide','product-fullscreen','product-fullscreen-mobile'])
+  const first=[product.pageCoverDesktop,product.pageCoverMobile,...product.gallery].find(m=>m?.type==='image'&&m.src)
   expect(first,['catalog-card','collection-card'])
   for(const m of product.pageCharacteristicsMedia||[])expect(m,['product-characteristics','product-fullscreen','product-fullscreen-mobile'])
   for(const m of product.pageMaterials||[])expect(m.image,['product-material'])

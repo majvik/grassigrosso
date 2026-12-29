@@ -25,7 +25,7 @@ const expected = new Map(source.models.map(m=>{
 }))
 for (const [slug,p] of Object.entries(other)) { assert(!expected.has(slug));expected.set(slug,p) }
 const card = new Map(listing.items.map(x=>[x.slug,x]))
-assert.equal(expected.size,32);assert.equal(full.items.length,32);assert.equal(card.size,32)
+assert.equal(expected.size,30);assert.equal(full.items.length,30);assert.equal(card.size,30)
 const digest = data=>crypto.createHash('sha256').update(data).digest('hex')
 const fileURL = m=>m?.fallbackSrc||m?.src||null
 const pixels = new Map(); const claims=new Map();const allSlugs=new Set(full.items.map(x=>x.slug));assert.deepEqual(allSlugs,new Set(expected.keys()))
@@ -59,4 +59,4 @@ for (const p of full.items) {
     slots++
   }
 }
-console.log(`Verified ${slots} assigned gallery/cover positions on all 32 models against source files, exact SHA256 and decoded identities.`)
+console.log(`Verified ${slots} assigned gallery/cover positions on all 30 models against source files, exact SHA256 and decoded identities.`)

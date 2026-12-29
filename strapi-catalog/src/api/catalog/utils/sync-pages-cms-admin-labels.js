@@ -5,7 +5,6 @@ const path = require('path');
 
 const PRODUCT_PAGE_EDIT_ORDER = [
   'page_cover_desktop',
-  'page_cover_mobile',
   'page_cover_muted',
   'page_cover_location',
   'gallery',
@@ -27,7 +26,7 @@ const PRODUCT_PAGE_EDIT_ORDER = [
 ];
 
 const PRODUCT_PAGE_EDIT_ROWS = [
-  [{ name: 'page_cover_desktop', size: 6 }, { name: 'page_cover_mobile', size: 6 }],
+  [{ name: 'page_cover_desktop', size: 12 }],
   [{ name: 'page_cover_muted', size: 12 }],
   [{ name: 'page_cover_location', size: 12 }],
   [{ name: 'gallery', size: 12 }],
@@ -43,7 +42,7 @@ const PRODUCT_PAGE_EDIT_ROWS = [
   [{ name: 'page_materials', size: 12 }],
 ];
 
-const PRODUCT_HIDDEN_FIELDS = new Set(['image_url']);
+const PRODUCT_HIDDEN_FIELDS = new Set(['image_url', 'page_cover_mobile']);
 
 /**
  * Sync Content Manager edit/list labels from schema attribute displayName (Russian).
@@ -94,6 +93,10 @@ async function syncPagesCmsAdminLabels(strapi) {
           cfg.metadatas[fieldName].edit.visible = false;
           changed = true;
         }
+      }
+      if (Array.isArray(cfg.layouts.list)) {
+        const nextList = cfg.layouts.list.filter((field) => !PRODUCT_HIDDEN_FIELDS.has(field));
+        if (nextList.length !== cfg.layouts.list.length) { cfg.layouts.list = nextList; changed = true; }
       }
       const used = new Set(PRODUCT_PAGE_EDIT_ORDER);
       const remainingRows = cfg.layouts.edit

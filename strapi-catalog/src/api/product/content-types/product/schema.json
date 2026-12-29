@@ -87,7 +87,10 @@
     "sidedness": {
       "displayName": "Сторонность конструкции",
       "type": "enumeration",
-      "enum": ["двусторонний", "односторонний"]
+      "enum": [
+        "двусторонний",
+        "односторонний"
+      ]
     },
     "price_rub": {
       "displayName": "Цена (₽)",
@@ -186,17 +189,16 @@
       "component": "catalog.product-gallery-item"
     },
     "page_cover_desktop": {
-      "displayName": "Обложка страницы товара — десктоп",
+      "displayName": "Обложка страницы товара",
       "type": "media",
       "multiple": false,
       "required": false,
       "allowedTypes": [
-        "images",
-        "files"
+        "images"
       ]
     },
     "page_cover_mobile": {
-      "displayName": "Обложка страницы товара — мобильные",
+      "displayName": "Устаревшая мобильная обложка (архив)",
       "type": "media",
       "multiple": false,
       "required": false,

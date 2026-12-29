@@ -1,90 +1,60 @@
 {
-  "version": 1,
+  "version": 15,
   "models": [
     {
       "slug": "balance",
       "documentId": "e996765ef581e4325c47a8fe",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/balance/balance-hero-r03.png",
-        "sha256": "95bf2eacf83159039ff0eefb3f21fde4a59da9021aa24a7e267deb25f24d7f48",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/balance.png",
+        "sha256": "9b090dce5725065afd2f96ba2fa2c4971559935076002264ed96a16fa655e09b",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/balance/balance-gallery-01-corner.webp",
-          "sha256": "bf779b4818061ff97797a962a16b7fcb1b5c4108a97c126453921ee3fbe89f8c",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "corner",
-          "focusX": 68
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-balance-desktop-1bb806804ec9db54.webp",
-          "sha256": "1bb806804ec9db5450032bd410e45f5d435db80171ea07f3a66a70f8a5596660",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "95bf2eacf83159039ff0eefb3f21fde4a59da9021aa24a7e267deb25f24d7f48"
+          "filename": "r15-9b090dce5725065afd2f96ba.png",
+          "sha256": "9b090dce5725065afd2f96ba2fa2c4971559935076002264ed96a16fa655e09b",
+          "sourceSha256": "9b090dce5725065afd2f96ba2fa2c4971559935076002264ed96a16fa655e09b",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 6909089
         },
         "mobile": {
-          "filename": "designer-balance-mobile-1911a4667aa5f10b.webp",
-          "sha256": "1911a4667aa5f10b14bc4c4ef0f0d382be35dc4f143a532cb62c7c3cb0872190",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "95bf2eacf83159039ff0eefb3f21fde4a59da9021aa24a7e267deb25f24d7f48"
+          "filename": "r15-9b090dce5725065afd2f96ba.png",
+          "sha256": "9b090dce5725065afd2f96ba2fa2c4971559935076002264ed96a16fa655e09b",
+          "sourceSha256": "9b090dce5725065afd2f96ba2fa2c4971559935076002264ed96a16fa655e09b",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 6909089
         },
-        "gallery": [
-          {
-            "filename": "designer-balance-gallery-01-a68dcf1647f1ffc8.webp",
-            "sha256": "a68dcf1647f1ffc8d3581f2c49ef4a8c41172b6810d1cb528d0bb0081b284ecb",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "bf779b4818061ff97797a962a16b7fcb1b5c4108a97c126453921ee3fbe89f8c"
-          }
-        ]
+        "gallery": []
       }
     },
     {
       "slug": "bliss",
       "documentId": "a32158f17c3e82c26f99f925",
-      "label": "overlay",
+      "label": "none",
       "cover": {
-        "sourcePath": "assets/bliss/bliss-hero-r03.png",
-        "sha256": "6d94f7098c8fa53cedec186eaf79bb69f01ea75b0fd3020c720522952fee4097",
-        "width": 1664,
-        "height": 936,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/bliss.webp",
+        "sha256": "a02ac6178f640dda1250f8208416ef9cbc70a8f99431ea59d6a81fe355127000",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/bliss/bliss-label-r03.png",
-        "sha256": "13e98f82d3e2a6de46c7109ad6c78da3be09609894d1b67a1bd41389a43f3994",
-        "width": 4992,
-        "height": 2808,
-        "format": "png"
-      },
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-bliss-desktop-6e7574c0bf73d453.webp",
-          "sha256": "6e7574c0bf73d453f658791dd3d2a9ee4b4343633f100f374ea645e9087ca144",
-          "width": 1664,
-          "height": 713,
-          "sourceSha256": "6d94f7098c8fa53cedec186eaf79bb69f01ea75b0fd3020c720522952fee4097"
+          "filename": "r15-a02ac6178f640dda1250f820.webp",
+          "sha256": "a02ac6178f640dda1250f8208416ef9cbc70a8f99431ea59d6a81fe355127000",
+          "sourceSha256": "a02ac6178f640dda1250f8208416ef9cbc70a8f99431ea59d6a81fe355127000",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1202182
         },
         "mobile": {
-          "filename": "designer-bliss-mobile-5331c268f0304ac2.webp",
-          "sha256": "5331c268f0304ac2aec6bbba2a2b3bd739cf2f5e6abc286d4eaddd55bd98ceb8",
-          "width": 936,
-          "height": 936,
-          "sourceSha256": "6d94f7098c8fa53cedec186eaf79bb69f01ea75b0fd3020c720522952fee4097"
+          "filename": "r15-a02ac6178f640dda1250f820.webp",
+          "sha256": "a02ac6178f640dda1250f8208416ef9cbc70a8f99431ea59d6a81fe355127000",
+          "sourceSha256": "a02ac6178f640dda1250f8208416ef9cbc70a8f99431ea59d6a81fe355127000",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1202182
         },
         "gallery": []
       }
@@ -94,29 +64,26 @@
       "documentId": "idwi3r5dfmnh7b8druhzvzgy",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/orient/orient-hero-r03.png",
-        "sha256": "469de5480838d084b29329983529bfcb35084913e68ee2d69553a6bf13a86179",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/orient.webp",
+        "sha256": "4af27de69620ca34b3c225829f87edc290e201c547743db42991102e0c0c1326",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-orient-desktop-f5f7fb3328132420.webp",
-          "sha256": "f5f7fb3328132420cfba80dddae9fe3a4269374fd5c3384dcb81f74336395c6f",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "469de5480838d084b29329983529bfcb35084913e68ee2d69553a6bf13a86179"
+          "filename": "r15-4af27de69620ca34b3c22582.webp",
+          "sha256": "4af27de69620ca34b3c225829f87edc290e201c547743db42991102e0c0c1326",
+          "sourceSha256": "4af27de69620ca34b3c225829f87edc290e201c547743db42991102e0c0c1326",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 775812
         },
         "mobile": {
-          "filename": "designer-orient-mobile-32ac4715180a486b.webp",
-          "sha256": "32ac4715180a486b2d1bbd3ede99c906fb7cbb0ee6ee03f663a991bc21931e35",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "469de5480838d084b29329983529bfcb35084913e68ee2d69553a6bf13a86179"
+          "filename": "r15-4af27de69620ca34b3c22582.webp",
+          "sha256": "4af27de69620ca34b3c225829f87edc290e201c547743db42991102e0c0c1326",
+          "sourceSha256": "4af27de69620ca34b3c225829f87edc290e201c547743db42991102e0c0c1326",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 775812
         },
         "gallery": []
       }
@@ -126,35 +93,26 @@
       "documentId": "z8vbe3etuspz9hbev61r0muq",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/orient-plus/orient-plus-hero-r02.png",
-        "sha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19",
-        "width": 1664,
-        "height": 936,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 911,
-          "top": 536,
-          "width": 142,
-          "height": 118
-        }
+        "sourcePath": "covers/orient-plus.webp",
+        "sha256": "1e938d5443c3321f60111fc840d3a77ab78759e8a3052a3ad127c3b75a2fc4f4",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-orient-plus-desktop-4c75a8761f89a672.webp",
-          "sha256": "4c75a8761f89a6726816b4f597184f94034ebe7f813ba61f4f28f0a252b6c50d",
-          "width": 1664,
-          "height": 713,
-          "sourceSha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19"
+          "filename": "r15-1e938d5443c3321f60111fc8.webp",
+          "sha256": "1e938d5443c3321f60111fc840d3a77ab78759e8a3052a3ad127c3b75a2fc4f4",
+          "sourceSha256": "1e938d5443c3321f60111fc840d3a77ab78759e8a3052a3ad127c3b75a2fc4f4",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 802588
         },
         "mobile": {
-          "filename": "designer-orient-plus-mobile-642e233d30769b06.webp",
-          "sha256": "642e233d30769b06f0350152f6364e477994dade13ac471411cc8fa68f0806d0",
-          "width": 936,
-          "height": 936,
-          "sourceSha256": "43e6886ec4c953f7c31e6c8f7621c8fa2f5c5fdab75017bff8d4d1ef94d38d19"
+          "filename": "r15-1e938d5443c3321f60111fc8.webp",
+          "sha256": "1e938d5443c3321f60111fc840d3a77ab78759e8a3052a3ad127c3b75a2fc4f4",
+          "sourceSha256": "1e938d5443c3321f60111fc840d3a77ab78759e8a3052a3ad127c3b75a2fc4f4",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 802588
         },
         "gallery": []
       }
@@ -164,49 +122,28 @@
       "documentId": "7f610421c5c90d1f309cdefa",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/balance-comfort/balance-comfort-hero-r03.png",
-        "sha256": "c9de285297b50deb8c88f739b1a73810eaf5e3ae8c2c22154c8014fe8e091680",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/balance-comfort.webp",
+        "sha256": "4442d00e8849bd567ff0a9aa89cef2c498cf8ee661b843ba7a876a02e45b03cf",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/balance-comfort/balance-comfort-gallery-01-corner.webp",
-          "sha256": "f4bbd6907d3d739e3be4a6d4845296aa340b20248ed70f7d9c0c7e95b52eeb26",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "corner",
-          "focusX": 65
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-balance-comfort-desktop-bbbc9b5fb88a93a8.webp",
-          "sha256": "bbbc9b5fb88a93a8154c51ee7002c545b1b36760c82b650cbc54c63f5f2db6eb",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "c9de285297b50deb8c88f739b1a73810eaf5e3ae8c2c22154c8014fe8e091680"
+          "filename": "r15-4442d00e8849bd567ff0a9aa.webp",
+          "sha256": "4442d00e8849bd567ff0a9aa89cef2c498cf8ee661b843ba7a876a02e45b03cf",
+          "sourceSha256": "4442d00e8849bd567ff0a9aa89cef2c498cf8ee661b843ba7a876a02e45b03cf",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 3866370
         },
         "mobile": {
-          "filename": "designer-balance-comfort-mobile-6df78b409299a5a7.webp",
-          "sha256": "6df78b409299a5a721f8da4333432bc06ebb1ad6d76b4f262f21e1f315951371",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "c9de285297b50deb8c88f739b1a73810eaf5e3ae8c2c22154c8014fe8e091680"
+          "filename": "r15-4442d00e8849bd567ff0a9aa.webp",
+          "sha256": "4442d00e8849bd567ff0a9aa89cef2c498cf8ee661b843ba7a876a02e45b03cf",
+          "sourceSha256": "4442d00e8849bd567ff0a9aa89cef2c498cf8ee661b843ba7a876a02e45b03cf",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 3866370
         },
-        "gallery": [
-          {
-            "filename": "designer-balance-comfort-gallery-01-030a375d50ab323e.webp",
-            "sha256": "030a375d50ab323e244e81bdf1f33a32aa4db85388bcd8e49f198cf78a612966",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "f4bbd6907d3d739e3be4a6d4845296aa340b20248ed70f7d9c0c7e95b52eeb26"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -214,55 +151,28 @@
       "documentId": "nr6dz83tzwo7seolygjacfap",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/grand/grand-hero-r04.png",
-        "sha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0",
-        "width": 2240,
-        "height": 1260,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 974,
-          "top": 694,
-          "width": 191,
-          "height": 163
-        }
+        "sourcePath": "covers/grand.webp",
+        "sha256": "583d0986ec14a2ce6f7bcc665721f196a118b7b67dfc9cbd62182d32d84c8fe8",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/grand/grand-gallery-03-medium.png",
-          "sha256": "183d2a88831e6ff26f6de246589ae28dd65d3c8e0a2575d2ba74c8d42882d9a8",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "medium",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-grand-desktop-feffe4ba2abfadb9.webp",
-          "sha256": "feffe4ba2abfadb9a577177c1a30bdb2fc457036573b7e742341a4170f8d3d4f",
-          "width": 2240,
-          "height": 960,
-          "sourceSha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0"
+          "filename": "r15-583d0986ec14a2ce6f7bcc66.webp",
+          "sha256": "583d0986ec14a2ce6f7bcc665721f196a118b7b67dfc9cbd62182d32d84c8fe8",
+          "sourceSha256": "583d0986ec14a2ce6f7bcc665721f196a118b7b67dfc9cbd62182d32d84c8fe8",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1103874
         },
         "mobile": {
-          "filename": "designer-grand-mobile-04e95eda30c036d9.webp",
-          "sha256": "04e95eda30c036d927599ea6b778381a318c0586bfdc0a7652df466e3c735449",
-          "width": 1260,
-          "height": 1260,
-          "sourceSha256": "eaa62c4b78919ead0a284b819fe429d3df1addff522ccc01e7a0fd54e49305f0"
+          "filename": "r15-583d0986ec14a2ce6f7bcc66.webp",
+          "sha256": "583d0986ec14a2ce6f7bcc665721f196a118b7b67dfc9cbd62182d32d84c8fe8",
+          "sourceSha256": "583d0986ec14a2ce6f7bcc665721f196a118b7b67dfc9cbd62182d32d84c8fe8",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1103874
         },
-        "gallery": [
-          {
-            "filename": "designer-grand-gallery-01-adb87be786d2da6f.webp",
-            "sha256": "adb87be786d2da6f02238340d8668f2be40a48226d9a644d4cdc249562e94805",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "183d2a88831e6ff26f6de246589ae28dd65d3c8e0a2575d2ba74c8d42882d9a8"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -270,49 +180,28 @@
       "documentId": "eccdrbwq43uwlx384oidf2bl",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/ortofoam-standard/ortofoam-standard-hero-r01.png",
-        "sha256": "8c3b99906374d066723587dfaed30981de42cb07f4b1ef4fa269c44bcace5b92",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/orto-foam-16.webp",
+        "sha256": "fedc3ca22b5d073ee4e48744b7f57d0539c7d42691e8df328b2039d81ced19ff",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/orto-foam-16/orto-foam-16-wide-r02.png",
-          "sha256": "e3e4ffe7a5cb9d22347bdc2b45e8db091506b30f686eb9ccb7fbf1f5d5c47149",
-          "width": 1664,
-          "height": 936,
-          "format": "png",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-ortofoam-standard-desktop-e8982312fc6a2608.webp",
-          "sha256": "e8982312fc6a260820903eb209480cc4959e2d25c64f1a5d8d3e12b2cef4c0da",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "8c3b99906374d066723587dfaed30981de42cb07f4b1ef4fa269c44bcace5b92"
+          "filename": "r15-fedc3ca22b5d073ee4e48744.webp",
+          "sha256": "fedc3ca22b5d073ee4e48744b7f57d0539c7d42691e8df328b2039d81ced19ff",
+          "sourceSha256": "fedc3ca22b5d073ee4e48744b7f57d0539c7d42691e8df328b2039d81ced19ff",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1114428
         },
         "mobile": {
-          "filename": "designer-ortofoam-standard-mobile-335e35b6f86f8031.webp",
-          "sha256": "335e35b6f86f803187dfb5510cef3e1b750cf022b5ad6a90e6ca96cbe8165673",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "8c3b99906374d066723587dfaed30981de42cb07f4b1ef4fa269c44bcace5b92"
+          "filename": "r15-fedc3ca22b5d073ee4e48744.webp",
+          "sha256": "fedc3ca22b5d073ee4e48744b7f57d0539c7d42691e8df328b2039d81ced19ff",
+          "sourceSha256": "fedc3ca22b5d073ee4e48744b7f57d0539c7d42691e8df328b2039d81ced19ff",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1114428
         },
-        "gallery": [
-          {
-            "filename": "designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp",
-            "sha256": "be7a3154519436fb3d03980b48159782309fb7a0585954ee4de300d712373116",
-            "width": 1664,
-            "height": 936,
-            "sourceSha256": "e3e4ffe7a5cb9d22347bdc2b45e8db091506b30f686eb9ccb7fbf1f5d5c47149"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -320,55 +209,28 @@
       "documentId": "fni720x5u2s9393dwc2p6ok6",
       "label": "overlay",
       "cover": {
-        "sourcePath": "assets/ortofoam-plus/ortofoam-plus-hero-r02.png",
-        "sha256": "f380d7bb60a9d1813893be5a431e436fd4ca1a674b390dc720549916edc432d0",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/orto-foam-20.webp",
+        "sha256": "d2aa8119878a4ecb351c14dad7364c6a1cc5cdbd13b65600fc707e3e34eb3314",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/ortofoam-plus/ortofoam-plus-label-r01.png",
-        "sha256": "db0a5f60e820b8cd3fe6fa0f35d7274d15ad77ee7b0f08e0ff54ac08cec8d97c",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [
-        {
-          "sourcePath": "assets/ortofoam-plus/ortofoam-plus-gallery-02-wide.webp",
-          "sha256": "77c42ea646db9e9e7ac0ec8f8511cca020a01a67756505a72c735af5b048e4a7",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-ortofoam-plus-desktop-7df4523effa2665b.webp",
-          "sha256": "7df4523effa2665b2951f7a895ce33d5de0215420306a01dd4f452b434b5f159",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "f380d7bb60a9d1813893be5a431e436fd4ca1a674b390dc720549916edc432d0"
+          "filename": "r15-ec9ae8767c86ca150ec7ce71.webp",
+          "sha256": "ec9ae8767c86ca150ec7ce7175e8ca90c8d257594f6f63d0d7127b52b758d461",
+          "sourceSha256": "d2aa8119878a4ecb351c14dad7364c6a1cc5cdbd13b65600fc707e3e34eb3314",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 999800
         },
         "mobile": {
-          "filename": "designer-ortofoam-plus-mobile-e64b9c3037d5e485.webp",
-          "sha256": "e64b9c3037d5e485bf469f826d13441af80d96d6bea2c6d364c258d3550b9672",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "f380d7bb60a9d1813893be5a431e436fd4ca1a674b390dc720549916edc432d0"
+          "filename": "r15-ec9ae8767c86ca150ec7ce71.webp",
+          "sha256": "ec9ae8767c86ca150ec7ce7175e8ca90c8d257594f6f63d0d7127b52b758d461",
+          "sourceSha256": "d2aa8119878a4ecb351c14dad7364c6a1cc5cdbd13b65600fc707e3e34eb3314",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 999800
         },
-        "gallery": [
-          {
-            "filename": "designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp",
-            "sha256": "133de9ef53450fa6506a8c00e0b62ca766e7b0af56ba7fdc869ff2152855e88b",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "77c42ea646db9e9e7ac0ec8f8511cca020a01a67756505a72c735af5b048e4a7"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -376,35 +238,26 @@
       "documentId": "gwp2ztuz21c0dmush31jkvjl",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/sky-foam/sky-foam-hero-r01.png",
-        "sha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 1076,
-          "top": 368,
-          "width": 304,
-          "height": 164
-        }
+        "sourcePath": "covers/sky-foam.webp",
+        "sha256": "25e0f33b42e784baa6a0f1cee009de37e32e20743e5c3651ba1ae61e42f557fc",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-sky-foam-desktop-b089f2c57106f6f5.webp",
-          "sha256": "b089f2c57106f6f5fe1520f3b623d0d1b57c1fe7e8f5aee938a2b5c6bca56f20",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76"
+          "filename": "r15-25e0f33b42e784baa6a0f1ce.webp",
+          "sha256": "25e0f33b42e784baa6a0f1cee009de37e32e20743e5c3651ba1ae61e42f557fc",
+          "sourceSha256": "25e0f33b42e784baa6a0f1cee009de37e32e20743e5c3651ba1ae61e42f557fc",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1574214
         },
         "mobile": {
-          "filename": "designer-sky-foam-mobile-6e7d0940d5f11e14.webp",
-          "sha256": "6e7d0940d5f11e146bdf22e8fb11519af0eaf1c652c18acf732f13ba837beae2",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "5026a59f7ebeff27e2d6824332a4a6b2dc5b61c913dc282efb9f6be76ec73c76"
+          "filename": "r15-25e0f33b42e784baa6a0f1ce.webp",
+          "sha256": "25e0f33b42e784baa6a0f1cee009de37e32e20743e5c3651ba1ae61e42f557fc",
+          "sourceSha256": "25e0f33b42e784baa6a0f1cee009de37e32e20743e5c3651ba1ae61e42f557fc",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1574214
         },
         "gallery": []
       }
@@ -412,37 +265,28 @@
     {
       "slug": "hard-format",
       "documentId": "pgq7dru1vxa1og4tiejb08nj",
-      "label": "overlay",
+      "label": "none",
       "cover": {
-        "sourcePath": "assets/hard-format/hard-format-hero-r02.png",
-        "sha256": "e027561007bc88d30f528e25560cea87ac1295f090f557d6758b66f79e3810a4",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/hard-format.webp",
+        "sha256": "d29202c82047355218b8bad738769254ebfa019b1e0b423386d12f64cbbe7ffa",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/hard-format/hard-format-label-r01.png",
-        "sha256": "8c498cb403244cf83d4a7559ba35c40a69e0ce94ea0e1ee860c7d630f2882a15",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-hard-format-desktop-2ace76289032e798.webp",
-          "sha256": "2ace76289032e7984844bda5eb4834ef842e08816bafbe2b1829136b9cf37a05",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "e027561007bc88d30f528e25560cea87ac1295f090f557d6758b66f79e3810a4"
+          "filename": "r15-d29202c82047355218b8bad7.webp",
+          "sha256": "d29202c82047355218b8bad738769254ebfa019b1e0b423386d12f64cbbe7ffa",
+          "sourceSha256": "d29202c82047355218b8bad738769254ebfa019b1e0b423386d12f64cbbe7ffa",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 696858
         },
         "mobile": {
-          "filename": "designer-hard-format-mobile-8a30455cd1abac83.webp",
-          "sha256": "8a30455cd1abac8346f87e3b19b705fb73abe2beba270639dedd69be18fb1e1c",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "e027561007bc88d30f528e25560cea87ac1295f090f557d6758b66f79e3810a4"
+          "filename": "r15-d29202c82047355218b8bad7.webp",
+          "sha256": "d29202c82047355218b8bad738769254ebfa019b1e0b423386d12f64cbbe7ffa",
+          "sourceSha256": "d29202c82047355218b8bad738769254ebfa019b1e0b423386d12f64cbbe7ffa",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 696858
         },
         "gallery": []
       }
@@ -452,81 +296,28 @@
       "documentId": "n8bh382mzxw6n7trsk3xxzq8",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/evolution/evolution-hero-r01.png",
-        "sha256": "c832abf061bf3968c788494a2aa46c4c239140c389a5576b1848980cd6d0ce9a",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/evolution.webp",
+        "sha256": "584e88e22e4c4efed5f16505299c906bbeffda2b5ac7e4ce47689ab07658ed10",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/evolution/evolution-gallery-04-wide.webp",
-          "sha256": "71108eb3732cc7feda24aa9a826079ec0064f5cde03b3385f5c0d5f96c6bec06",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/evolution/evolution-gallery-03-medium.webp",
-          "sha256": "93651cf382ef42e05fbbccf372665d4887886a5c650d98bb4e07fb9ff29951fe",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "medium",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/evolution/evolution-gallery-02-corner.webp",
-          "sha256": "a0611d26a1d742e1c16c9616d04d7b43dcbfe3da6093934f9a2e0abd94555ffb",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "corner",
-          "focusX": 54
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-evolution-desktop-e5f2bfc62d455079.webp",
-          "sha256": "e5f2bfc62d455079ad01f63335d57cb5e2ca2166b0ea4b49a2ef6ac80e7e2485",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "c832abf061bf3968c788494a2aa46c4c239140c389a5576b1848980cd6d0ce9a"
+          "filename": "r15-584e88e22e4c4efed5f16505.webp",
+          "sha256": "584e88e22e4c4efed5f16505299c906bbeffda2b5ac7e4ce47689ab07658ed10",
+          "sourceSha256": "584e88e22e4c4efed5f16505299c906bbeffda2b5ac7e4ce47689ab07658ed10",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 918314
         },
         "mobile": {
-          "filename": "designer-evolution-mobile-63af13e2e7d017cc.webp",
-          "sha256": "63af13e2e7d017cc6ddc51ed0bf989b7594aceb301cb99703a0477164c6abdbd",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "c832abf061bf3968c788494a2aa46c4c239140c389a5576b1848980cd6d0ce9a"
+          "filename": "r15-584e88e22e4c4efed5f16505.webp",
+          "sha256": "584e88e22e4c4efed5f16505299c906bbeffda2b5ac7e4ce47689ab07658ed10",
+          "sourceSha256": "584e88e22e4c4efed5f16505299c906bbeffda2b5ac7e4ce47689ab07658ed10",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 918314
         },
-        "gallery": [
-          {
-            "filename": "designer-evolution-gallery-01-baa43a454a41320f.webp",
-            "sha256": "baa43a454a41320f5e6060b4bffa7812a5bfa313fbdb38c339b2b7a0090bb871",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "71108eb3732cc7feda24aa9a826079ec0064f5cde03b3385f5c0d5f96c6bec06"
-          },
-          {
-            "filename": "designer-evolution-gallery-02-617d2c478fec9b89.webp",
-            "sha256": "617d2c478fec9b89d3763d3ba7d84f1933c40531895fe1d4a1095f992a3ec121",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "93651cf382ef42e05fbbccf372665d4887886a5c650d98bb4e07fb9ff29951fe"
-          },
-          {
-            "filename": "designer-evolution-gallery-03-44d243631d10f9d3.webp",
-            "sha256": "44d243631d10f9d3a5b97e84957433f09e0f161c68ac296215f19c1568f4070c",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "a0611d26a1d742e1c16c9616d04d7b43dcbfe3da6093934f9a2e0abd94555ffb"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -534,35 +325,26 @@
       "documentId": "fl7z85pbvsd17087xrirunn5",
       "label": "overlay",
       "cover": {
-        "sourcePath": "assets/galaksi/galaksi-hero-r01.png",
-        "sha256": "a98be1d648b4fce3fa766a4210b85d8c923ba7db17d2c47ac2843c873226fdbf",
-        "width": 2240,
-        "height": 1260,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/galaxi.webp",
+        "sha256": "20de1dc9b55e5b21bd900781039afc5c2825582f5985d6c261d31340141e8748",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/galaksi/galaksi-label-r02.png",
-        "sha256": "7b67a4a3f2614e928fd1b25b94cc8c62842705d51e633ecad1cb55b65caf24d4",
-        "width": 2240,
-        "height": 1260,
-        "format": "png"
-      },
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-galaksi-desktop-e1d9e4a88175ccde.webp",
-          "sha256": "e1d9e4a88175ccde845191eb1b17eb54638c0c9cb953403cc73e211570ab0f3f",
-          "width": 2240,
-          "height": 960,
-          "sourceSha256": "a98be1d648b4fce3fa766a4210b85d8c923ba7db17d2c47ac2843c873226fdbf"
+          "filename": "r15-441f3f63deb6a386af4369c9.webp",
+          "sha256": "441f3f63deb6a386af4369c9ea46409819d95152888098622d9f620a3157b8af",
+          "sourceSha256": "20de1dc9b55e5b21bd900781039afc5c2825582f5985d6c261d31340141e8748",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1098258
         },
         "mobile": {
-          "filename": "designer-galaksi-mobile-5ee1cd148c13cbf3.webp",
-          "sha256": "5ee1cd148c13cbf3487cd03752cd1ed8c8b4e43e886f9d1affe5c879b61ea3b0",
-          "width": 1260,
-          "height": 1260,
-          "sourceSha256": "a98be1d648b4fce3fa766a4210b85d8c923ba7db17d2c47ac2843c873226fdbf"
+          "filename": "r15-441f3f63deb6a386af4369c9.webp",
+          "sha256": "441f3f63deb6a386af4369c9ea46409819d95152888098622d9f620a3157b8af",
+          "sourceSha256": "20de1dc9b55e5b21bd900781039afc5c2825582f5985d6c261d31340141e8748",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1098258
         },
         "gallery": []
       }
@@ -572,71 +354,28 @@
       "documentId": "z1fhmenv18ji0s1dpsi8gvhd",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/davos/davos-hero-r01.png",
-        "sha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac",
-        "width": 1824,
-        "height": 1026,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 597,
-          "top": 483,
-          "width": 252,
-          "height": 183
-        }
+        "sourcePath": "covers/davos.png",
+        "sha256": "5a5288f0adaf7855d2963881403cddb701835740a950f92a6294bec48a6a26f3",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/davos/davos-gallery-02-top.png",
-          "sha256": "2b4f0a5e078392d606a1d7f0bc6cb22508a500c7c21673168d3756d71c7013b3",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "top",
-          "focusX": 65
-        },
-        {
-          "sourcePath": "assets/davos/davos-gallery-01-corner.webp",
-          "sha256": "8ee7f6950103eb898abe2af836fa18de7e4a55e7f0c6d51a66517dcb37d55e6d",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "corner",
-          "focusX": 58
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-davos-desktop-f58c00d99a591926.webp",
-          "sha256": "f58c00d99a5919265b6e1c41a99534bec218494f458211d7a604452f7b4d1040",
-          "width": 1824,
-          "height": 782,
-          "sourceSha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac"
+          "filename": "r15-5a5288f0adaf7855d2963881.png",
+          "sha256": "5a5288f0adaf7855d2963881403cddb701835740a950f92a6294bec48a6a26f3",
+          "sourceSha256": "5a5288f0adaf7855d2963881403cddb701835740a950f92a6294bec48a6a26f3",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 8589930
         },
         "mobile": {
-          "filename": "designer-davos-mobile-8f223ab55f3a6477.webp",
-          "sha256": "8f223ab55f3a6477d3c16492ac416bb1ed0944706adfbde46de4626e0c75fa25",
-          "width": 1026,
-          "height": 1026,
-          "sourceSha256": "fd2ede072a885f859887127c8106c1e078ef33121e03f2016b8f4b5cfcad40ac"
+          "filename": "r15-5a5288f0adaf7855d2963881.png",
+          "sha256": "5a5288f0adaf7855d2963881403cddb701835740a950f92a6294bec48a6a26f3",
+          "sourceSha256": "5a5288f0adaf7855d2963881403cddb701835740a950f92a6294bec48a6a26f3",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 8589930
         },
-        "gallery": [
-          {
-            "filename": "designer-davos-gallery-01-3e38c0d19593ea62.webp",
-            "sha256": "3e38c0d19593ea62a15f576219479e81c1ed3354927dd0d297742d032be98031",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "2b4f0a5e078392d606a1d7f0bc6cb22508a500c7c21673168d3756d71c7013b3"
-          },
-          {
-            "filename": "designer-davos-gallery-02-ab35ab44ef3f7499.webp",
-            "sha256": "ab35ab44ef3f74993ca865fdd8179270d62e25706b67f6ee0edb14b2005853de",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "8ee7f6950103eb898abe2af836fa18de7e4a55e7f0c6d51a66517dcb37d55e6d"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -644,103 +383,28 @@
       "documentId": "s3k70cbxrlg1knj6cn6jujcw",
       "label": "overlay",
       "cover": {
-        "sourcePath": "assets/davos-mix/davos-mix-hero-r01.png",
-        "sha256": "8b7f32ce322f332a2338c59f22f901a4aa5e709d127d6f47c15311bd5cab5046",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/davos-mix.webp",
+        "sha256": "9c16d143a146d46446d37ba35f4c02eedee502fea9404909c24161083f1c53a1",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/davos-mix/davos-mix-label-r02.png",
-        "sha256": "84bae45943ea611630b5d48759152748fe5322dd0e23e6e7a8bd31113b46be2f",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [
-        {
-          "sourcePath": "assets/davos-mix/davos-mix-gallery-02-corner.webp",
-          "sha256": "b09e56cf3539f453dcfea7722ded83ad27328e24ac0e6569aa7403e99795bc73",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "corner",
-          "focusX": 65
-        },
-        {
-          "sourcePath": "assets/davos-mix/davos-mix-gallery-12-top.webp",
-          "sha256": "780c1dd98162a84d996e2b74b364a41fffcf070593bfaecddf1f735a5dac8679",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "top",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/davos-mix/davos-mix-gallery-07-side.webp",
-          "sha256": "cf6db10193959430d7f5b076b697c4025e29df258b77de4802e60c6177f07b60",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 38
-        },
-        {
-          "sourcePath": "assets/davos-mix/davos-mix-gallery-16-wide.png",
-          "sha256": "86c5a8c7a308a99f92f0e04ecd048a07635df569140f26390601034c7bb593de",
-          "width": 2048,
-          "height": 1152,
-          "format": "png",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-davos-mix-desktop-00e491f0c35a19fd.webp",
-          "sha256": "00e491f0c35a19fd3aee4cc75995ac10dbce925b04571ae0950a87f7594058dd",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "8b7f32ce322f332a2338c59f22f901a4aa5e709d127d6f47c15311bd5cab5046"
+          "filename": "r15-9e31b081038aeaadaef9c519.webp",
+          "sha256": "9e31b081038aeaadaef9c519237ede6bd58b6106f243c4782ed85c076d646454",
+          "sourceSha256": "9c16d143a146d46446d37ba35f4c02eedee502fea9404909c24161083f1c53a1",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 929550
         },
         "mobile": {
-          "filename": "designer-davos-mix-mobile-84d730ff6477e386.webp",
-          "sha256": "84d730ff6477e386419eb3cbefbabb03a382a3e6a649b7fd5710c163149233fb",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "8b7f32ce322f332a2338c59f22f901a4aa5e709d127d6f47c15311bd5cab5046"
+          "filename": "r15-9e31b081038aeaadaef9c519.webp",
+          "sha256": "9e31b081038aeaadaef9c519237ede6bd58b6106f243c4782ed85c076d646454",
+          "sourceSha256": "9c16d143a146d46446d37ba35f4c02eedee502fea9404909c24161083f1c53a1",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 929550
         },
-        "gallery": [
-          {
-            "filename": "designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
-            "sha256": "b0b199c7f7c60a8b90c90a8668e4b20294fffd6cac6368807a9a3b7f281d128a",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "b09e56cf3539f453dcfea7722ded83ad27328e24ac0e6569aa7403e99795bc73"
-          },
-          {
-            "filename": "designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
-            "sha256": "72e86b62cef85c73974c3294533b5ee04022acf17b8525e0e35b87ca40f45cf3",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "780c1dd98162a84d996e2b74b364a41fffcf070593bfaecddf1f735a5dac8679"
-          },
-          {
-            "filename": "designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
-            "sha256": "7e744a6e5999aababa67a2903c1811d312317ff8e521b536cf30fea8c007042f",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "cf6db10193959430d7f5b076b697c4025e29df258b77de4802e60c6177f07b60"
-          },
-          {
-            "filename": "designer-davos-mix-gallery-04-130502114e73b797.webp",
-            "sha256": "130502114e73b7977b000525588e8ff18c90bad594e0d4209ce5f24ebe26b54d",
-            "width": 2048,
-            "height": 1152,
-            "sourceSha256": "86c5a8c7a308a99f92f0e04ecd048a07635df569140f26390601034c7bb593de"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -748,175 +412,57 @@
       "documentId": "z5ozppncye1hpojg8qf7hiva",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/discovery/discovery-hero-r01.png",
-        "sha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13",
-        "width": 2240,
-        "height": 1260,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 1299,
-          "top": 554,
-          "width": 202,
-          "height": 174
-        }
+        "sourcePath": "covers/discovery.webp",
+        "sha256": "8a2d977bd130f84e78c5f94fc22ed3cc2a9705a6f9c56b4e50f481c05e825403",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/discovery/discovery-gallery-414-wide.png",
-          "sha256": "3791af8959e0e19808ff4b22094d7c030e2b4d477a5c9c7d23c197b0352ca7ee",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "wide",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/discovery/discovery-gallery-204-corner.png",
-          "sha256": "3c28a7bcf805a2e851f02d42b9ac197c48747cd9fef9c00cfd73c9eb74ce3b1f",
-          "width": 1248,
-          "height": 702,
-          "format": "png",
-          "type": "corner",
-          "focusX": 58
-        },
-        {
-          "sourcePath": "assets/discovery/discovery-gallery-1566-top.png",
-          "sha256": "b493e61ad7141a0217bc878e23498d59f530156e8a885d8ed78318c296f9c463",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "top",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-discovery-desktop-93df0a9b082d75ba.webp",
-          "sha256": "93df0a9b082d75ba06243a5cb9e161e41513ef2fffd54c70e33ce623aa09e064",
-          "width": 2240,
-          "height": 960,
-          "sourceSha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13"
+          "filename": "r15-8a2d977bd130f84e78c5f94f.webp",
+          "sha256": "8a2d977bd130f84e78c5f94fc22ed3cc2a9705a6f9c56b4e50f481c05e825403",
+          "sourceSha256": "8a2d977bd130f84e78c5f94fc22ed3cc2a9705a6f9c56b4e50f481c05e825403",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 522464
         },
         "mobile": {
-          "filename": "designer-discovery-mobile-5c5859b576eb8652.webp",
-          "sha256": "5c5859b576eb86520fd5293402cf02cbd1163d7ed993ef7e49c07761c7836adc",
-          "width": 1260,
-          "height": 1260,
-          "sourceSha256": "f8926405877c15d19713425b75992ee2c3cc14f1a63e2669b404a24633724d13"
+          "filename": "r15-8a2d977bd130f84e78c5f94f.webp",
+          "sha256": "8a2d977bd130f84e78c5f94fc22ed3cc2a9705a6f9c56b4e50f481c05e825403",
+          "sourceSha256": "8a2d977bd130f84e78c5f94fc22ed3cc2a9705a6f9c56b4e50f481c05e825403",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 522464
         },
-        "gallery": [
-          {
-            "filename": "designer-discovery-gallery-01-65413b38c0367193.webp",
-            "sha256": "65413b38c0367193e58a26895080676eaa7a6b57c96ea4c1c59f92670a0d3c6c",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "3791af8959e0e19808ff4b22094d7c030e2b4d477a5c9c7d23c197b0352ca7ee"
-          },
-          {
-            "filename": "designer-discovery-gallery-02-0686ffc935340a9c.webp",
-            "sha256": "0686ffc935340a9cd575fe9fa9d083d6d556f8c6357f79b68abaf799c4fe0f04",
-            "width": 1248,
-            "height": 702,
-            "sourceSha256": "3c28a7bcf805a2e851f02d42b9ac197c48747cd9fef9c00cfd73c9eb74ce3b1f"
-          },
-          {
-            "filename": "designer-discovery-gallery-03-9862bf425d218ac5.webp",
-            "sha256": "9862bf425d218ac544eb8ec1a2d5d3a0d0b1047bc32a2c1a4b60482489f40f48",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "b493e61ad7141a0217bc878e23498d59f530156e8a885d8ed78318c296f9c463"
-          }
-        ]
+        "gallery": []
       }
     },
     {
       "slug": "imperio",
       "documentId": "kbigzzreeegvtrfot8cztl50",
-      "label": "overlay",
+      "label": "none",
       "cover": {
-        "sourcePath": "assets/imperio/imperio-hero-r01.png",
-        "sha256": "986ff08d729467237b0b0160071367c2d4fa66535ca88a77d9fedb767e580d5a",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/imperio.webp",
+        "sha256": "c6dfb704aca5520d0acd8f4122a464f35118f37075bffb2be3ca80f0de208fe0",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/imperio/imperio-label-r02.png",
-        "sha256": "bd0d1f4dcae8e875849b7ddf54cd947aa35389640f344540ab2d505804513dab",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [
-        {
-          "sourcePath": "assets/imperio/imperio-gallery-02-side.webp",
-          "sha256": "23e17eaa242fba6ee9c9cb1880b2ba395277a3c3b3ac60f5aaf4a448b568211d",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 26
-        },
-        {
-          "sourcePath": "assets/imperio/imperio-gallery-01-medium.webp",
-          "sha256": "f8fd8094e6ebdcd9ae989a2d792d790e00fab8c05b2a1b4ddf389481b0a2fcdc",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "medium",
-          "focusX": 52
-        },
-        {
-          "sourcePath": "assets/imperio/imperio-gallery-06-wide.webp",
-          "sha256": "b57afe4c590e98241a9ae1050899bcf57737672c19e958c59b92cee6079a5d84",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-imperio-desktop-43d4a3b486bb6722.webp",
-          "sha256": "43d4a3b486bb6722bed96d6b59d715e8704bfba1d73b0d482942cc04e6a8b7d1",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "986ff08d729467237b0b0160071367c2d4fa66535ca88a77d9fedb767e580d5a"
+          "filename": "r15-c6dfb704aca5520d0acd8f41.webp",
+          "sha256": "c6dfb704aca5520d0acd8f4122a464f35118f37075bffb2be3ca80f0de208fe0",
+          "sourceSha256": "c6dfb704aca5520d0acd8f4122a464f35118f37075bffb2be3ca80f0de208fe0",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 751500
         },
         "mobile": {
-          "filename": "designer-imperio-mobile-8c055dfcf8d9b97f.webp",
-          "sha256": "8c055dfcf8d9b97f620b9116aec48936acb185d98b93a65104ab13c9f037d7d4",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "986ff08d729467237b0b0160071367c2d4fa66535ca88a77d9fedb767e580d5a"
+          "filename": "r15-c6dfb704aca5520d0acd8f41.webp",
+          "sha256": "c6dfb704aca5520d0acd8f4122a464f35118f37075bffb2be3ca80f0de208fe0",
+          "sourceSha256": "c6dfb704aca5520d0acd8f4122a464f35118f37075bffb2be3ca80f0de208fe0",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 751500
         },
-        "gallery": [
-          {
-            "filename": "designer-imperio-gallery-01-1c60883d2a1581e1.webp",
-            "sha256": "1c60883d2a1581e1a95c3c503100219ab7bcf835b7bc42618e160a2aa2b2f17b",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "23e17eaa242fba6ee9c9cb1880b2ba395277a3c3b3ac60f5aaf4a448b568211d"
-          },
-          {
-            "filename": "designer-imperio-gallery-02-f96324ea711b4d9e.webp",
-            "sha256": "f96324ea711b4d9e1b1848d8504366d7434f74ba06c0671171c66e6d4ce1421d",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "f8fd8094e6ebdcd9ae989a2d792d790e00fab8c05b2a1b4ddf389481b0a2fcdc"
-          },
-          {
-            "filename": "designer-imperio-gallery-03-c0c368f44b0424b5.webp",
-            "sha256": "c0c368f44b0424b55779e908ca2c9f96e773d506a071e1de13756c7b66ad4f1e",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "b57afe4c590e98241a9ae1050899bcf57737672c19e958c59b92cee6079a5d84"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -924,55 +470,28 @@
       "documentId": "crpfge1saaezmxwe32vwee2j",
       "label": "overlay",
       "cover": {
-        "sourcePath": "assets/imprint/imprint-hero-r01.png",
-        "sha256": "290d5c193444755a3cfddc6cbeb517c1a95b6b9a89a4da6f25e50d70a4ae629b",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/imprint.webp",
+        "sha256": "14c74b9222011bc32964138c93aa212cdf197fb07afb6283498d54e174cfa322",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/imprint/imprint-label-r01.png",
-        "sha256": "d7e17deaa1da91a03157bf4e4858b33042e944cb1592d92dbb4ca15949abf818",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [
-        {
-          "sourcePath": "assets/imprint/imprint-gallery-01-side.webp",
-          "sha256": "22a1fc71ab4f460eb582651a9d0e65e7c3fd4228e0bb66dc09acbc7e1bee200a",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 30
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-imprint-desktop-126f2475dc9663ac.webp",
-          "sha256": "126f2475dc9663ac1fc4328f7b885be9dc28b07e658dbe990758e5479f2dd4aa",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "290d5c193444755a3cfddc6cbeb517c1a95b6b9a89a4da6f25e50d70a4ae629b"
+          "filename": "r15-58524fe33726893c7a152f06.webp",
+          "sha256": "58524fe33726893c7a152f069a99c0bde4aa9b186e346b60aa0ba54701acf3f8",
+          "sourceSha256": "14c74b9222011bc32964138c93aa212cdf197fb07afb6283498d54e174cfa322",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 781408
         },
         "mobile": {
-          "filename": "designer-imprint-mobile-7d9a3c5e4d56f366.webp",
-          "sha256": "7d9a3c5e4d56f366d4296a4508f8c8bcfefc17391ea935d51ed882711c6d3786",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "290d5c193444755a3cfddc6cbeb517c1a95b6b9a89a4da6f25e50d70a4ae629b"
+          "filename": "r15-58524fe33726893c7a152f06.webp",
+          "sha256": "58524fe33726893c7a152f069a99c0bde4aa9b186e346b60aa0ba54701acf3f8",
+          "sourceSha256": "14c74b9222011bc32964138c93aa212cdf197fb07afb6283498d54e174cfa322",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 781408
         },
-        "gallery": [
-          {
-            "filename": "designer-imprint-gallery-01-afa9da9010b7f143.webp",
-            "sha256": "afa9da9010b7f1438f80a39b6c32fe84475c5234173f7d405d3ebbfcc01534b5",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "22a1fc71ab4f460eb582651a9d0e65e7c3fd4228e0bb66dc09acbc7e1bee200a"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -980,71 +499,28 @@
       "documentId": "kpw8k1rzc2q66hihdb3vmvv2",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/luxor/luxor-hero-r01.png",
-        "sha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9",
-        "width": 1520,
-        "height": 855,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 661,
-          "top": 425,
-          "width": 141,
-          "height": 123
-        }
+        "sourcePath": "covers/luxor.webp",
+        "sha256": "bc856b06dc48e6b395d0b50642bdd7ae54520e75ac4525c3177acfacd75cce64",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/luxor/luxor-gallery-04-medium.png",
-          "sha256": "f92618781e97e677f26a27ff311f3341c92c29a93983bdbfab0ee0b74f9899fc",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "medium",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/luxor/luxor-gallery-06-wide.png",
-          "sha256": "2fb6e349d0f06a0611fd5ee8a22b8a786650a23a56e698be08e67907976b4d60",
-          "width": 1744,
-          "height": 981,
-          "format": "png",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-luxor-desktop-c13b46300f380041.webp",
-          "sha256": "c13b46300f3800418d0a2d8a4d021f7a3b580fc258d4b736acf84188f99bed7a",
-          "width": 1519,
-          "height": 651,
-          "sourceSha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9"
+          "filename": "r15-bc856b06dc48e6b395d0b506.webp",
+          "sha256": "bc856b06dc48e6b395d0b50642bdd7ae54520e75ac4525c3177acfacd75cce64",
+          "sourceSha256": "bc856b06dc48e6b395d0b50642bdd7ae54520e75ac4525c3177acfacd75cce64",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1149994
         },
         "mobile": {
-          "filename": "designer-luxor-mobile-5f8d47939b9addc1.webp",
-          "sha256": "5f8d47939b9addc1920f7c494aae0c0a78c9854f6c725dc8622dc160d27c11d1",
-          "width": 855,
-          "height": 855,
-          "sourceSha256": "d6f7cb073a33731672328f7679fea3b6ab3c8e46db1f2b0d422a827e8c2afcf9"
+          "filename": "r15-bc856b06dc48e6b395d0b506.webp",
+          "sha256": "bc856b06dc48e6b395d0b50642bdd7ae54520e75ac4525c3177acfacd75cce64",
+          "sourceSha256": "bc856b06dc48e6b395d0b50642bdd7ae54520e75ac4525c3177acfacd75cce64",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1149994
         },
-        "gallery": [
-          {
-            "filename": "designer-luxor-gallery-01-7fc5d3e265411205.webp",
-            "sha256": "7fc5d3e265411205e94cfe5b909039fee3495bffac520b279825f39dd944a35b",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "f92618781e97e677f26a27ff311f3341c92c29a93983bdbfab0ee0b74f9899fc"
-          },
-          {
-            "filename": "designer-luxor-gallery-02-fe49c5d37bf7569e.webp",
-            "sha256": "fe49c5d37bf7569ef6fe424975ecc7e343e2e333bba5fccdc4e51b338fa4188a",
-            "width": 1744,
-            "height": 981,
-            "sourceSha256": "2fb6e349d0f06a0611fd5ee8a22b8a786650a23a56e698be08e67907976b4d60"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1052,35 +528,26 @@
       "documentId": "fqjpd0h6m714fu67uwio4l2t",
       "label": "overlay",
       "cover": {
-        "sourcePath": "assets/premier-lux/premier-lux-hero-r01.png",
-        "sha256": "5a0917a71ca7fdc69d61e88fde5a0410b240a797262596ea58ac350c7a47465e",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/premier-lux.webp",
+        "sha256": "5afe17fb0609ffe08eb0e19f69a3f9cd8b7bc6c01061cc6de1947a92438e4565",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/premier-lux/premier-lux-label-r01.png",
-        "sha256": "78382e9c788acd9af5c1c1266802d09c04f2a94336b96e3bc6a29381eba97831",
-        "width": 1600,
-        "height": 900,
-        "format": "png"
-      },
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-premier-lux-desktop-9420bfe3916117a5.webp",
-          "sha256": "9420bfe3916117a5d5f984a33462579711f447a03f6f5bcf4d70bb49a4203172",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "5a0917a71ca7fdc69d61e88fde5a0410b240a797262596ea58ac350c7a47465e"
+          "filename": "r15-4826dc1c19958c7ce35670e5.webp",
+          "sha256": "4826dc1c19958c7ce35670e52774c39325886a42f8f75b88cc4c7b7586f403a4",
+          "sourceSha256": "5afe17fb0609ffe08eb0e19f69a3f9cd8b7bc6c01061cc6de1947a92438e4565",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 991844
         },
         "mobile": {
-          "filename": "designer-premier-lux-mobile-d5ef90324bd9abb1.webp",
-          "sha256": "d5ef90324bd9abb1993897da40eb72d6189364944f70b271f16bface0a39fcce",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "5a0917a71ca7fdc69d61e88fde5a0410b240a797262596ea58ac350c7a47465e"
+          "filename": "r15-4826dc1c19958c7ce35670e5.webp",
+          "sha256": "4826dc1c19958c7ce35670e52774c39325886a42f8f75b88cc4c7b7586f403a4",
+          "sourceSha256": "5afe17fb0609ffe08eb0e19f69a3f9cd8b7bc6c01061cc6de1947a92438e4565",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 991844
         },
         "gallery": []
       }
@@ -1090,49 +557,28 @@
       "documentId": "rtwp1rpzc5tgauevifa7tqt1",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/relax-plus/relax-plus-hero-r01.png",
-        "sha256": "6803e0af8f598d1e99b47b829bc29bd8b6cac0dc70fe09a349611e6a6f2a4003",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 81
+        "sourcePath": "covers/relax-plus.webp",
+        "sha256": "026d33f1701c886c8b8d9e20f8ab3539f337dcde3193548165199cfab612088a",
+        "focusY": 81
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/relax-plus/relax-plus-gallery-02-side.webp",
-          "sha256": "0a3b4be8800b55c1ba0fc24e494037cb3300d95090da676be3c15fa0b525dccc",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 32
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-relax-plus-desktop-643ee11789f2cdbc.webp",
-          "sha256": "643ee11789f2cdbc11de64982f7fcf0bd39d65a9d82a96de98c7c9419f76c53c",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "6803e0af8f598d1e99b47b829bc29bd8b6cac0dc70fe09a349611e6a6f2a4003"
+          "filename": "r15-026d33f1701c886c8b8d9e20.webp",
+          "sha256": "026d33f1701c886c8b8d9e20f8ab3539f337dcde3193548165199cfab612088a",
+          "sourceSha256": "026d33f1701c886c8b8d9e20f8ab3539f337dcde3193548165199cfab612088a",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1302748
         },
         "mobile": {
-          "filename": "designer-relax-plus-mobile-245d59f7452d0b93.webp",
-          "sha256": "245d59f7452d0b9377a56c70bf80feb09c6c75b269aad8698613d7593261005b",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "6803e0af8f598d1e99b47b829bc29bd8b6cac0dc70fe09a349611e6a6f2a4003"
+          "filename": "r15-026d33f1701c886c8b8d9e20.webp",
+          "sha256": "026d33f1701c886c8b8d9e20f8ab3539f337dcde3193548165199cfab612088a",
+          "sourceSha256": "026d33f1701c886c8b8d9e20f8ab3539f337dcde3193548165199cfab612088a",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1302748
         },
-        "gallery": [
-          {
-            "filename": "designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp",
-            "sha256": "cbb8e609fafdb7d5291e880a12b99115b56c0b58622a5f97adae8e08d5e09406",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "0a3b4be8800b55c1ba0fc24e494037cb3300d95090da676be3c15fa0b525dccc"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1140,105 +586,86 @@
       "documentId": "i4tovqylpd1iun59mh0pkpzg",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/elio/elio-hero-r02.png",
-        "sha256": "0fe1ed8eb9d2f152e373a922513898f1000571db8dd036466ab56d457e618f5c",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/elio.webp",
+        "sha256": "25114c57328b29e8c74abf0a39a5470d8c4f642e7942cae6fcbdccb568ba8b5d",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/elio/elio-gallery-01-wide.webp",
-          "sha256": "87dd745b49d4f5cf2ff6bf55509386bc0e9cf5bb41272d707230e9c33bcdef5d",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-elio-desktop-cd40df6de0b439f9.webp",
-          "sha256": "cd40df6de0b439f9885364fb65d6602492a4d7b882302164b18575af6a4c77f8",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "0fe1ed8eb9d2f152e373a922513898f1000571db8dd036466ab56d457e618f5c"
+          "filename": "r15-25114c57328b29e8c74abf0a.webp",
+          "sha256": "25114c57328b29e8c74abf0a39a5470d8c4f642e7942cae6fcbdccb568ba8b5d",
+          "sourceSha256": "25114c57328b29e8c74abf0a39a5470d8c4f642e7942cae6fcbdccb568ba8b5d",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 954550
         },
         "mobile": {
-          "filename": "designer-elio-mobile-22bdc7b2482cc74d.webp",
-          "sha256": "22bdc7b2482cc74d05bc79dcbe6fb5a1c86570643b17399c0b0a7cbfd5e2505e",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "0fe1ed8eb9d2f152e373a922513898f1000571db8dd036466ab56d457e618f5c"
+          "filename": "r15-25114c57328b29e8c74abf0a.webp",
+          "sha256": "25114c57328b29e8c74abf0a39a5470d8c4f642e7942cae6fcbdccb568ba8b5d",
+          "sourceSha256": "25114c57328b29e8c74abf0a39a5470d8c4f642e7942cae6fcbdccb568ba8b5d",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 954550
         },
-        "gallery": [
-          {
-            "filename": "designer-elio-gallery-01-079550466af0a135.webp",
-            "sha256": "079550466af0a135822ccf76a6e7afcefa2c6208f565b8c8652dc768a8b92677",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "87dd745b49d4f5cf2ff6bf55509386bc0e9cf5bb41272d707230e9c33bcdef5d"
-          }
-        ]
+        "gallery": []
+      }
+    },
+    {
+      "slug": "relax-trend",
+      "documentId": "uyn2njagifinkaknitc8hr61",
+      "label": "none",
+      "cover": {
+        "sourcePath": "covers/relax-trend.png",
+        "sha256": "3d31a07dd9f85eaa8efb6b3172a976918dd46c7a84a31a8246aae650da531460",
+        "focusY": 42
+      },
+      "assets": {
+        "desktop": {
+          "filename": "r15-3d31a07dd9f85eaa8efb6b31.png",
+          "sha256": "3d31a07dd9f85eaa8efb6b3172a976918dd46c7a84a31a8246aae650da531460",
+          "sourceSha256": "3d31a07dd9f85eaa8efb6b3172a976918dd46c7a84a31a8246aae650da531460",
+          "width": 1672,
+          "height": 941,
+          "sizeBytes": 2102886
+        },
+        "mobile": {
+          "filename": "r15-3d31a07dd9f85eaa8efb6b31.png",
+          "sha256": "3d31a07dd9f85eaa8efb6b3172a976918dd46c7a84a31a8246aae650da531460",
+          "sourceSha256": "3d31a07dd9f85eaa8efb6b3172a976918dd46c7a84a31a8246aae650da531460",
+          "width": 1672,
+          "height": 941,
+          "sizeBytes": 2102886
+        },
+        "gallery": []
       }
     },
     {
       "slug": "gravity",
       "documentId": "c1kmuw2bg0maovtj4lt6u61k",
-      "label": "overlay",
+      "label": "none",
       "cover": {
-        "sourcePath": "assets/gravity/gravity-hero-r01.png",
-        "sha256": "aad1c2558c94fa64aef73910077be523e418855a72516db07f70632ce0ac1656",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/gravity.webp",
+        "sha256": "3a9da8d8014df032e90a00e0343e7a49f7576c009630629c908a8ca6c5bba067",
+        "focusY": 42
       },
-      "labelLayer": {
-        "sourcePath": "assets/gravity/gravity-label-r02.png",
-        "sha256": "8791763f5aeac4694c1cb3fe1d1b33bd2f52055007fb7c81d663200ef3b31b99",
-        "width": 4800,
-        "height": 2700,
-        "format": "png"
-      },
-      "gallery": [
-        {
-          "sourcePath": "assets/gravity/gravity-gallery-01-side.webp",
-          "sha256": "c8b3fe024d04bbb02577539b2cd31ee7b6f84357a0ee23989361251e75f3ad53",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 12
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-gravity-desktop-ad83075579b081bd.webp",
-          "sha256": "ad83075579b081bd9d9576436821fc566bd53b2cb7489d7a81f8837e55277db4",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "aad1c2558c94fa64aef73910077be523e418855a72516db07f70632ce0ac1656"
+          "filename": "r15-3a9da8d8014df032e90a00e0.webp",
+          "sha256": "3a9da8d8014df032e90a00e0343e7a49f7576c009630629c908a8ca6c5bba067",
+          "sourceSha256": "3a9da8d8014df032e90a00e0343e7a49f7576c009630629c908a8ca6c5bba067",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1150802
         },
         "mobile": {
-          "filename": "designer-gravity-mobile-087274b9fb2987d4.webp",
-          "sha256": "087274b9fb2987d4f20496368052514f0eb4c9a5aa474b3280bdb6bc8766d272",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "aad1c2558c94fa64aef73910077be523e418855a72516db07f70632ce0ac1656"
+          "filename": "r15-3a9da8d8014df032e90a00e0.webp",
+          "sha256": "3a9da8d8014df032e90a00e0343e7a49f7576c009630629c908a8ca6c5bba067",
+          "sourceSha256": "3a9da8d8014df032e90a00e0343e7a49f7576c009630629c908a8ca6c5bba067",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1150802
         },
-        "gallery": [
-          {
-            "filename": "designer-gravity-gallery-01-10dde4f1986a15b0.webp",
-            "sha256": "10dde4f1986a15b046367b5a32f1110a83bc57320ac262eef1e392fb9cd0cce4",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "c8b3fe024d04bbb02577539b2cd31ee7b6f84357a0ee23989361251e75f3ad53"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1246,49 +673,28 @@
       "documentId": "oioyfeozac97w9rpqdsfy7o8",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/dynamic/dynamic-hero-r02.png",
-        "sha256": "24909e597a19335c53b1387e41b325a7227491cf5600918af3947a74ed853ff8",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/dynamic.webp",
+        "sha256": "560efea7c89c6ca677ffa407b1aaf84167f04636f1885efafb8e84f9e5329745",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/dynamic/dynamic-gallery-01-medium.webp",
-          "sha256": "1705784758f50bd2f74ef066a9abf9645af2e861920fe8ba9eab6844ba3d2014",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "medium",
-          "focusX": 61
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-dynamic-desktop-6232faa890d5a852.webp",
-          "sha256": "6232faa890d5a85266b7517620404a183978baa88e1b612a7267073080ffff03",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "24909e597a19335c53b1387e41b325a7227491cf5600918af3947a74ed853ff8"
+          "filename": "r15-560efea7c89c6ca677ffa407.webp",
+          "sha256": "560efea7c89c6ca677ffa407b1aaf84167f04636f1885efafb8e84f9e5329745",
+          "sourceSha256": "560efea7c89c6ca677ffa407b1aaf84167f04636f1885efafb8e84f9e5329745",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 3814644
         },
         "mobile": {
-          "filename": "designer-dynamic-mobile-857005fd6a20c5b5.webp",
-          "sha256": "857005fd6a20c5b5490b6eff8bda02d06356d3f44f184b9aed4275f642adee7a",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "24909e597a19335c53b1387e41b325a7227491cf5600918af3947a74ed853ff8"
+          "filename": "r15-560efea7c89c6ca677ffa407.webp",
+          "sha256": "560efea7c89c6ca677ffa407b1aaf84167f04636f1885efafb8e84f9e5329745",
+          "sourceSha256": "560efea7c89c6ca677ffa407b1aaf84167f04636f1885efafb8e84f9e5329745",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 3814644
         },
-        "gallery": [
-          {
-            "filename": "designer-dynamic-gallery-01-f1a8b7e620969cd6.webp",
-            "sha256": "f1a8b7e620969cd6e02f1205ffa6ab20a65808373e765fe1f2bd5a300b187167",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "1705784758f50bd2f74ef066a9abf9645af2e861920fe8ba9eab6844ba3d2014"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1296,55 +702,28 @@
       "documentId": "n8nm04li88sn5dvk1wkhpy68",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/lider/lider-hero-r02.png",
-        "sha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc",
-        "width": 2240,
-        "height": 1260,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 1411,
-          "top": 722,
-          "width": 191,
-          "height": 169
-        }
+        "sourcePath": "covers/leader.webp",
+        "sha256": "4fd8226bfbe5133e529f4d68765b6f9de938c3c207e5e7b5e7ea8ef24524b7f4",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/lider/lider-gallery-01-top.png",
-          "sha256": "91b9ce7542dbe46c9c85e18554033ef7a5c3428fe909b5f6386417467c6b54e9",
-          "width": 2240,
-          "height": 1260,
-          "format": "png",
-          "type": "top",
-          "focusX": 65
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-lider-desktop-f0e406f5c8107180.webp",
-          "sha256": "f0e406f5c81071807809a7674ece1ad2f2faf6126603ef976dac836f566a3fa3",
-          "width": 2240,
-          "height": 960,
-          "sourceSha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc"
+          "filename": "r15-4fd8226bfbe5133e529f4d68.webp",
+          "sha256": "4fd8226bfbe5133e529f4d68765b6f9de938c3c207e5e7b5e7ea8ef24524b7f4",
+          "sourceSha256": "4fd8226bfbe5133e529f4d68765b6f9de938c3c207e5e7b5e7ea8ef24524b7f4",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 697114
         },
         "mobile": {
-          "filename": "designer-lider-mobile-cf9d675005b523e2.webp",
-          "sha256": "cf9d675005b523e24c55c2f0bb8882246af733dbe77107e13fabd6b582d2f56b",
-          "width": 1260,
-          "height": 1260,
-          "sourceSha256": "113f2c589ca84991b554599ae56be88c41bfe13d152ea971b2b4321d245de4fc"
+          "filename": "r15-4fd8226bfbe5133e529f4d68.webp",
+          "sha256": "4fd8226bfbe5133e529f4d68765b6f9de938c3c207e5e7b5e7ea8ef24524b7f4",
+          "sourceSha256": "4fd8226bfbe5133e529f4d68765b6f9de938c3c207e5e7b5e7ea8ef24524b7f4",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 697114
         },
-        "gallery": [
-          {
-            "filename": "designer-lider-gallery-01-ca19879cb06c5413.webp",
-            "sha256": "ca19879cb06c5413ca5812805f085c5d42668d28d85fbcdb10e7b15b7cbe35e9",
-            "width": 2240,
-            "height": 1260,
-            "sourceSha256": "91b9ce7542dbe46c9c85e18554033ef7a5c3428fe909b5f6386417467c6b54e9"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1352,29 +731,26 @@
       "documentId": "xgvlun41y84sh55pk53ov39h",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/magic/magic-hero-r02.png",
-        "sha256": "8ce2e32ce5876ea73e2884ae0340ac70479f5dd55c23b2dc8182ccf1573b06af",
-        "width": 2240,
-        "height": 1260,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/magic.webp",
+        "sha256": "7fc4cabd568b506425c5a0228624960f0c6ad6f586c7c0388ac8ee699828a70f",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [],
       "assets": {
         "desktop": {
-          "filename": "designer-magic-desktop-4aa019c179ae129f.webp",
-          "sha256": "4aa019c179ae129f02e0d9061b1eedee092b7a4738fc05af5353a5a520426511",
-          "width": 2240,
-          "height": 960,
-          "sourceSha256": "8ce2e32ce5876ea73e2884ae0340ac70479f5dd55c23b2dc8182ccf1573b06af"
+          "filename": "r15-7fc4cabd568b506425c5a022.webp",
+          "sha256": "7fc4cabd568b506425c5a0228624960f0c6ad6f586c7c0388ac8ee699828a70f",
+          "sourceSha256": "7fc4cabd568b506425c5a0228624960f0c6ad6f586c7c0388ac8ee699828a70f",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1313752
         },
         "mobile": {
-          "filename": "designer-magic-mobile-368352789b2f04ec.webp",
-          "sha256": "368352789b2f04ece7b459eaf9ba94ad81ca2547b69e058d7f110d2283ad0f2d",
-          "width": 1260,
-          "height": 1260,
-          "sourceSha256": "8ce2e32ce5876ea73e2884ae0340ac70479f5dd55c23b2dc8182ccf1573b06af"
+          "filename": "r15-7fc4cabd568b506425c5a022.webp",
+          "sha256": "7fc4cabd568b506425c5a0228624960f0c6ad6f586c7c0388ac8ee699828a70f",
+          "sourceSha256": "7fc4cabd568b506425c5a0228624960f0c6ad6f586c7c0388ac8ee699828a70f",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1313752
         },
         "gallery": []
       }
@@ -1384,49 +760,28 @@
       "documentId": "qrwmcwrbefwtg89amqcdzn73",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/optima/optima-hero-r01.png",
-        "sha256": "59b2fd15c07009f3db026a6ef680a4d070a0447b1b40cf2c3628bfa79dd30886",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42
+        "sourcePath": "covers/optima.webp",
+        "sha256": "3159953f3dd61374b5e4700dab9fd89f3392b8f0b04993fca97e8f3827277b2e",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/optima/optima-gallery-01-side.webp",
-          "sha256": "bdc9e45f19a270ce60d5422d42a102ed8c72352312c2fab9cfcceafd9a9f0853",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "side",
-          "focusX": 30
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-optima-desktop-52b6b3ee2dc2e852.webp",
-          "sha256": "52b6b3ee2dc2e852d3bfd85c07b6b9e8b6a1b29ed354dbfc3f1c1eb3bdf1ce32",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "59b2fd15c07009f3db026a6ef680a4d070a0447b1b40cf2c3628bfa79dd30886"
+          "filename": "r15-3159953f3dd61374b5e4700d.webp",
+          "sha256": "3159953f3dd61374b5e4700dab9fd89f3392b8f0b04993fca97e8f3827277b2e",
+          "sourceSha256": "3159953f3dd61374b5e4700dab9fd89f3392b8f0b04993fca97e8f3827277b2e",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 806302
         },
         "mobile": {
-          "filename": "designer-optima-mobile-3b67e3b26a625b89.webp",
-          "sha256": "3b67e3b26a625b899328e0c4d3c223b74d456a682b0fa54e8a866c7259a43d91",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "59b2fd15c07009f3db026a6ef680a4d070a0447b1b40cf2c3628bfa79dd30886"
+          "filename": "r15-3159953f3dd61374b5e4700d.webp",
+          "sha256": "3159953f3dd61374b5e4700dab9fd89f3392b8f0b04993fca97e8f3827277b2e",
+          "sourceSha256": "3159953f3dd61374b5e4700dab9fd89f3392b8f0b04993fca97e8f3827277b2e",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 806302
         },
-        "gallery": [
-          {
-            "filename": "designer-optima-gallery-01-4c23af6768624495.webp",
-            "sha256": "4c23af67686244957cd6bd1ac9bdd42655f7e8391ef943fa34351391938d6bcd",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "bdc9e45f19a270ce60d5422d42a102ed8c72352312c2fab9cfcceafd9a9f0853"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1434,71 +789,28 @@
       "documentId": "61395d8b537b1d3cf7b07bc0",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/supreme-grey-soft/supreme-grey-soft-hero-r03.png",
-        "sha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 756,
-          "top": 500,
-          "width": 144,
-          "height": 120
-        }
+        "sourcePath": "covers/supreme.webp",
+        "sha256": "68d3d34f1d5ae3e983625c6ef564e430db8edb6a812c2f36ecebd2b4bacadac2",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/supreme-grey-soft/supreme-grey-soft-gallery-01-top.webp",
-          "sha256": "0a92d756a8ecf059688cd0e528d494072fbbcafb0109a11548a0eef928bb679e",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "top",
-          "focusX": 56
-        },
-        {
-          "sourcePath": "assets/supreme-grey-soft/supreme-grey-soft-gallery-04-wide.png",
-          "sha256": "461749cdd3c56f85a34f5092ff6481ec0f17987a3dc199c1b8cfbda42a5a8b96",
-          "width": 1616,
-          "height": 909,
-          "format": "png",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-supreme-grey-soft-desktop-3792ee5faf3837d9.webp",
-          "sha256": "3792ee5faf3837d9fbddb03f012c4f3c99e1a15fa9e9d186f0cb0ac0fd0672d4",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610"
+          "filename": "r15-68d3d34f1d5ae3e983625c6e.webp",
+          "sha256": "68d3d34f1d5ae3e983625c6ef564e430db8edb6a812c2f36ecebd2b4bacadac2",
+          "sourceSha256": "68d3d34f1d5ae3e983625c6ef564e430db8edb6a812c2f36ecebd2b4bacadac2",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1014400
         },
         "mobile": {
-          "filename": "designer-supreme-grey-soft-mobile-72356eb3be143b1a.webp",
-          "sha256": "72356eb3be143b1aa6a5e6f363a2731aa83ceeb53fb023815b638a6a3a55041e",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "4fb360503c09cf1d5823eaf740704ffa005f5fc448e75aca8f5374fbc2ffb610"
+          "filename": "r15-68d3d34f1d5ae3e983625c6e.webp",
+          "sha256": "68d3d34f1d5ae3e983625c6ef564e430db8edb6a812c2f36ecebd2b4bacadac2",
+          "sourceSha256": "68d3d34f1d5ae3e983625c6ef564e430db8edb6a812c2f36ecebd2b4bacadac2",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1014400
         },
-        "gallery": [
-          {
-            "filename": "designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
-            "sha256": "9dc36a42d773e7ab97dd2ed36ccf4408f7dd9f628a614f82397b6af01ec697d2",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "0a92d756a8ecf059688cd0e528d494072fbbcafb0109a11548a0eef928bb679e"
-          },
-          {
-            "filename": "designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp",
-            "sha256": "0aca4b1acd5d0acda9b3703175b7826f8ff03ff3031f1ab69a6d6b32098a7bb0",
-            "width": 1616,
-            "height": 909,
-            "sourceSha256": "461749cdd3c56f85a34f5092ff6481ec0f17987a3dc199c1b8cfbda42a5a8b96"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1506,49 +818,28 @@
       "documentId": "glqgd2uepshxn1u8ecxt953i",
       "label": "none",
       "cover": {
-        "sourcePath": "assets/twin/twin-hero-r01.png",
-        "sha256": "7b70a976d541dc83d49dd0a328ec4540589bc54dd55585225e482956f4dfff68",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 84
+        "sourcePath": "covers/twin.webp",
+        "sha256": "1a3e78ccae95c97449efdebeda3749430e6b937d88d4f6cbeab0027eab1ae163",
+        "focusY": 84
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/twin/twin-gallery-04-wide.webp",
-          "sha256": "60cb76e609c8dc3df3790897f88a31c72869f5404273a53d880360a0c2295480",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-twin-desktop-43889af1ccd7f006.webp",
-          "sha256": "43889af1ccd7f0063459b6abf6aded546233a07c63d62223ff0bda9df19d84ae",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "7b70a976d541dc83d49dd0a328ec4540589bc54dd55585225e482956f4dfff68"
+          "filename": "r15-1a3e78ccae95c97449efdebe.webp",
+          "sha256": "1a3e78ccae95c97449efdebeda3749430e6b937d88d4f6cbeab0027eab1ae163",
+          "sourceSha256": "1a3e78ccae95c97449efdebeda3749430e6b937d88d4f6cbeab0027eab1ae163",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 758338
         },
         "mobile": {
-          "filename": "designer-twin-mobile-2e114ed44cf3958f.webp",
-          "sha256": "2e114ed44cf3958f5ec4f78a9370e2f214694cdcf30c7535ca8140d080a4766f",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "7b70a976d541dc83d49dd0a328ec4540589bc54dd55585225e482956f4dfff68"
+          "filename": "r15-1a3e78ccae95c97449efdebe.webp",
+          "sha256": "1a3e78ccae95c97449efdebeda3749430e6b937d88d4f6cbeab0027eab1ae163",
+          "sourceSha256": "1a3e78ccae95c97449efdebeda3749430e6b937d88d4f6cbeab0027eab1ae163",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 758338
         },
-        "gallery": [
-          {
-            "filename": "designer-twin-gallery-01-3109ac937fd66067.webp",
-            "sha256": "3109ac937fd66067580e6dcb2b058de9109ca65d2c3a51e0f17877fa27245815",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "60cb76e609c8dc3df3790897f88a31c72869f5404273a53d880360a0c2295480"
-          }
-        ]
+        "gallery": []
       }
     },
     {
@@ -1556,71 +847,28 @@
       "documentId": "ivu2ryslozcd5nl54dm20t2b",
       "label": "embedded",
       "cover": {
-        "sourcePath": "assets/advance/advance-hero-r01.png",
-        "sha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8",
-        "width": 1600,
-        "height": 900,
-        "format": "png",
-        "focusX": 42,
-        "tagBounds": {
-          "left": 960,
-          "top": 356,
-          "width": 256,
-          "height": 152
-        }
+        "sourcePath": "covers/advance.webp",
+        "sha256": "80220445817245ae0e2da14e90177b1155ec564143bf1a77e9a7f358ed4f4303",
+        "focusY": 42
       },
-      "labelLayer": null,
-      "gallery": [
-        {
-          "sourcePath": "assets/advance/advance-gallery-03-wide.webp",
-          "sha256": "64dbcd77822c86d327de3f73057f3c88cb5f37dbec044a0bf70c3224e3957ad4",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "wide",
-          "focusX": 50
-        },
-        {
-          "sourcePath": "assets/advance/advance-gallery-02-medium.webp",
-          "sha256": "37fb58b82d4b4325e2a0bf616c613157b5731474c442c33dd6194c1dbe57a6ce",
-          "width": 1600,
-          "height": 900,
-          "format": "webp",
-          "type": "medium",
-          "focusX": 54
-        }
-      ],
       "assets": {
         "desktop": {
-          "filename": "designer-advance-desktop-9d48f92d6f00b3d5.webp",
-          "sha256": "9d48f92d6f00b3d5e620ba35301708f088d385be21c06e774553bff556e38104",
-          "width": 1600,
-          "height": 686,
-          "sourceSha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8"
+          "filename": "r15-80220445817245ae0e2da14e.webp",
+          "sha256": "80220445817245ae0e2da14e90177b1155ec564143bf1a77e9a7f358ed4f4303",
+          "sourceSha256": "80220445817245ae0e2da14e90177b1155ec564143bf1a77e9a7f358ed4f4303",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1632296
         },
         "mobile": {
-          "filename": "designer-advance-mobile-154907560c68f0ca.webp",
-          "sha256": "154907560c68f0ca88e360d1629f6b0682a612fab772910bac2af2cb38632b54",
-          "width": 900,
-          "height": 900,
-          "sourceSha256": "08afcea62bbb86ccaa2988492f5d377eb0fc3375e308888db584d3b7f69be7e8"
+          "filename": "r15-80220445817245ae0e2da14e.webp",
+          "sha256": "80220445817245ae0e2da14e90177b1155ec564143bf1a77e9a7f358ed4f4303",
+          "sourceSha256": "80220445817245ae0e2da14e90177b1155ec564143bf1a77e9a7f358ed4f4303",
+          "width": 3840,
+          "height": 2160,
+          "sizeBytes": 1632296
         },
-        "gallery": [
-          {
-            "filename": "designer-advance-gallery-01-5b5c60d338b9977c.webp",
-            "sha256": "5b5c60d338b9977caabe061aec5965d279b64599e0ef646c08c81e98c799b879",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "64dbcd77822c86d327de3f73057f3c88cb5f37dbec044a0bf70c3224e3957ad4"
-          },
-          {
-            "filename": "designer-advance-gallery-02-5034d5a5b351903d.webp",
-            "sha256": "5034d5a5b351903db3bec129d61ac51154cbbb74840313bfd5ed0deffb77548c",
-            "width": 1600,
-            "height": 900,
-            "sourceSha256": "37fb58b82d4b4325e2a0bf616c613157b5731474c442c33dd6194c1dbe57a6ce"
-          }
-        ]
+        "gallery": []
       }
     }
   ]

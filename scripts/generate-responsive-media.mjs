@@ -7,6 +7,7 @@ import { getResponsiveRasterDimensions, resizeResponsiveRaster, writeResponsiveR
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const registryPath = path.join(repoRoot, 'src/media/responsive-media-slots.json')
+const cropFocus = JSON.parse(await fs.readFile(path.join(repoRoot, 'scripts/fixtures/catalog-cover-crop-focus.json'), 'utf8')).masters
 const rasterFormats = ['avif', 'webp', 'png']
 
 export async function loadSlotRegistry() {
@@ -41,7 +42,18 @@ export async function generateResponsiveVariants({ source, outputDir, basename, 
       const force = process.env.RESPONSIVE_MEDIA_FORCE === '1'
         || (process.env.RESPONSIVE_MEDIA_FORCE_PRODUCT_SLIDER === '1' && basename.endsWith('--product-slider'))
       if (!force && process.env.RESPONSIVE_MEDIA_FORCE_SLOT !== basename.split('--').at(-1) && await isFresh(sourceMtime, output)) continue
-      const pipeline = resizeResponsiveRaster(sharp(source), metadata.width, metadata.height, width * density, height * density, fit)
+      let pipeline = resizeResponsiveRaster(sharp(source), metadata.width, metadata.height, width * density, height * density, fit)
+      const [master, slot] = basename.split('--')
+      const focus = cropFocus[master]
+      if (focus && ['product-cover-desktop','product-cover-mobile'].includes(slot)) {
+        const tw = width*density, th = height*density
+        const cw = Math.min(metadata.width, Math.round(metadata.height*tw/th))
+        const ch = Math.min(metadata.height, Math.round(metadata.width*th/tw))
+        const left = Math.round((metadata.width-cw)*(slot==='product-cover-mobile' ? focus.mobileFocusX : 50)/100)
+        const top = Math.round((metadata.height-ch)*(slot==='product-cover-desktop' ? focus.desktopFocusY : 50)/100)
+        const dim = getResponsiveRasterDimensions(metadata.width,metadata.height,tw,th,fit)
+        pipeline=sharp(source).extract({left,top,width:cw,height:ch}).resize(dim.width,dim.height,{fit:'fill',withoutEnlargement:true})
+      }
       await writeResponsiveRaster(pipeline, format, output)
     }
   }
@@ -113,7 +125,7 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '', job
     sourceSlots.set(filename, existing)
   }
   for (const item of snapshot.items || []) {
-    const cardCover = item.pageCoverMobile?.type === 'image' ? item.pageCoverMobile : item.pageCoverDesktop
+    const cardCover = item.pageCoverDesktop?.type === 'image' ? item.pageCoverDesktop : item.pageCoverMobile
     if (cardCover?.type === 'image') addSource(cardCover.fallbackSrc || cardCover.src, ['catalog-card'])
     for (const media of item.gallery || []) {
       const url = media.fallbackSrc || media.src
@@ -133,7 +145,7 @@ async function generateCatalogSnapshotVariants(only = '', selectedSlot = '', job
       for (const media of mediaItems) if (media?.type === 'image') addSource(media.fallbackSrc || media.src, [slot])
     }
     if (item.imageUrl && !item.gallery?.length) addSource(item.imageUrl, ['catalog-card'])
-    const collectionCard = [item.pageCoverMobile, item.pageCoverDesktop, ...(item.gallery || [])].find((media) => media?.type === 'image' && media.src)
+    const collectionCard = [item.pageCoverDesktop, item.pageCoverMobile, ...(item.gallery || [])].find((media) => media?.type === 'image' && media.src)
     addSource(collectionCard?.fallbackSrc || collectionCard?.src || item.imageUrl, ['collection-card'])
 
     for (const media of item.gallery || []) {

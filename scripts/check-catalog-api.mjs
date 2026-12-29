@@ -10,7 +10,7 @@ const publicDir = path.join(rootDir, 'public')
 
 const baseUrl = String(process.env.CATALOG_API_BASE_URL || 'http://127.0.0.1:3000').replace(/\/+$/, '')
 const failures = []
-const expectedProductCount = 32
+const expectedProductCount = 30
 let catalogFilterSlugSets = null
 
 const requiredFilterGroups = [

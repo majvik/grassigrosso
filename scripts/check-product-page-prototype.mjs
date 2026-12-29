@@ -12,7 +12,6 @@ const pageCover = read('src/components/ui/CatalogPageCover.tsx')
 const firmnessScale = read('src/components/ui/CatalogFirmnessScale.tsx')
 const css = read('src/components/pages/ProductPagePrototype.module.css')
 const pageBootstrap = read('src/page-bootstrap.js')
-const coverPreparationScript = read('scripts/prepare-cover-svg-animation.mjs')
 const vite = read('vite.config.mjs')
 
 const requireText = (source, expected, label) => {
@@ -133,34 +132,17 @@ requireText(component, '>{productName}</h1>', 'dynamic product title')
 requireText(firmnessScale, '>{score}/10</span>', 'dynamic product firmness')
 requireText(vite, "'/product-page-prototype': 'product-page-prototype.html'", 'clean Vite route')
 
-const desktopCoverSvg = path.join(root, 'public/product-page-prototype/davos-product-cover-desktop-full.svg')
-const mobileCoverSvg = path.join(root, 'public/product-page-prototype/davos-product-cover-mobile.svg')
 const coverLocationLineSvg = path.join(root, 'public/product-page-prototype/cover-location-line.svg')
-if (!fs.existsSync(desktopCoverSvg) || fs.statSync(desktopCoverSvg).size === 0) {
-  failures.push('Missing non-empty Figma desktop SVG cover')
-} else {
-  const desktopCoverSource = fs.readFileSync(desktopCoverSvg, 'utf8')
-  requireText(desktopCoverSource, 'width="1680" height="720"', 'updated desktop cover dimensions')
-  requireText(desktopCoverSource, 'viewBox="0 0 1680 720"', 'updated desktop cover view box')
-  requireText(desktopCoverSource, 'pattern0_3034_11', 'updated desktop cover artwork')
-  requireText(desktopCoverSource, 'class="cover-title-letter"', 'independently animated SVG title letters')
-  requireText(desktopCoverSource, '@keyframes cover-title-letter-slide-up', 'SVG letter entrance animation')
-  requireText(desktopCoverSource, 'transform: translateY(240px)', 'SVG title starts below its mask')
-  requireText(desktopCoverSource, 'prefers-reduced-motion: reduce', 'SVG reduced-motion fallback')
-}
-
-if (!fs.existsSync(coverLocationLineSvg) || fs.statSync(coverLocationLineSvg).size === 0) {
-  failures.push('Missing non-empty cover location line SVG')
-}
-requireText(coverPreparationScript, 'letterCount - letterIndex - 1', 'stagger follows visual word order')
-requireText(coverPreparationScript, 'one path per letter', 'separate-letter SVG contract')
-
-if (!fs.existsSync(mobileCoverSvg) || fs.statSync(mobileCoverSvg).size === 0) {
-  failures.push('Missing non-empty mobile SVG cover')
-} else {
-  const mobileCoverSource = fs.readFileSync(mobileCoverSvg, 'utf8')
-  requireText(mobileCoverSource, 'viewBox="0 0 720 720"', 'square mobile SVG viewBox')
-}
+if (!fs.existsSync(coverLocationLineSvg) || fs.statSync(coverLocationLineSvg).size === 0) failures.push('Missing cover location line SVG')
+requireText(component, 'getStartPositionOfChar', 'live glyph positioning')
+requireText(component, 'data-cover-title-mask', 'dynamic masked letter group')
+requireText(component, 'maskUnits="userSpaceOnUse"', 'real title mask')
+requireText(component, 'data-cover-title-letter', 'one animated live letter group per visible glyph')
+requireText(component, '160 + letter.index * 65', 'original stagger timing')
+requireText(css, 'cover-title-letter-slide-up 900ms cubic-bezier(0.22, 1, 0.36, 1) both', 'original entrance timing')
+requireText(css, 'from { transform: translateY(240px); }', 'title starts below its mask')
+requireText(css, '@media (min-width: 901px) and (prefers-reduced-motion: no-preference)', 'desktop-only accessible animation')
+requireText(css, '[data-cover-title-static] { opacity: 1; }', 'static mobile/reduced-motion fallback')
 
 for (const forbidden of ['fetch(', '/api/', '/uploads/', 'usePageCms']) {
   if (component.includes(forbidden)) failures.push(`Prototype must stay CMS/API independent: ${forbidden}`)

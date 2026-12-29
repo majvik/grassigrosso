@@ -9,10 +9,10 @@ import { shouldRunBrowserSmoke } from './lib/catalog-smoke-env.mjs'
 
 const baseUrl = String(process.env.CATALOG_UI_BASE_URL || 'http://127.0.0.1:5174').replace(/\/+$/, '')
 const runBrowser = shouldRunBrowserSmoke(baseUrl)
-const EXPECTED_PRODUCT_COUNT = 32
+const EXPECTED_PRODUCT_COUNT = 30
 const MIN_INITIAL_CARDS = 6
 const MAX_INITIAL_CARDS = 12
-const EXPECTED_CLASSIC_FILTER_COUNT = '5'
+const EXPECTED_CLASSIC_FILTER_COUNT = '4'
 const EXPECTED_SIZE_SLUGS = [
   '140x190',
   '140x200',
@@ -189,7 +189,7 @@ try {
   await evaluate(`document.querySelector('.catalogue-new-reset')?.click()`)
   await waitFor(evaluate, 'catalog filters reset after Davos media check', `document.querySelector('.catalogue-new-results strong')?.textContent?.trim() === '${EXPECTED_PRODUCT_COUNT}'`)
 
-  for (const [type, count] of [['spring', 24], ['doubleSided', 29]]) {
+  for (const [type, count] of [['spring', 22], ['doubleSided', 27]]) {
     await evaluate(`document.querySelector('.catalogue-new-chip[data-filter-group="type"][data-value="${type}"]')?.click()`)
     await waitFor(evaluate, `construction filter ${type} returns the expected assortment`,
       `document.querySelector('.catalogue-new-results strong')?.textContent?.trim() === '${count}'`)

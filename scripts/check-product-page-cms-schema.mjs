@@ -42,12 +42,8 @@ expectAttribute('page_characteristics_viewer_enabled', {
 expectAttribute('page_cover_location', { type: 'component', repeatable: false, component: 'catalog.product-cover-location' })
 expectAttribute('page_materials', { type: 'component', repeatable: true, component: 'catalog.product-material-slide' })
 
-for (const coverField of ['page_cover_desktop', 'page_cover_mobile']) {
-  const allowed = attributes[coverField]?.allowedTypes || []
-  if (!allowed.includes('images') || !allowed.includes('files')) {
-    failures.push(`${coverField} must accept SVG uploads as image/file media`)
-  }
-}
+if (attributes.page_cover_desktop?.displayName !== 'Обложка страницы товара') failures.push('single cover label required')
+if (JSON.stringify(attributes.page_cover_desktop?.allowedTypes) !== '["images"]') failures.push('product cover must accept image media only')
 if (!server.includes('svg|mp4|webm') || !nginx.includes('image/svg+xml')) {
   failures.push('runtime must serve SVG media with an SVG-compatible static media contract')
 }
@@ -65,10 +61,9 @@ for (const name of ['title', 'lead']) {
 if (material.description?.type !== 'text') failures.push('product-material-slide.description must be text')
 
 const adminSync = fs.readFileSync(path.join(root, 'strapi-catalog/src/api/catalog/utils/sync-pages-cms-admin-labels.js'), 'utf8')
-if (!adminSync.includes("const PRODUCT_HIDDEN_FIELDS = new Set(['image_url'])")) failures.push('legacy image_url must be hidden from Product admin')
+if (!adminSync.includes("const PRODUCT_HIDDEN_FIELDS = new Set(['image_url', 'page_cover_mobile'])")) failures.push('legacy image_url must be hidden from Product admin')
 const orderedPageFields = [
   'page_cover_desktop',
-  'page_cover_mobile',
   'page_cover_muted',
   'page_cover_location',
   'gallery',

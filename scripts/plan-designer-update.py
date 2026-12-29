@@ -41,6 +41,16 @@ def hash_index(paths):
     return result
 
 def normalize(src, hashes):
+    if "models" in src and "cat" not in src:
+        result={}
+        for i,m in enumerate(src["models"],1):
+            doc=m["documentId"]
+            if doc in result:raise ValueError("Duplicate document ID")
+            def ref(n):return {"path":safe_path(n),"sha256":hashes.get(n)}
+            mode="embedded" if m["tagStatus"]=="embedded" else "overlay" if m["tagDefault"] and m["tag"] else "none"
+            result[doc]={"slug":m["slug"],"order":i,"cover":{**ref(m["cover"]),"focus":m["settings"]["focus"],"height":m["settings"]["height"],"mode":mode,**({"tag":ref(m["tag"])} if mode=="overlay" else {})},"gallery":[ref(n) for n in m["gallery"]],"cutaways":[ref(n) for n in m["construction"]],"materials":[{"id":x["material_id"],**ref(x["url"])} for x in m["materials"]],"location":m["location"]}
+        if len({m["slug"] for m in result.values()})!=len(result):raise ValueError("Duplicate slug")
+        return {"version":15,"models":result}
     models = src["cat"]["models"]
     by_key = {m["key"]: m for m in models}
     if len(by_key) != len(models): raise ValueError("Duplicate designer model key")

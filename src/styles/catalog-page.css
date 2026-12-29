@@ -1889,11 +1889,10 @@ html.catalogue-shared-product-view .catalogue-new-content {
 }
 .catalogue-new-cards.is-list-view .catalogue-new-card > .catalogue-new-card-media,
 .catalogue-new-cards.has-listing-sections.is-list-view .catalogue-new-card > .catalogue-new-card-media {
-  /* Slightly taller than square so long meta (8 layers) keeps air above price */
-  aspect-ratio: 4 / 5;
-  height: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
   min-height: 0;
-  align-self: stretch;
+  align-self: start;
 }
 .catalogue-new-cards.is-list-view .catalogue-new-card > .catalogue-new-card-media .catalogue-new-card-media-viewport,
 .catalogue-new-cards.has-listing-sections.is-list-view .catalogue-new-card > .catalogue-new-card-media .catalogue-new-card-media-viewport {
@@ -1949,7 +1948,7 @@ html.catalogue-shared-product-view .catalogue-new-content {
   position: relative;
 }
 .catalogue-new-card > .catalogue-new-card-media {
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 9;
 }
 .catalogue-new-card-media-viewport {
   position: relative;
@@ -1965,7 +1964,7 @@ html.catalogue-shared-product-view .catalogue-new-content {
   touch-action: manipulation;
 }
 .catalogue-new-card > .catalogue-new-card-media .catalogue-new-card-media-viewport {
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 9;
 }
 .catalogue-new-card-media-slide {
   position: absolute;

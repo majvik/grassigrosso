@@ -13,9 +13,9 @@ const [manifest, snapshot] = await Promise.all([
   readJson(manifestPath),
   readJson('public/catalog-products.snapshot.json'),
 ])
-assert.equal(manifest.models.length, 29, 'Expected 29 designer selections')
-assert.equal(new Set(manifest.models.map((model) => model.slug)).size, 29, 'Expected unique designer slugs')
-assert.equal(new Set(manifest.models.map((model) => model.documentId)).size, 29, 'Expected unique Strapi document IDs')
+assert.equal(manifest.models.length, 30, 'Expected 30 designer selections')
+assert.equal(new Set(manifest.models.map((model) => model.slug)).size, 30, 'Expected unique designer slugs')
+assert.equal(new Set(manifest.models.map((model) => model.documentId)).size, 30, 'Expected unique Strapi document IDs')
 
 const textFallbacks = {
   balance: { pageDescription: 'Беспружинный матрас. Высота 17 см.', coverDescription: 'Хлопковый тик, стёганный на синтепоне' },
@@ -26,16 +26,16 @@ const textFallbacks = {
 const mediaUrl = (media) => media?.fallbackSrc || media?.src
 
 function verifyFeed(feed, source) {
-  assert.equal(feed.items.length, 32, `${source}: expected 32 active products`)
+  assert.equal(feed.items.length, 30, `${source}: expected 30 active products`)
   const products = new Map(feed.items.map((item) => [item.slug, item]))
-  assert.equal(products.size, 32, `${source}: expected 32 distinct slugs`)
+  assert.equal(products.size, 30, `${source}: expected 30 distinct slugs`)
   for (const { slug, documentId, coverDesktop, coverMobile, gallery } of manifest.models) {
     const product = products.get(slug)
     assert(product, `${source}: missing ${slug}`)
     assert.equal(product.strapiDocumentId, documentId, `${source}: ${slug} document ID`)
     assert.equal(mediaUrl(product.pageCoverDesktop), coverDesktop.url, `${source}: ${slug} desktop cover`)
     assert.equal(mediaUrl(product.pageCoverMobile), coverMobile.url, `${source}: ${slug} mobile cover`)
-    assert.deepEqual(product.gallery.slice(0, gallery.length).map(mediaUrl), gallery.map((frame) => frame.url),
+    assert.deepEqual(product.gallery.map(mediaUrl), gallery.map((frame) => frame.url),
       `${source}: ${slug} designer gallery order`)
     for (const [field, expected] of Object.entries(textFallbacks[slug] || {})) {
       assert.equal(product[field], expected, `${source}: ${slug} ${field}`)
@@ -97,4 +97,4 @@ for (const { coverDesktop, coverMobile, gallery } of manifest.models) {
 for (let index = 0; index < checks.length; index += 8) {
   await Promise.all(checks.slice(index, index + 8).map(([asset, master]) => verifyFile(asset, master)))
 }
-console.log(`Designer feed OK: 32 products, 29 selections, ${assets.length} masters and ${checks.length - assets.length} responsive samples${api ? ' checked over HTTP' : ''}`)
+console.log(`Designer feed OK: 30 products, 30 selections, ${assets.length} masters and ${checks.length - assets.length} responsive samples${api ? ' checked over HTTP' : ''}`)

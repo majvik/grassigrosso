@@ -2,6 +2,7 @@
 // Usage: node scripts/check-product-cover-passport-catalog.mjs http://127.0.0.1:5174 /path/to/designer-current.json
 import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
+import { createHash } from 'node:crypto'
 import { startCatalogChromeSession, cleanupChromeSession, delay } from './lib/catalog-chrome-session.mjs'
 
 const [origin, sourcePath] = process.argv.slice(2)
@@ -9,16 +10,16 @@ assert(origin && sourcePath && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.te
 const [source, res] = await Promise.all([fs.readFile(sourcePath,'utf8').then(JSON.parse), fetch(origin+'/api/catalog/products')])
 assert.equal(res.status,200)
 const {items} = await res.json()
-const records = new Map(source.rows.map(row => [row.strapiDocumentId,row]))
+const records = new Map(source.models.map(row => [row.documentId,{...row,model:row.name,location:{...row.location,lines: row.location.status==='study' && !row.location.lines[0].includes('*') ? [row.location.lines[0]+' *',...row.location.lines.slice(1)] : row.location.lines}}]))
 const {models: approvedMedia} = JSON.parse(await fs.readFile(new URL('./fixtures/catalog-designer-media.json',import.meta.url),'utf8'))
-const coverById = new Map(approvedMedia.map(row => [row.documentId, '/uploads/'+row.coverMobile.filename]))
+const coverById = new Map(approvedMedia.map(row => [row.documentId, '/uploads/'+row.coverDesktop.filename]))
 const firstBySlug = new Map(items.map(item => {
   const first = item.gallery?.find(media => media.src)
   const expected = coverById.get(item.strapiDocumentId) || first?.fallbackSrc || first?.src || item.imageUrl
   return [item.slug, new URL(expected,origin).pathname]
 }))
-assert.equal(records.size,29)
-assert.equal(items.length,32)
+assert.equal(records.size,30)
+assert.equal(items.length,30)
 function expectedCharacteristics(item){
   const authored=(item.pageCharacteristicsMedia||[]).filter(m=>m.src||m.fallbackSrc)
   if(authored.length)return {source:'authored',media:authored}
@@ -61,6 +62,16 @@ try {
         return {characteristicsSource:grid?.dataset.mediaSource,characteristicsUrls:[...band.querySelectorAll('figure img')].map(img=>new URL(img.dataset.originalSrc,location.href).pathname),blur:!!hero.querySelector('[data-product-cover-blur]'),blurOutsideHero:document.querySelectorAll('[data-product-cover-blur]').length,related,images,buttons:band.querySelectorAll('[data-product-characteristics-gallery-trigger]').length,grid:!!grid,columns:getComputedStyle(band).gridTemplateColumns.split(' ').length,title:t.textContent,lines:[...(g?.querySelectorAll('p > span')||[])].map(el=>el.textContent),reason:g?.title,geometry:a.width>0 && a.left>=h.left-1 && a.right<=h.right+1 && a.top>=h.top-1 && a.bottom<=h.bottom+1 && (!b||(b.right<=h.right+1 && b.bottom<=h.bottom+1 && (a.right+5<=b.left || a.bottom+5<=b.top))),hasOrphan:!!g&&!g.textContent.trim()}
       })()`)
       const label=product.slug+'@'+width
+      if (width===390 && product.slug==='sky-foam') {
+        // Pin the reviewed mobile crop: the embedded label must not drift out of frame.
+        const url=await cdp.evaluate(`document.querySelector('[data-product-cover-image] picture img')?.currentSrc`)
+        assert(url?.includes('--product-cover-mobile'),label+' reviewed mobile image')
+        const filename=new URL(url,origin).pathname.replace('/uploads/','')
+        const approved=approvedMedia.find(p=>p.slug==='sky-foam').coverDesktop.variants.find(v=>v.filename===filename)
+        assert(approved?.sha256,label+' crop reference')
+        const response=await fetch(url);assert(response.ok,label+' crop response')
+        assert.equal(createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex'),approved.sha256,label+' reviewed crop identity')
+      }
       assert.equal(d.title,title,label+' name')
       assert.equal(d.blur,product.pageCoverMuted===true && width>900,label+' desktop-only CMS blur flag')
       assert.equal(d.blurOutsideHero,d.blur?1:0,label+' hero-only effect')
@@ -77,6 +88,6 @@ try {
       if(truth){assert.equal(d.reason,truth.location.status==='study'?'Предложенная локация и свет':'Из паспорта интерьера',label);reviewed++}
     }
   }
-  assert.equal(reviewed,58)
-  console.log('Verified 32 live local product routes × 390/1900 px: 29 exact named passports and 3 correct fallbacks, all real cutaways, no empty gallery or column, no blank pins, overlaps or cropped titles, static related covers identical to listing.')
+  assert.equal(reviewed,60)
+  console.log('Verified 30 live local product routes × 390/1900 px: 30 exact named passports, all real cutaways, no empty gallery or column, no blank pins, overlaps or cropped titles, static related covers identical to listing.')
 } finally {for(const session of sessions)cleanupChromeSession(session)}

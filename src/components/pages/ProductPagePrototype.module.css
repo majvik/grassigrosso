@@ -40,7 +40,7 @@
 /* Designer's wide passport composition (1901 × 761 reference).
    Keep the checked-in square art direction for mobile. */
 @media (min-width: 901px) {
-  .productCover[data-cover-passport='true'] { aspect-ratio: 5 / 2; }
+  .productCover[data-cover-passport='true'] { aspect-ratio: 160 / 63; }
   .productCover[data-cover-passport='true'] > picture > img { object-position: center top; }
 }
 .productCover[data-cover-passport='true'][data-cover-present='true']::after {
@@ -79,7 +79,7 @@
   display: block;
   pointer-events: none;
   color: #fff;
-  filter: drop-shadow(0 1px 5px #0005);
+  filter: drop-shadow(0 3px clamp(9px, 1cqw, 18px) rgb(0 0 0 / 18%));
 }
 .coverWordmark[data-has-location='true'] { width: 66cqw; }
 .coverWordmark text {
@@ -88,6 +88,22 @@
   font-weight: 400;
   letter-spacing: -.042em;
 }
+/* Keep the static measured text as the accessible/mobile fallback; animate only masked desktop glyphs. */
+.coverWordmark [data-cover-title-mask] { display: none; }
+.coverWordmark [data-cover-title-static] { opacity: 1; }
+@media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
+  .coverWordmark[data-letters-ready='true'] [data-cover-title-static] { opacity: 0; }
+  .coverWordmark[data-letters-ready='true'] [data-cover-title-mask] { display: block; }
+  .coverTitleLetter { transform: translateY(240px); }
+  .coverWordmark[data-cover-animate='true'] .coverTitleLetter {
+    animation: cover-title-letter-slide-up 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+@keyframes cover-title-letter-slide-up {
+  from { transform: translateY(240px); }
+  to { transform: translateY(0); }
+}
+
 .coverLocation {
   position: absolute;
   z-index: 2;
@@ -101,6 +117,7 @@
   font-size: 0.7143cqw;
   line-height: 1.48;
   letter-spacing: .01em;
+  opacity: 0.6;
   text-shadow: 0 1px 4px #14130fba, 0 1px 12px #171109c9;
 }
 

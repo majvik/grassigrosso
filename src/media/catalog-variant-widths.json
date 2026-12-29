@@ -1,2091 +1,7 @@
 {
-  "/uploads/responsive/aspect_0b78cde0d6--collection-card": [
-    768,
-    1034
-  ],
-  "/uploads/responsive/aspect_0b78cde0d6--product-fullscreen": [
-    1024,
-    1034
-  ],
-  "/uploads/responsive/aspect_0b78cde0d6--product-slider-wide": [
-    768,
-    1034
-  ],
-  "/uploads/responsive/designer-advance-desktop-9d48f92d6f00b3d5--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-advance-gallery-01-5b5c60d338b9977c--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-advance-gallery-01-5b5c60d338b9977c--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-advance-gallery-01-5b5c60d338b9977c--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-advance-gallery-02-5034d5a5b351903d--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-advance-gallery-02-5034d5a5b351903d--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-advance-gallery-02-5034d5a5b351903d--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-advance-mobile-154907560c68f0ca--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-advance-mobile-154907560c68f0ca--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-balance-comfort-desktop-bbbc9b5fb88a93a8--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-balance-comfort-gallery-01-030a375d50ab323e--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-balance-comfort-gallery-01-030a375d50ab323e--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-balance-comfort-gallery-01-030a375d50ab323e--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-balance-comfort-mobile-6df78b409299a5a7--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-balance-comfort-mobile-6df78b409299a5a7--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-balance-desktop-1bb806804ec9db54--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-balance-gallery-01-a68dcf1647f1ffc8--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-balance-gallery-01-a68dcf1647f1ffc8--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-balance-gallery-01-a68dcf1647f1ffc8--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-balance-mobile-1911a4667aa5f10b--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-balance-mobile-1911a4667aa5f10b--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-bliss-desktop-6e7574c0bf73d453--product-cover-desktop": [
-    1440,
-    1664
-  ],
-  "/uploads/responsive/designer-bliss-mobile-5331c268f0304ac2--collection-card": [
-    768,
-    936
-  ],
-  "/uploads/responsive/designer-bliss-mobile-5331c268f0304ac2--product-cover-mobile": [
-    900,
-    936
-  ],
-  "/uploads/responsive/designer-davos-desktop-f58c00d99a591926--product-cover-desktop": [
-    1440,
-    1824
-  ],
-  "/uploads/responsive/designer-davos-gallery-01-3e38c0d19593ea62--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-davos-gallery-02-ab35ab44ef3f7499--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-davos-gallery-02-ab35ab44ef3f7499--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-davos-gallery-02-ab35ab44ef3f7499--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-desktop-00e491f0c35a19fd--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-01-b0b199c7f7c60a8b--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-01-b0b199c7f7c60a8b--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-01-b0b199c7f7c60a8b--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-02-72e86b62cef85c73--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-02-72e86b62cef85c73--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-02-72e86b62cef85c73--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-03-7e744a6e5999aaba--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-03-7e744a6e5999aaba--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-03-7e744a6e5999aaba--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-gallery-04-130502114e73b797--product-slider-wide": [
-    768,
-    1152
-  ],
-  "/uploads/responsive/designer-davos-mix-mobile-84d730ff6477e386--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mix-mobile-84d730ff6477e386--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-davos-mobile-8f223ab55f3a6477--collection-card": [
-    768,
-    1026
-  ],
-  "/uploads/responsive/designer-davos-mobile-8f223ab55f3a6477--product-cover-mobile": [
-    900,
-    1026
-  ],
-  "/uploads/responsive/designer-discovery-desktop-93df0a9b082d75ba--product-cover-desktop": [
-    1440,
-    2240
-  ],
-  "/uploads/responsive/designer-discovery-gallery-01-65413b38c0367193--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-discovery-gallery-02-0686ffc935340a9c--catalog-card": [
-    400,
-    702
-  ],
-  "/uploads/responsive/designer-discovery-gallery-02-0686ffc935340a9c--product-fullscreen": [
-    1024,
-    1248
-  ],
-  "/uploads/responsive/designer-discovery-gallery-02-0686ffc935340a9c--product-slider": [
-    470,
-    702
-  ],
-  "/uploads/responsive/designer-discovery-gallery-02-0686ffc935340a9c--product-slider-wide": [
-    702,
-    702
-  ],
-  "/uploads/responsive/designer-discovery-gallery-03-9862bf425d218ac5--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-discovery-mobile-5c5859b576eb8652--collection-card": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-discovery-mobile-5c5859b576eb8652--product-cover-mobile": [
-    900,
-    1260
-  ],
-  "/uploads/responsive/designer-dynamic-desktop-6232faa890d5a852--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-dynamic-gallery-01-f1a8b7e620969cd6--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-dynamic-gallery-01-f1a8b7e620969cd6--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-dynamic-gallery-01-f1a8b7e620969cd6--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-dynamic-mobile-857005fd6a20c5b5--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-dynamic-mobile-857005fd6a20c5b5--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-elio-desktop-cd40df6de0b439f9--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-elio-gallery-01-079550466af0a135--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-elio-gallery-01-079550466af0a135--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-elio-gallery-01-079550466af0a135--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-elio-mobile-22bdc7b2482cc74d--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-elio-mobile-22bdc7b2482cc74d--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-desktop-e5f2bfc62d455079--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-evolution-gallery-01-baa43a454a41320f--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-evolution-gallery-01-baa43a454a41320f--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-gallery-01-baa43a454a41320f--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-gallery-02-617d2c478fec9b89--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-evolution-gallery-02-617d2c478fec9b89--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-gallery-02-617d2c478fec9b89--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-gallery-03-44d243631d10f9d3--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-evolution-gallery-03-44d243631d10f9d3--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-gallery-03-44d243631d10f9d3--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-mobile-63af13e2e7d017cc--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-evolution-mobile-63af13e2e7d017cc--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-galaksi-desktop-e1d9e4a88175ccde--product-cover-desktop": [
-    1440,
-    2240
-  ],
-  "/uploads/responsive/designer-galaksi-mobile-5ee1cd148c13cbf3--collection-card": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-galaksi-mobile-5ee1cd148c13cbf3--product-cover-mobile": [
-    900,
-    1260
-  ],
-  "/uploads/responsive/designer-grand-desktop-feffe4ba2abfadb9--product-cover-desktop": [
-    1440,
-    2240
-  ],
-  "/uploads/responsive/designer-grand-gallery-01-adb87be786d2da6f--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-grand-mobile-04e95eda30c036d9--collection-card": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-grand-mobile-04e95eda30c036d9--product-cover-mobile": [
-    900,
-    1260
-  ],
-  "/uploads/responsive/designer-gravity-desktop-ad83075579b081bd--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-gravity-gallery-01-10dde4f1986a15b0--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-gravity-gallery-01-10dde4f1986a15b0--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-gravity-gallery-01-10dde4f1986a15b0--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-gravity-mobile-087274b9fb2987d4--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-gravity-mobile-087274b9fb2987d4--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-hard-format-desktop-2ace76289032e798--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-hard-format-mobile-8a30455cd1abac83--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-hard-format-mobile-8a30455cd1abac83--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-desktop-43d4a3b486bb6722--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-imperio-gallery-01-1c60883d2a1581e1--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-imperio-gallery-01-1c60883d2a1581e1--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-gallery-01-1c60883d2a1581e1--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-gallery-02-f96324ea711b4d9e--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-imperio-gallery-02-f96324ea711b4d9e--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-gallery-02-f96324ea711b4d9e--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-gallery-03-c0c368f44b0424b5--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-imperio-gallery-03-c0c368f44b0424b5--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-gallery-03-c0c368f44b0424b5--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-mobile-8c055dfcf8d9b97f--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imperio-mobile-8c055dfcf8d9b97f--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-imprint-desktop-126f2475dc9663ac--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-imprint-gallery-01-afa9da9010b7f143--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-imprint-gallery-01-afa9da9010b7f143--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-imprint-gallery-01-afa9da9010b7f143--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imprint-mobile-7d9a3c5e4d56f366--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-imprint-mobile-7d9a3c5e4d56f366--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-lider-desktop-f0e406f5c8107180--product-cover-desktop": [
-    1440,
-    2240
-  ],
-  "/uploads/responsive/designer-lider-gallery-01-ca19879cb06c5413--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-lider-mobile-cf9d675005b523e2--collection-card": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-lider-mobile-cf9d675005b523e2--product-cover-mobile": [
-    900,
-    1260
-  ],
-  "/uploads/responsive/designer-luxor-desktop-c13b46300f380041--product-cover-desktop": [
-    1440,
-    1519
-  ],
-  "/uploads/responsive/designer-luxor-gallery-01-7fc5d3e265411205--product-slider-wide": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-luxor-gallery-02-fe49c5d37bf7569e--product-fullscreen": [
-    1024,
-    1744
-  ],
-  "/uploads/responsive/designer-luxor-gallery-02-fe49c5d37bf7569e--product-slider-wide": [
-    768,
-    981
-  ],
-  "/uploads/responsive/designer-luxor-mobile-5f8d47939b9addc1--collection-card": [
-    768,
-    855
-  ],
-  "/uploads/responsive/designer-luxor-mobile-5f8d47939b9addc1--product-cover-mobile": [
-    855,
-    855
-  ],
-  "/uploads/responsive/designer-magic-desktop-4aa019c179ae129f--product-cover-desktop": [
-    1440,
-    2240
-  ],
-  "/uploads/responsive/designer-magic-mobile-368352789b2f04ec--collection-card": [
-    768,
-    1260
-  ],
-  "/uploads/responsive/designer-magic-mobile-368352789b2f04ec--product-cover-mobile": [
-    900,
-    1260
-  ],
-  "/uploads/responsive/designer-optima-desktop-52b6b3ee2dc2e852--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-optima-gallery-01-4c23af6768624495--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-optima-gallery-01-4c23af6768624495--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-optima-gallery-01-4c23af6768624495--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-optima-mobile-3b67e3b26a625b89--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-optima-mobile-3b67e3b26a625b89--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-orient-desktop-f5f7fb3328132420--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-orient-mobile-32ac4715180a486b--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-orient-mobile-32ac4715180a486b--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-orient-plus-desktop-4c75a8761f89a672--product-cover-desktop": [
-    1440,
-    1664
-  ],
-  "/uploads/responsive/designer-orient-plus-mobile-642e233d30769b06--collection-card": [
-    768,
-    936
-  ],
-  "/uploads/responsive/designer-orient-plus-mobile-642e233d30769b06--product-cover-mobile": [
-    900,
-    936
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-desktop-7df4523effa2665b--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-gallery-01-133de9ef53450fa6--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-gallery-01-133de9ef53450fa6--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-gallery-01-133de9ef53450fa6--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-mobile-e64b9c3037d5e485--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-ortofoam-plus-mobile-e64b9c3037d5e485--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-desktop-e8982312fc6a2608--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-gallery-01-be7a3154519436fb--product-fullscreen": [
-    1024,
-    1664
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-gallery-01-be7a3154519436fb--product-slider": [
-    470,
-    936
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-gallery-01-be7a3154519436fb--product-slider-wide": [
-    768,
-    936
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-mobile-335e35b6f86f8031--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-ortofoam-standard-mobile-335e35b6f86f8031--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-premier-lux-desktop-9420bfe3916117a5--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-premier-lux-mobile-d5ef90324bd9abb1--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-premier-lux-mobile-d5ef90324bd9abb1--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-03-ef54a38257e9e24b--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-04-679dd5f2527db7d7--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-05-16c3439f046a5939--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-06-d6cbefed7ddf58f7--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-07-ef4b9872399897d1--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-08-e9cab1a6ebd71c30--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-08-e9cab1a6ebd71c30--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-08-e9cab1a6ebd71c30--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-09-12a9b4f8a8bf4d4c--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-09-12a9b4f8a8bf4d4c--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-advance-ref-09-12a9b4f8a8bf4d4c--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-01-1b5262df2a33d706--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-02-147791add3482922--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-03-2f7d32eff30f9d66--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-04-113cac9cbfeeab47--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-05-133123fc79b68825--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-05-133123fc79b68825--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-06-f9e550e7e7f13209--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-06-f9e550e7e7f13209--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-06-f9e550e7e7f13209--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-07-2370bb60c18bc63d--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-07-2370bb60c18bc63d--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-comfort-ref-07-2370bb60c18bc63d--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-03-54d993c891300a30--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-04-4c4160d333fc2c85--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-05-a6078ce234c8a855--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-06-e7c880339ab46253--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-07-d28df94957ad87c1--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-08-58a03190234ebfb6--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-08-58a03190234ebfb6--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-09-69f058a7f858f42b--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-09-69f058a7f858f42b--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-09-69f058a7f858f42b--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-10-b96bc5c79ed2e237--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-10-b96bc5c79ed2e237--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-balance-ref-10-b96bc5c79ed2e237--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-03-8d24f9f571285ec8--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-05-cf20b0e3f6e544b7--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-06-09b762a2bde22c62--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-07-4d53d64ee905e4a1--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-08-114355070d6d320a--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-08-114355070d6d320a--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-09-037b19f3149cac9a--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-09-037b19f3149cac9a--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-09-037b19f3149cac9a--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-10-dfef066c4460cc67--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-10-dfef066c4460cc67--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-bliss-ref-10-dfef066c4460cc67--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-03-eae36717422b7d0c--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-04-8770f40a54671e20--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-05-98f96af3120c9b93--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-06-497f2d77e8e8e830--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-07-b897e7deb351cccc--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-08-bb5ed6370d6bb610--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-08-bb5ed6370d6bb610--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-09-20cbc670424c2388--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-09-20cbc670424c2388--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-09-20cbc670424c2388--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-10-ab6e6a98a0f0c07a--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-10-ab6e6a98a0f0c07a--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-mix-ref-10-ab6e6a98a0f0c07a--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-03-2fda4faf51e64611--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-05-3cd5dd247828a683--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-06-596ecf77fbbb5bb1--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-07-15f5c534cdcc394a--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-08-04a4d4e6535ed7aa--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-08-04a4d4e6535ed7aa--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-09-6976ada6347f7c9b--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-09-6976ada6347f7c9b--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-09-6976ada6347f7c9b--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-10-3d4fd1d5f9a1c789--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-10-3d4fd1d5f9a1c789--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-davos-ref-10-3d4fd1d5f9a1c789--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-01-a27308f16efd9705--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-02-93ce8c43cb52f057--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-03-c58eb9e78fdf3d22--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-04-84e7756c20f67155--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-05-9dce09d7b1f4bbee--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-05-9dce09d7b1f4bbee--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-06-5cebb5b3ad76b089--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-06-5cebb5b3ad76b089--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-06-5cebb5b3ad76b089--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-07-97c7199c3f0c870a--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-07-97c7199c3f0c870a--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-discovery-ref-07-97c7199c3f0c870a--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-discovery-v1-04-d22b712102fa58c5--catalog-card": [
-    400,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v1-04-d22b712102fa58c5--product-fullscreen": [
-    640,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v1-04-d22b712102fa58c5--product-fullscreen-mobile": [
-    512,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v1-04-d22b712102fa58c5--product-slider": [
-    470,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v1-04-d22b712102fa58c5--product-slider-wide": [
-    640,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v2-03-f135723df21a051e--catalog-card": [
-    400,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v2-03-f135723df21a051e--product-fullscreen": [
-    640,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v2-03-f135723df21a051e--product-fullscreen-mobile": [
-    512,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v2-03-f135723df21a051e--product-slider": [
-    470,
-    640
-  ],
-  "/uploads/responsive/designer-r01-discovery-v2-03-f135723df21a051e--product-slider-wide": [
-    640,
-    640
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-04-766f69ab11c2be24--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-07-56f5d1f4a4a6b1db--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-08-98ea4e2a66e381e8--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-08-98ea4e2a66e381e8--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-08-98ea4e2a66e381e8--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-09-e43845cf4f5ccdf8--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-09-e43845cf4f5ccdf8--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-dynamic-ref-09-e43845cf4f5ccdf8--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-03-513094c91bbfb9d7--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-04-39e48d8341ac64fb--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-05-cea82d2200a0b4cd--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-06-784bce25f97e1749--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-07-4349a8e218ed8335--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-08-50d3316b6857eac4--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-08-50d3316b6857eac4--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-09-85a76f90f30b8f7e--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-09-85a76f90f30b8f7e--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-09-85a76f90f30b8f7e--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-10-88e00f51e4cbcc9a--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-10-88e00f51e4cbcc9a--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-elio-ref-10-88e00f51e4cbcc9a--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-03-54ac4aec6ba36975--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-05-d3e126a55d2f383f--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-06-554513af094f2159--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-07-39ca2c9a40e97a66--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-08-e72a3189bdb7e02f--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-08-e72a3189bdb7e02f--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-09-b81eae8209665451--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-09-b81eae8209665451--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-09-b81eae8209665451--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-10-cb79d76e66ec63ee--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-10-cb79d76e66ec63ee--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-evolution-ref-10-cb79d76e66ec63ee--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-03-b3e5d01659bde2ce--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-05-44bff058d0b47ed2--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-06-0cba92457346d110--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-07-6b8c887fa5d5bdd7--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-08-d6ff7bc33da5f12a--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-08-d6ff7bc33da5f12a--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-09-3dd2b47c75c4f489--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-09-3dd2b47c75c4f489--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-09-3dd2b47c75c4f489--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-10-0880d7c0935edff0--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-10-0880d7c0935edff0--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-galaksi-ref-10-0880d7c0935edff0--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-03-bac6741fb1c7e21b--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-05-01a44d37186a89c3--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-06-b13391cef5ed5342--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-07-6e9f31230a2c8b4b--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-08-759b2c335803255a--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-08-759b2c335803255a--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-09-a70a574329e9fe5a--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-09-a70a574329e9fe5a--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-09-a70a574329e9fe5a--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-10-b33ab8dfd66f39f3--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-10-b33ab8dfd66f39f3--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-grand-ref-10-b33ab8dfd66f39f3--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-grassi-flexi-blue-017-953ff0899708b28c--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-flexi-cream-051-r02-d7170d3ab5b3eb8f--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-flexi-sage-002-15fa37bce1f46375--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-foam-edge-245-1c0db536991150a3--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-graphite-suede-236-c2e178a482a4a631--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-imperio-caustic-238-43ea786b3b56df0b--product-material": [
-    768,
-    1200
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-bicotton-5063b7678c29f786--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-elax-a878cf2c9af1cfa4--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-forplit-0414381c1cdfae5f--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-graysoft-r02-7d942f4358a286a4--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-jacquard-a86de49d9dc8fdf6--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-knit-b16a86e2111aeee3--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-matting-f716bfdafce23fcf--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-pocket-321ca2adcd2928be--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-premium-a73e49bb62603948--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-material-thermal-056148456437151d--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-memory-foam-076-b10718b70a50fc5d--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-grassi-perforated-latex-040-0ecf486ed31ff0a9--product-material": [
-    768,
-    1254
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-03-5e240b913a09fa52--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-04-8f427e3955ccebf1--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-05-d46b3a18e1d67500--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-06-9fcea67da6c38991--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-07-634b5b1267229fce--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-08-9e35d334e969dc9d--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-08-9e35d334e969dc9d--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-09-945476cfb89e1ec6--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-09-945476cfb89e1ec6--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-09-945476cfb89e1ec6--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-10-469e38a736ad71c7--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-10-469e38a736ad71c7--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-gravity-ref-10-469e38a736ad71c7--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-01-80845b37c7efa916--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-02-f36a3c7f56e9264a--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-03-06f292bc42751d00--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-04-ab8cf64077de7479--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-05-5f283bfcc987ca2d--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-05-5f283bfcc987ca2d--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-06-2045c6e0b36fce88--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-06-2045c6e0b36fce88--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-06-2045c6e0b36fce88--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-07-b8462352c737e443--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-07-b8462352c737e443--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-hard-format-ref-07-b8462352c737e443--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-03-94ade7b082e64a07--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-05-a2871b73dbbf3e75--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-06-825d7160daab4106--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-07-6c2e09d459355e22--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-08-adbeda7cc8786770--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-08-adbeda7cc8786770--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-09-fdf31efdf7ec196c--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-09-fdf31efdf7ec196c--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-09-fdf31efdf7ec196c--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-10-8054c629dc95d205--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-10-8054c629dc95d205--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imperio-ref-10-8054c629dc95d205--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-03-f18b91fcba1349a8--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-05-ddec65500632d9de--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-06-8acc5f10269f8e9e--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-07-3664820bc18817ab--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-08-c70e9f779b97cc03--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-08-c70e9f779b97cc03--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-09-d409e0c567199809--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-09-d409e0c567199809--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-09-d409e0c567199809--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-10-cd05e0cfa9cc1779--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-10-cd05e0cfa9cc1779--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-imprint-ref-10-cd05e0cfa9cc1779--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-03-115eeb125e2f2797--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-05-887c4cbd7fc58d73--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-06-1e365fd096da16a7--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-07-6e72049a6d6df930--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-08-0e9db4b0895a3399--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-08-0e9db4b0895a3399--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-09-8306053ffac8f7de--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-09-8306053ffac8f7de--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-09-8306053ffac8f7de--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-10-257ff8d46393fa69--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-10-257ff8d46393fa69--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-lider-ref-10-257ff8d46393fa69--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-03-a17d5d3dabef9ffb--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-05-1414090bc8965d58--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-06-ad4da45d1a3a01ad--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-07-04c613952417d35e--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-08-2142276c47505836--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-08-2142276c47505836--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-09-3848dfcd2f375108--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-09-3848dfcd2f375108--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-09-3848dfcd2f375108--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-10-5d4f9fcd6867e256--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-10-5d4f9fcd6867e256--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-luxor-ref-10-5d4f9fcd6867e256--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-03-2ab73d043e270a14--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-05-ec108ca27f60661b--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-06-f5065cf5c44d9e02--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-07-72476c437ee46115--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-08-74ff32f9925813fb--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-08-74ff32f9925813fb--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-09-4a0f54b240f012c6--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-09-4a0f54b240f012c6--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-09-4a0f54b240f012c6--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-10-30162655c67355aa--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-10-30162655c67355aa--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-magic-ref-10-30162655c67355aa--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-04-3cd03e5aef533635--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-07-3bbef7326b629574--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-08-da195d6646502b72--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-08-da195d6646502b72--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-08-da195d6646502b72--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-09-62e4b2ea198427d6--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-09-62e4b2ea198427d6--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-optima-ref-09-62e4b2ea198427d6--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-03-e96cabfdf3811e76--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-05-f4b10814fe86ce59--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-06-22f9cdb69b8eae84--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-07-196ed07c93e586a0--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-08-55db8bfb4473b014--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-08-55db8bfb4473b014--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-09-b31258936910301e--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-09-b31258936910301e--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-09-b31258936910301e--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-10-8488e9135450ba6d--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-10-8488e9135450ba6d--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-plus-ref-10-8488e9135450ba6d--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-03-4f790a2c02bb1a62--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-05-30d3b85acab8c56b--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-06-99384434f529e549--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-07-d3f9ed759e11b2a4--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-08-77fa673a6afa54f1--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-08-77fa673a6afa54f1--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-09-0a57546060cafcf3--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-09-0a57546060cafcf3--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-09-0a57546060cafcf3--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-10-7df3b7466771bfa8--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-10-7df3b7466771bfa8--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-orient-ref-10-7df3b7466771bfa8--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-01-c6a3817537ac5287--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-02-188d1025c114448f--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-03-81b2f4f19a809832--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-04-715abfc0890948dc--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-05-39a1092510e1bba4--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-05-39a1092510e1bba4--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-06-580e3b94eb7d4c2e--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-06-580e3b94eb7d4c2e--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-06-580e3b94eb7d4c2e--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-07-27d13e58a215b79b--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-07-27d13e58a215b79b--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-premier-lux-ref-07-27d13e58a215b79b--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-04-0e944f479c2ef361--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-07-c6d4003b90fb1cf7--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-08-e536f9aa084608fc--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-08-e536f9aa084608fc--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-08-e536f9aa084608fc--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-09-0775fe4178006971--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-09-0775fe4178006971--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-relax-plus-ref-09-0775fe4178006971--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-01-2227262bf31d6cd2--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-02-1338574b9ccc7fa8--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-03-1e5910bd0f8f662e--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-04-b970ae15632e0daa--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-05-c03afc8635e5cac8--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-05-c03afc8635e5cac8--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-06-fa171a2d778f267e--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-06-fa171a2d778f267e--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-06-fa171a2d778f267e--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-07-e46acf74b4137e2d--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-07-e46acf74b4137e2d--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-sky-foam-ref-07-e46acf74b4137e2d--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-01-e5d06c20a3d1308d--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-02-fadf93a59f6b1367--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-03-4fe1a0d228f435df--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-04-e1fc793f37c800ce--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-05-e1598ab4a7bd21d7--product-fullscreen": [
-    887,
-    887
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-05-e1598ab4a7bd21d7--product-fullscreen-mobile": [
-    512,
-    887
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-06-f79a31458e5d0a5b--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-06-f79a31458e5d0a5b--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-06-f79a31458e5d0a5b--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-07-3f70f01f2a61b30b--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-07-3f70f01f2a61b30b--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-supreme-grey-soft-ref-07-3f70f01f2a61b30b--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-04-e0a46c5bea2325d4--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-07-85e5a8388219af5e--product-fullscreen": [
-    1024,
-    1167
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-08-ee66f51625cc7879--product-characteristics": [
-    400,
-    615
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-08-ee66f51625cc7879--product-fullscreen": [
-    615,
-    615
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-08-ee66f51625cc7879--product-fullscreen-mobile": [
-    512,
-    615
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-09-c2626247c112fcbe--product-characteristics": [
-    400,
-    560
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-09-c2626247c112fcbe--product-fullscreen": [
-    560,
-    560
-  ],
-  "/uploads/responsive/designer-r01-twin-ref-09-c2626247c112fcbe--product-fullscreen-mobile": [
-    512,
-    560
-  ],
-  "/uploads/responsive/designer-relax-plus-desktop-643ee11789f2cdbc--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-relax-plus-gallery-01-cbb8e609fafdb7d5--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-relax-plus-gallery-01-cbb8e609fafdb7d5--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-relax-plus-gallery-01-cbb8e609fafdb7d5--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-relax-plus-mobile-245d59f7452d0b93--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-relax-plus-mobile-245d59f7452d0b93--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-sky-foam-desktop-b089f2c57106f6f5--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-sky-foam-mobile-6e7d0940d5f11e14--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-sky-foam-mobile-6e7d0940d5f11e14--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-desktop-3792ee5faf3837d9--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd--product-fullscreen": [
-    1024,
-    1616
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd--product-slider": [
-    470,
-    909
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd--product-slider-wide": [
-    768,
-    909
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-mobile-72356eb3be143b1a--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-supreme-grey-soft-mobile-72356eb3be143b1a--product-cover-mobile": [
-    900,
-    900
-  ],
-  "/uploads/responsive/designer-twin-desktop-43889af1ccd7f006--product-cover-desktop": [
-    1440,
-    1600
-  ],
-  "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--product-fullscreen": [
-    1024,
-    1600
-  ],
-  "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--product-slider": [
-    470,
-    900
-  ],
-  "/uploads/responsive/designer-twin-gallery-01-3109ac937fd66067--product-slider-wide": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-twin-mobile-2e114ed44cf3958f--collection-card": [
-    768,
-    900
-  ],
-  "/uploads/responsive/designer-twin-mobile-2e114ed44cf3958f--product-cover-mobile": [
-    900,
-    900
-  ],
   "/uploads/responsive/download_catalog_cover_4eb40d86f8--download-catalog": [
     768,
     880
-  ],
-  "/uploads/responsive/ortofoam_plus_160ac099ba--product-fullscreen": [
-    1024,
-    1034
-  ],
-  "/uploads/responsive/ortofoam_plus_160ac099ba--product-slider-wide": [
-    768,
-    1034
-  ],
-  "/uploads/responsive/ortofoam_standard_50cf10ea6d--product-fullscreen": [
-    1024,
-    1034
-  ],
-  "/uploads/responsive/ortofoam_standard_50cf10ea6d--product-slider-wide": [
-    768,
-    1034
   ],
   "/uploads/responsive/photo_2026_06_01_18_03_25_4272884eaa--catalog-hero": [
     768,
@@ -2099,28 +15,1456 @@
     768,
     1280
   ],
-  "/uploads/responsive/premier_2c2d5c8a99--collection-card": [
-    768,
-    1034
+  "/uploads/responsive/r15-01a44d37186a89c365e055c0--product-fullscreen": [
+    1024,
+    1600
   ],
-  "/uploads/responsive/premier_2c2d5c8a99--product-fullscreen": [
+  "/uploads/responsive/r15-037b19f3149cac9a9cb8a0f4--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-037b19f3149cac9a9cb8a0f4--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-037b19f3149cac9a9cb8a0f4--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-04a4d4e6535ed7aaf87761c3--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-04a4d4e6535ed7aaf87761c3--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-04c613952417d35e00970539--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-06f292bc42751d00793b319e--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-0775fe417800697130d32025--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-0775fe417800697130d32025--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-0775fe417800697130d32025--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-0880d7c0935edff085bad4c8--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-0880d7c0935edff085bad4c8--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-0880d7c0935edff085bad4c8--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-09b762a2bde22c621843aed0--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-0a57546060cafcf33f422309--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-0a57546060cafcf33f422309--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-0a57546060cafcf33f422309--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-0cba92457346d11027c0238a--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-0e944f479c2ef361e09227c2--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-0e9db4b0895a339999929c04--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-0e9db4b0895a339999929c04--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-113cac9cbfeeab477dfe92b0--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-114355070d6d320a30ed48b0--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-114355070d6d320a30ed48b0--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-115eeb125e2f27974b711431--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-12a9b4f8a8bf4d4c9524dd32--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-12a9b4f8a8bf4d4c9524dd32--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-12a9b4f8a8bf4d4c9524dd32--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-133123fc79b6882564f8503d--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-133123fc79b6882564f8503d--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-1338574b9ccc7fa866e6f2d9--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-1414090bc8965d58c019f30b--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-147791add3482922ab36e10d--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-16c3439f046a59394f11685f--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-188d1025c114448f876f1be6--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-196ed07c93e586a0b91a552e--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-1b5262df2a33d70603489606--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-1e365fd096da16a7567a7473--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-1e5910bd0f8f662e5e1744d4--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-2045c6e0b36fce88649a1284--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-2045c6e0b36fce88649a1284--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-2045c6e0b36fce88649a1284--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-20cbc670424c2388d99cb968--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-20cbc670424c2388d99cb968--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-20cbc670424c2388d99cb968--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-2142276c475058362097633a--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-2142276c475058362097633a--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-2227262bf31d6cd2cf4a27f8--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-22a1fc71ab4f460eb582651a--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-22a1fc71ab4f460eb582651a--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-22a1fc71ab4f460eb582651a--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-22f9cdb69b8eae841ca59d2b--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-2370bb60c18bc63d35ac7652--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-2370bb60c18bc63d35ac7652--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-2370bb60c18bc63d35ac7652--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-257ff8d46393fa69e954eaaf--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-257ff8d46393fa69e954eaaf--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-257ff8d46393fa69e954eaaf--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-27d13e58a215b79b7e86c2ef--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-27d13e58a215b79b7e86c2ef--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-27d13e58a215b79b7e86c2ef--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-2ab73d043e270a140cae0611--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-2b4f0a5e078392d606a1d7f0--product-slider-wide": [
+    768,
+    1260
+  ],
+  "/uploads/responsive/r15-2f7d32eff30f9d66230690d9--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-2fb6e349d0f06a0611fd5ee8--product-fullscreen": [
+    1024,
+    1744
+  ],
+  "/uploads/responsive/r15-2fb6e349d0f06a0611fd5ee8--product-slider-wide": [
+    768,
+    981
+  ],
+  "/uploads/responsive/r15-2fda4faf51e6461104a32588--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-30162655c67355aa056d668f--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-30162655c67355aa056d668f--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-30162655c67355aa056d668f--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-30d3b85acab8c56bf61cde01--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-3664820bc18817abe1dc6d30--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-3791af8959e0e19808ff4b22--product-slider-wide": [
+    768,
+    1260
+  ],
+  "/uploads/responsive/r15-3848dfcd2f375108f5088b1f--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-3848dfcd2f375108f5088b1f--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-3848dfcd2f375108f5088b1f--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-39a1092510e1bba4ee39cb1e--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-39a1092510e1bba4ee39cb1e--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-39ca2c9a40e97a66420e606b--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-39e48d8341ac64fb1eb23c7b--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-3bbef7326b629574de3f7b43--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-3c28a7bcf805a2e851f02d42--product-fullscreen": [
+    1024,
+    1248
+  ],
+  "/uploads/responsive/r15-3c28a7bcf805a2e851f02d42--product-slider": [
+    470,
+    702
+  ],
+  "/uploads/responsive/r15-3c28a7bcf805a2e851f02d42--product-slider-wide": [
+    702,
+    702
+  ],
+  "/uploads/responsive/r15-3cd03e5aef53363540362b19--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-3d31a07dd9f85eaa8efb6b31--collection-card": [
+    768,
+    941
+  ],
+  "/uploads/responsive/r15-3d31a07dd9f85eaa8efb6b31--product-cover-desktop": [
+    1440,
+    1672
+  ],
+  "/uploads/responsive/r15-3d31a07dd9f85eaa8efb6b31--product-cover-mobile": [
+    900,
+    941
+  ],
+  "/uploads/responsive/r15-3d4fd1d5f9a1c789f5189b68--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-3d4fd1d5f9a1c789f5189b68--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-3d4fd1d5f9a1c789f5189b68--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-3dd2b47c75c4f489b08de5cf--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-3dd2b47c75c4f489b08de5cf--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-3dd2b47c75c4f489b08de5cf--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-3f70f01f2a61b30b760008bd--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-3f70f01f2a61b30b760008bd--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-3f70f01f2a61b30b760008bd--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-4349a8e218ed833519e86722--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-44bff058d0b47ed2a291d08b--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-469e38a736ad71c7967ca91a--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-469e38a736ad71c7967ca91a--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-469e38a736ad71c7967ca91a--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-497f2d77e8e8e830566b20bb--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-4a0f54b240f012c6b99e02d8--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-4a0f54b240f012c6b99e02d8--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-4a0f54b240f012c6b99e02d8--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-4ab141f14a5669e36e2ea408--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-4ab141f14a5669e36e2ea408--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-4ab141f14a5669e36e2ea408--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-4c4160d333fc2c85064c4cc6--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-4d53d64ee905e4a17b681a8c--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-4f790a2c02bb1a628e4eed82--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-4fe1a0d228f435df20c3e852--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-50d3316b6857eac401f37665--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-50d3316b6857eac401f37665--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-513094c91bbfb9d78c5f6f9e--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-54ac4aec6ba36975d35d1929--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-54d993c891300a30a684313c--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-554513af094f2159f8a04afc--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-55db8bfb4473b01415d3e751--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-55db8bfb4473b01415d3e751--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-56f5d1f4a4a6b1dbea02e74e--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-580e3b94eb7d4c2ef0e49450--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-580e3b94eb7d4c2ef0e49450--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-580e3b94eb7d4c2ef0e49450--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-58a03190234ebfb65a61efe2--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-58a03190234ebfb65a61efe2--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-596ecf77fbbb5bb1b09e75d9--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-5bf8a23eb8a76e41ea0024c3--product-fullscreen": [
+    1024,
+    1388
+  ],
+  "/uploads/responsive/r15-5bf8a23eb8a76e41ea0024c3--product-slider-wide": [
+    768,
+    1388
+  ],
+  "/uploads/responsive/r15-5d4f9fcd6867e2567a403651--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-5d4f9fcd6867e2567a403651--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-5d4f9fcd6867e2567a403651--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-5e240b913a09fa5208f27cbd--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-5f283bfcc987ca2d21cd9e5f--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-5f283bfcc987ca2d21cd9e5f--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-62e4b2ea198427d623538c85--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-62e4b2ea198427d623538c85--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-62e4b2ea198427d623538c85--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-634b5b1267229fce3a3957fb--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-679dd5f2527db7d708fcb3b6--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-69f058a7f858f42bc3ff00cf--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-69f058a7f858f42bc3ff00cf--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-69f058a7f858f42bc3ff00cf--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-6b8c887fa5d5bdd739da2173--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-6c2e09d459355e22987844b8--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-6d4f36aa7afdf31460c7cc92--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-6d4f36aa7afdf31460c7cc92--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-6d4f36aa7afdf31460c7cc92--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-6e72049a6d6df9303a58b273--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-6e9f31230a2c8b4b4775cb2d--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-715abfc0890948dc6ca9a400--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-72476c437ee461154a729508--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-74ff32f9925813fbf3e76726--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-74ff32f9925813fbf3e76726--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-759b2c335803255a81e069be--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-759b2c335803255a81e069be--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-766f69ab11c2be241ca535a5--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-77fa673a6afa54f104a8647b--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-77fa673a6afa54f104a8647b--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-780c1dd98162a84d996e2b74--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-780c1dd98162a84d996e2b74--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-780c1dd98162a84d996e2b74--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-784bce25f97e1749b0960df7--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-7df3b7466771bfa8b7d8626e--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-7df3b7466771bfa8b7d8626e--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-7df3b7466771bfa8b7d8626e--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-8054c629dc95d2054ccc0889--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-8054c629dc95d2054ccc0889--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-8054c629dc95d2054ccc0889--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-80845b37c7efa916634d34e7--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-81b2f4f19a809832abe3ad89--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-825d7160daab4106f92829a3--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-8306053ffac8f7def4d00267--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-8306053ffac8f7def4d00267--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-8306053ffac8f7def4d00267--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-8488e9135450ba6d17133a36--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-8488e9135450ba6d17133a36--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-8488e9135450ba6d17133a36--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-84e7756c20f67155d5197fcd--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-85a76f90f30b8f7e2b11ff81--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-85a76f90f30b8f7e2b11ff81--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-85a76f90f30b8f7e2b11ff81--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-85e5a8388219af5e59f784bc--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-8770f40a54671e208601f1fa--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-887c4cbd7fc58d734b8305ba--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-88e00f51e4cbcc9a3b5f862e--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-88e00f51e4cbcc9a3b5f862e--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-88e00f51e4cbcc9a3b5f862e--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-8acc5f10269f8e9ee98eb6a4--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-8d24f9f571285ec8f9e07798--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-8ee7f6950103eb898abe2af8--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-8ee7f6950103eb898abe2af8--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-8ee7f6950103eb898abe2af8--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-8f427e3955ccebf1e9df8d93--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-92d360c4f78a44ebedd72501--product-fullscreen": [
+    1024,
+    1890
+  ],
+  "/uploads/responsive/r15-945476cfb89e1ec6a890ca61--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-945476cfb89e1ec6a890ca61--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-945476cfb89e1ec6a890ca61--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-94ade7b082e64a072fd21676--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-97c7199c3f0c870a61897883--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-97c7199c3f0c870a61897883--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-97c7199c3f0c870a61897883--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-98ea4e2a66e381e8f6ee1b39--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-98ea4e2a66e381e8f6ee1b39--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-98ea4e2a66e381e8f6ee1b39--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-99384434f529e549ae173cfe--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-9dce09d7b1f4bbee2c952dee--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-9dce09d7b1f4bbee2c952dee--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-9e35d334e969dc9d633ae2b5--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-9e35d334e969dc9d633ae2b5--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-9fcea67da6c389915f5bfc94--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-a0611d26a1d742e1c16c9616--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-a0611d26a1d742e1c16c9616--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-a0611d26a1d742e1c16c9616--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-a17d5d3dabef9ffb90590f4f--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-a2871b73dbbf3e75a029306c--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-a6078ce234c8a8553e49cb52--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-a70a574329e9fe5a167b0cbe--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-a70a574329e9fe5a167b0cbe--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-a70a574329e9fe5a167b0cbe--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-ab6e6a98a0f0c07a1b14113d--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-ab6e6a98a0f0c07a1b14113d--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-ab6e6a98a0f0c07a1b14113d--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-ab8cf64077de7479ca4caef7--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-ad4da45d1a3a01ad0c63d47f--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-adbeda7cc8786770b40e8511--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-adbeda7cc8786770b40e8511--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-b09e56cf3539f453dcfea772--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-b09e56cf3539f453dcfea772--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-b09e56cf3539f453dcfea772--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-b13391cef5ed5342cdb59044--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-b31258936910301e7647712f--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-b31258936910301e7647712f--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-b31258936910301e7647712f--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-b33ab8dfd66f39f31316464c--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-b33ab8dfd66f39f31316464c--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-b33ab8dfd66f39f31316464c--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-b3e5d01659bde2ce8b555a5c--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-b493e61ad7141a0217bc878e--product-slider-wide": [
+    768,
+    1260
+  ],
+  "/uploads/responsive/r15-b57afe4c590e98241a9ae105--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-b57afe4c590e98241a9ae105--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-b57afe4c590e98241a9ae105--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-b81eae82096654511fb55d1c--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-b81eae82096654511fb55d1c--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-b81eae82096654511fb55d1c--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-b8462352c737e443bd19d622--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-b8462352c737e443bd19d622--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-b8462352c737e443bd19d622--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-b96bc5c79ed2e237f5ec64d4--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-b96bc5c79ed2e237f5ec64d4--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-b96bc5c79ed2e237f5ec64d4--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-b970ae15632e0daa48522363--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-bac6741fb1c7e21b705fe4f9--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-bb5ed6370d6bb61082b9014a--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-bb5ed6370d6bb61082b9014a--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-bdc9e45f19a270ce60d5422d--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-bdc9e45f19a270ce60d5422d--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-bdc9e45f19a270ce60d5422d--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-bf779b4818061ff97797a962--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-bf779b4818061ff97797a962--product-slider": [
+    470,
+    900
+  ],
+  "/uploads/responsive/r15-bf779b4818061ff97797a962--product-slider-wide": [
+    768,
+    900
+  ],
+  "/uploads/responsive/r15-c03afc8635e5cac8ad60b0e4--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-c03afc8635e5cac8ad60b0e4--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-c2626247c112fcbeceda6dcb--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-c2626247c112fcbeceda6dcb--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-c2626247c112fcbeceda6dcb--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-c6a3817537ac5287d0e3a64f--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-c6d4003b90fb1cf760a9eb8d--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-c70e9f779b97cc03a8f3c50d--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-c70e9f779b97cc03a8f3c50d--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-cb79d76e66ec63ee915c10ca--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-cb79d76e66ec63ee915c10ca--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-cb79d76e66ec63ee915c10ca--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-cd05e0cfa9cc1779562f5fa9--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-cd05e0cfa9cc1779562f5fa9--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-cd05e0cfa9cc1779562f5fa9--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-cd15eaa69198bc83382024cf--product-fullscreen": [
+    1024,
+    1672
+  ],
+  "/uploads/responsive/r15-cd15eaa69198bc83382024cf--product-slider-wide": [
+    768,
+    941
+  ],
+  "/uploads/responsive/r15-cea82d2200a0b4cd721924f5--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-cf20b0e3f6e544b7fc6a5c0a--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-d1fa8228609d84e9b8943c75--product-fullscreen": [
     1024,
     1034
   ],
-  "/uploads/responsive/premier_2c2d5c8a99--product-slider-wide": [
+  "/uploads/responsive/r15-d1fa8228609d84e9b8943c75--product-slider-wide": [
     768,
     1034
   ],
-  "/uploads/responsive/relax_trend_55248b6852--collection-card": [
-    768,
-    1034
+  "/uploads/responsive/r15-d22b712102fa58c5ca5eb420--catalog-card": [
+    400,
+    640
   ],
-  "/uploads/responsive/relax_trend_55248b6852--product-fullscreen": [
+  "/uploads/responsive/r15-d22b712102fa58c5ca5eb420--product-fullscreen": [
+    640,
+    640
+  ],
+  "/uploads/responsive/r15-d22b712102fa58c5ca5eb420--product-fullscreen-mobile": [
+    512,
+    640
+  ],
+  "/uploads/responsive/r15-d22b712102fa58c5ca5eb420--product-slider": [
+    470,
+    640
+  ],
+  "/uploads/responsive/r15-d22b712102fa58c5ca5eb420--product-slider-wide": [
+    640,
+    640
+  ],
+  "/uploads/responsive/r15-d28df94957ad87c174d38e64--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-d3e126a55d2f383f2dd8a030--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-d3f9ed759e11b2a4a55b5b0a--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-d409e0c56719980984b23347--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-d409e0c56719980984b23347--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-d409e0c56719980984b23347--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-d46b3a18e1d675004c6b7c7d--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-d6cbefed7ddf58f7a37188ed--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-d6ff7bc33da5f12a6a50c0ee--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-d6ff7bc33da5f12a6a50c0ee--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-d8982766fe98714853668459--product-fullscreen": [
     1024,
     1034
   ],
-  "/uploads/responsive/relax_trend_55248b6852--product-slider-wide": [
+  "/uploads/responsive/r15-d8982766fe98714853668459--product-slider-wide": [
     768,
     1034
+  ],
+  "/uploads/responsive/r15-da195d6646502b728bfceec7--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-da195d6646502b728bfceec7--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-da195d6646502b728bfceec7--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-ddec65500632d9de48b26bbf--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-dfef066c4460cc67ffdc01cf--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-dfef066c4460cc67ffdc01cf--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-dfef066c4460cc67ffdc01cf--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-e0a46c5bea2325d49e16e565--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-e1598ab4a7bd21d75a25474d--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-e1598ab4a7bd21d75a25474d--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-e1fc793f37c800cecc29ecf4--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-e3e4ffe7a5cb9d22347bdc2b--product-fullscreen": [
+    1024,
+    1664
+  ],
+  "/uploads/responsive/r15-e3e4ffe7a5cb9d22347bdc2b--product-slider": [
+    470,
+    936
+  ],
+  "/uploads/responsive/r15-e3e4ffe7a5cb9d22347bdc2b--product-slider-wide": [
+    768,
+    936
+  ],
+  "/uploads/responsive/r15-e43845cf4f5ccdf8e2d6102b--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-e43845cf4f5ccdf8e2d6102b--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-e43845cf4f5ccdf8e2d6102b--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-e46acf74b4137e2d36f1eb89--product-characteristics": [
+    400,
+    560
+  ],
+  "/uploads/responsive/r15-e46acf74b4137e2d36f1eb89--product-fullscreen": [
+    560,
+    560
+  ],
+  "/uploads/responsive/r15-e46acf74b4137e2d36f1eb89--product-fullscreen-mobile": [
+    512,
+    560
+  ],
+  "/uploads/responsive/r15-e536f9aa084608fc9b5cee68--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-e536f9aa084608fc9b5cee68--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-e536f9aa084608fc9b5cee68--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-e5d06c20a3d1308dc67b1af7--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-e72a3189bdb7e02faf6ba01d--product-fullscreen": [
+    887,
+    887
+  ],
+  "/uploads/responsive/r15-e72a3189bdb7e02faf6ba01d--product-fullscreen-mobile": [
+    512,
+    887
+  ],
+  "/uploads/responsive/r15-e7c880339ab4625350d74c16--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-e96cabfdf3811e7650209bbc--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-e9cab1a6ebd71c30a1c2d7bc--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-e9cab1a6ebd71c30a1c2d7bc--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-e9cab1a6ebd71c30a1c2d7bc--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-eae36717422b7d0c03ee72d7--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-ec108ca27f60661b20831ea5--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-ed2b3fc8c89f2821e87388a2--product-fullscreen": [
+    1024,
+    1254
+  ],
+  "/uploads/responsive/r15-ed2b3fc8c89f2821e87388a2--product-slider-wide": [
+    768,
+    1254
+  ],
+  "/uploads/responsive/r15-ee66f51625cc78793ecb2cf1--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-ee66f51625cc78793ecb2cf1--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-ee66f51625cc78793ecb2cf1--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-ef4b9872399897d1c3268dd5--product-fullscreen": [
+    1024,
+    1167
+  ],
+  "/uploads/responsive/r15-ef54a38257e9e24b5b5d6112--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-f135723df21a051e99c54f1b--catalog-card": [
+    400,
+    640
+  ],
+  "/uploads/responsive/r15-f135723df21a051e99c54f1b--product-fullscreen": [
+    640,
+    640
+  ],
+  "/uploads/responsive/r15-f135723df21a051e99c54f1b--product-fullscreen-mobile": [
+    512,
+    640
+  ],
+  "/uploads/responsive/r15-f135723df21a051e99c54f1b--product-slider": [
+    470,
+    640
+  ],
+  "/uploads/responsive/r15-f135723df21a051e99c54f1b--product-slider-wide": [
+    640,
+    640
+  ],
+  "/uploads/responsive/r15-f18b91fcba1349a82f0f7faf--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-f36a3c7f56e9264abccca274--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-f4b10814fe86ce59c63ce9e0--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-f5065cf5c44d9e02bfe9d8fe--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-f79a31458e5d0a5b314b8cdf--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-f79a31458e5d0a5b314b8cdf--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-f79a31458e5d0a5b314b8cdf--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-f9e550e7e7f132098e936a52--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-f9e550e7e7f132098e936a52--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-f9e550e7e7f132098e936a52--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-fa171a2d778f267e7948b4bf--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-fa171a2d778f267e7948b4bf--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-fa171a2d778f267e7948b4bf--product-fullscreen-mobile": [
+    512,
+    615
+  ],
+  "/uploads/responsive/r15-fadf93a59f6b13678cee852d--product-fullscreen": [
+    1024,
+    1600
+  ],
+  "/uploads/responsive/r15-fdf31efdf7ec196ccaea9ca5--product-characteristics": [
+    400,
+    615
+  ],
+  "/uploads/responsive/r15-fdf31efdf7ec196ccaea9ca5--product-fullscreen": [
+    615,
+    615
+  ],
+  "/uploads/responsive/r15-fdf31efdf7ec196ccaea9ca5--product-fullscreen-mobile": [
+    512,
+    615
   ]
 }

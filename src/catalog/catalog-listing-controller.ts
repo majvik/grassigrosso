@@ -975,7 +975,7 @@ export function initCatalogListingController(documentRef: Document, scrollOption
       }
       matchedResultsCount = matchedEntries.length
 
-      const useSections = !isSharedFavouritesView && !isSharedProductView && !hasSmartSelection
+      const useSections = !isSharedFavouritesView && !isSharedProductView && !hasSmartSelection && state.sort !== 'default'
       destroyCatalogProductGalleries(cardsRootEl)
 
       if (hasSmartSelection) {

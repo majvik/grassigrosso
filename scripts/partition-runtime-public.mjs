@@ -9,7 +9,7 @@ const [input, output] = process.argv.slice(2)
 if(!input||!output)throw Error('Usage: partition-runtime-public.mjs STAGED_PUBLIC LAYER_DIRECTORY')
 const source=path.resolve(input), root=path.resolve(output)
 if(root===source||root.startsWith(source+path.sep)||fs.existsSync(root))throw Error('Use a new separate partition directory')
-const count=12, maxBytes=512*1024*1024
+const count=24, maxBytes=320*1024*1024
 const layers=Array.from({length:count},(_,i)=>({dir:path.join(root,String(i).padStart(2,'0')),files:0,bytes:0}))
 for(const layer of layers)fs.mkdirSync(layer.dir,{recursive:true})
 function visit(dir){
@@ -24,7 +24,7 @@ function visit(dir){
     const index=createHash('sha256').update(rel.split(path.sep).join('/')).digest().readUInt32BE(0)%count
     const layer=layers[index], target=path.join(layer.dir,rel)
     const size=fs.statSync(full).size
-    if(layer.bytes+size>maxBytes)throw Error('Media layer exceeds 512 MiB; rebalance partitions: '+layer.dir)
+    if(layer.bytes+size>maxBytes)throw Error('Media layer exceeds 320 MiB; rebalance partitions: '+layer.dir)
     fs.mkdirSync(path.dirname(target),{recursive:true})
     try{fs.linkSync(full,target)}catch(e){if(e.code!=='EXDEV')throw e;fs.copyFileSync(full,target)}
     layer.files++;layer.bytes+=size

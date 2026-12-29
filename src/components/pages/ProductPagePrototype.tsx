@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { createPortal } from 'react-dom'
 
 import { CatalogHelpSection, CATALOG_FAQ_ITEMS } from '@/components/catalog-page/layout'
@@ -58,24 +58,68 @@ function TextWithBreaks({ text }: { text: string }) {
   return <>{text.split(/<br\s*\/?\s*>|\n/gi).map((line, index) => <span key={`${index}-${line}`}>{index > 0 && <br />}{line}</span>)}</>
 }
 
-// Unlike the historic Davos artwork (outlined glyphs), this SVG is populated by the CMS.
+// The title is live text; reproduce the historic outlined-letter entrance without baking it into the photo.
 function CoverWordmark({ title, hasLocation }: { title: string; hasLocation: boolean }) {
   const textRef = useRef<SVGTextElement>(null)
+  const maskId = useId()
   const [inkWidth, setInkWidth] = useState(Math.max(100, title.length * 80))
+  const [letters, setLetters] = useState<Array<{ value: string; x: number; index: number }>>([])
+  const [animate, setAnimate] = useState(false)
   useLayoutEffect(() => {
     let active = true
     const measure = () => {
       if (!active || !textRef.current) return
-      const length = textRef.current.getComputedTextLength()
-      if (length > 0) setInkWidth(Math.ceil(length) + 3)
+      const node = textRef.current
+      const length = node.getComputedTextLength()
+      if (length <= 0) return
+      setInkWidth(Math.ceil(length) + 3)
+      let charIndex = 0
+      const measured = Array.from(title).flatMap((value, index) => {
+        const x = node.getStartPositionOfChar(charIndex).x
+        charIndex += value.length
+        return value.trim() ? [{ value, x, index }] : []
+      })
+      setLetters(measured)
     }
     measure()
     void document.fonts.ready.then(measure)
     return () => { active = false }
   }, [title])
+  useEffect(() => {
+    const figure = textRef.current?.closest('figure')
+    const image = figure?.querySelector<HTMLImageElement>('picture img')
+    let active = true
+    let timeout: ReturnType<typeof setTimeout> | undefined
+    const start = () => {
+      if (!active) return
+      void document.fonts.ready.then(() => { if (active) setAnimate(true) })
+    }
+    if (!image || image.complete) start()
+    else {
+      image.addEventListener('load', start, { once: true })
+      image.addEventListener('error', start, { once: true })
+      timeout = setTimeout(start, 2500)
+    }
+    return () => {
+      active = false
+      if (timeout) clearTimeout(timeout)
+      image?.removeEventListener('load', start)
+      image?.removeEventListener('error', start)
+    }
+  }, [title])
   return <svg className={styles.coverWordmark} data-product-cover-title data-has-location={hasLocation}
+    data-letters-ready={letters.length > 0} data-cover-animate={animate}
     role="img" aria-label={title} viewBox={`-1 0 ${inkWidth} 122`} preserveAspectRatio="xMinYMax meet">
-    <text ref={textRef} x="0" y="96" fill="currentColor">{title}</text>
+    <defs><mask id={maskId} maskUnits="userSpaceOnUse" x="-1" y="0" width={inkWidth} height="122">
+      <rect x="-1" y="0" width={inkWidth} height="122" fill="white" />
+    </mask></defs>
+    <text ref={textRef} x="0" y="96" fill="currentColor" data-cover-title-static aria-hidden="true">{title}</text>
+    <g mask={`url(#${maskId})`} data-cover-title-mask aria-hidden="true">
+      {letters.map((letter) => <g key={letter.index} className={styles.coverTitleLetter}
+        data-cover-title-letter style={{ animationDelay: `${160 + letter.index * 65}ms` }}>
+        <text x={letter.x} y="96" fill="currentColor">{letter.value}</text>
+      </g>)}
+    </g>
   </svg>
 }
 
@@ -429,7 +473,7 @@ export function ProductPagePrototype() {
           alt={product?.pageCoverDesktop?.alt || `Матрас ${productName} в интерьере`}
         />
         {coverMuted && <CoverFluidBlur />}
-        {coverTitle && <CoverWordmark title={coverTitle} hasLocation={coverLocation} />}
+        {coverTitle && <CoverWordmark key={coverTitle} title={coverTitle} hasLocation={coverLocation} />}
         {coverLocation && <div className={styles.coverLocation} data-product-cover-location role="group" title={locationCaption} aria-label={locationCaption}>
           <img className={styles.coverLocationLine} src={PRODUCT_COVER_LOCATION_LINE_SRC} alt="" aria-hidden="true" />
           <p>{locationLines.map((line, index) => <span key={index}>{line}</span>)}</p>

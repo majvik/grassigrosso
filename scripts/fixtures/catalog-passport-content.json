@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 15,
   "models": [
     {
       "slug": "balance",
@@ -11,58 +11,60 @@
         "Валенсия, Испания *",
         "39,4699° N  ·  0,3763° W",
         "15.09.2026  ·  09:20 CEST  ·  UTC+2",
-        "Азимут 100,9°  ·  Высота 18,1°"
+        "Азимут 101,2°  ·  Высота 17,9°"
       ],
-      "interiors": [
-        "designer-balance-gallery-01-a68dcf1647f1ffc8.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/balance/balance-ref-03.webp",
+          "source": "source-bf779b4818061ff97797a962a16b7fcb1b5c4108a97c126453921ee3fbe89f8c",
+          "alt": "Баланс — интерьер"
+        },
+        {
+          "source": "source-54d993c891300a30a684313cf8b3a3dae9e2058623a9feda1004d22b01205eb3",
           "alt": "Баланс — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-04.webp",
+          "source": "source-4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
           "alt": "Баланс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-05.webp",
+          "source": "source-a6078ce234c8a8553e49cb52e6c82bac5b6a59cc338e1974454f4ef182eb2e18",
           "alt": "Баланс — разрез угла"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-06.webp",
+          "source": "source-e7c880339ab4625350d74c1664b0ab1b80da1390f563023fd71adf57b4aaf50d",
           "alt": "Баланс — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/balance/balance-ref-07.webp",
-          "alt": "Баланс — внутренние слои"
+          "source": "source-d28df94957ad87c174d38e64d282a555734798a881ad15ce01bec5e9720f71a7",
+          "alt": "Баланс — конструкция"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-08.webp",
-          "alt": "Баланс — наполнение сбоку"
+          "source": "source-58a03190234ebfb65a61efe2c2e1dab0182deafd53cf4674df5cbcfb6660c3d8",
+          "alt": "Баланс — конструкция"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-09.webp",
-          "alt": "Баланс — чехол и наполнитель"
+          "source": "source-69f058a7f858f42bc3ff00cfaa0a05ab1eae7e00d79724a995479364b03d2dd8",
+          "alt": "Баланс — конструкция"
         },
         {
-          "source": "choice-r01/products/balance/balance-ref-10.webp",
-          "alt": "Баланс — наполнитель крупным планом"
+          "source": "source-b96bc5c79ed2e237f5ec64d4d311d7988323d4b9b717ad9e102cdecef603c599",
+          "alt": "Баланс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "jacquard",
-          "source": "materials-r01/assets/grassi-material-jacquard.webp",
+          "source": "source-a505d5ea4a883501edba945e52f0f2ed6c59ad125a22a017434d77e09c492e7b",
           "title": "Хлопковый тик",
           "lead": "Стёжка на синтепоне",
           "description": "Хлопковый тик — плотная и прочная ткань саржевого переплетения. Она устойчива к износу, а стёжка на синтепоне придаёт чехлу мягкий рельеф."
@@ -73,62 +75,62 @@
       "slug": "bliss",
       "documentId": "a32158f17c3e82c26f99f925",
       "coverTitle": "Bliss",
-      "coverMode": "overlay",
+      "coverMode": "none",
       "locationStatus": "study",
       "locationLines": [
         "Малага, Испания *",
         "36,7213° N  ·  4,4214° W",
         "15.09.2026  ·  09:35 CEST  ·  UTC+2",
-        "Азимут 99,8°  ·  Высота 18,4°"
+        "Азимут 100,2°  ·  Высота 18,1°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/bliss/bliss-ref-03.webp",
+          "source": "source-8d24f9f571285ec8f9e077983c0edb1015ff457987ff586a12b52bf48dda7b23",
           "alt": "Блисс — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-04.webp",
+          "source": "source-4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
           "alt": "Блисс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-05.webp",
+          "source": "source-cf20b0e3f6e544b7fc6a5c0acf7eb8fbdc6a5ed9c2a91e1c627c2c4fd54449f8",
           "alt": "Блисс — разрез угла"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-06.webp",
+          "source": "source-09b762a2bde22c621843aed0e6cbc7cbfdd6c19ffabca98d66197c547169bbae",
           "alt": "Блисс — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/bliss/bliss-ref-07.webp",
-          "alt": "Блисс — внутренние слои"
+          "source": "source-4d53d64ee905e4a17b681a8cbedf31080efea213f911499f84a47b5e2ef262f2",
+          "alt": "Блисс — конструкция"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-08.webp",
-          "alt": "Блисс — наполнение сбоку"
+          "source": "source-114355070d6d320a30ed48b0f4f411fa932019ff02851f76d8584b7ab8201673",
+          "alt": "Блисс — конструкция"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-09.webp",
-          "alt": "Блисс — чехол и наполнитель"
+          "source": "source-037b19f3149cac9a9cb8a0f475a5f07165de359412ba98318d09a3523326c34e",
+          "alt": "Блисс — конструкция"
         },
         {
-          "source": "choice-r01/products/bliss/bliss-ref-10.webp",
-          "alt": "Блисс — наполнитель крупным планом"
+          "source": "source-dfef066c4460cc67ffdc01cf652a7eef23defff06afe036c60cb9b4d462b6fc1",
+          "alt": "Блисс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "jacquard",
-          "source": "materials-r01/assets/grassi-material-jacquard.webp",
+          "source": "source-a505d5ea4a883501edba945e52f0f2ed6c59ad125a22a017434d77e09c492e7b",
           "title": "Хлопковый тик",
           "lead": "Стёжка на синтепоне",
           "description": "Хлопковый тик — плотная и прочная ткань саржевого переплетения. Она устойчива к износу, а стёжка на синтепоне придаёт чехлу мягкий рельеф."
@@ -145,70 +147,70 @@
         "Кальяри, Италия *",
         "39,2238° N  ·  9,1217° E",
         "15.09.2026  ·  09:05 CEST  ·  UTC+2",
-        "Азимут 104,8°  ·  Высота 22,5°"
+        "Азимут 105,2°  ·  Высота 22,3°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/orient/orient-ref-03.webp",
+          "source": "source-4f790a2c02bb1a628e4eed8270fac6da17d72ae3ab1d0965f31dd7c93b488465",
           "alt": "Ориент — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-04.webp",
+          "source": "source-4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
           "alt": "Ориент — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-05.webp",
+          "source": "source-30d3b85acab8c56bf61cde017c78a82ddde9523e935ec97c47c180186b300ffd",
           "alt": "Ориент — разрез угла"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-06.webp",
+          "source": "source-99384434f529e549ae173cfe02e8b40eb8ca62590d4f6f8f5a84fc7f14702ec2",
           "alt": "Ориент — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/orient/orient-ref-07.webp",
-          "alt": "Ориент — внутренние слои"
+          "source": "source-d3f9ed759e11b2a4a55b5b0a9646e4ecb3224e6a2e655f245e43ec620cb8fd1f",
+          "alt": "Ориент — конструкция"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-08.webp",
-          "alt": "Ориент — наполнение сбоку"
+          "source": "source-77fa673a6afa54f104a8647bdae4b099c46894b655b416e3fd73b57554937534",
+          "alt": "Ориент — конструкция"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-09.webp",
-          "alt": "Ориент — чехол и наполнитель"
+          "source": "source-0a57546060cafcf33f4223091b072e2fd984eb572176be55cd6acc67af392763",
+          "alt": "Ориент — конструкция"
         },
         {
-          "source": "choice-r01/products/orient/orient-ref-10.webp",
-          "alt": "Ориент — наполнитель крупным планом"
+          "source": "source-7df3b7466771bfa8b7d8626e2eaf23d1535ab2322c5f70c11cd59eff714d5f2e",
+          "alt": "Ориент — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Flexi сжимается под весом тела и быстро возвращает форму, когда вы меняете позу. В беспружинных моделях толстый слой этой пены служит основой матраса."
         },
         {
           "id": "thermal-felt",
-          "source": "materials-r01/assets/grassi-material-thermal.webp",
+          "source": "source-0e5b7420fdf9f5b1a8ac1d14fbbbdbe465443860b44a0c853731b24bbf19e4ca",
           "title": "Термовойлок",
           "lead": "Изоляция блока",
           "description": "Волокна скрепляют при нагревании и получают плотное тонкое полотно. В матрасе оно закрывает пружинный блок и защищает соседние слои от трения."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "jacquard",
-          "source": "materials-r01/assets/grassi-material-jacquard.webp",
+          "source": "source-a505d5ea4a883501edba945e52f0f2ed6c59ad125a22a017434d77e09c492e7b",
           "title": "Хлопковый тик",
           "lead": "Стёжка на синтепоне",
           "description": "Хлопковый тик — плотная и прочная ткань саржевого переплетения. Она устойчива к износу, а стёжка на синтепоне придаёт чехлу мягкий рельеф."
@@ -223,79 +225,79 @@
       "locationStatus": "study",
       "locationLines": [
         "Лукка, Италия *",
-        "43,843° N  ·  10,5045° E",
+        "43,8430° N  ·  10,5045° E",
         "15.09.2026  ·  08:50 CEST  ·  UTC+2",
-        "Азимут 104,7°  ·  Высота 19,6°"
+        "Азимут 105,1°  ·  Высота 19,3°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-03.webp",
+          "source": "source-e96cabfdf3811e7650209bbc4f0e11a1e60985a41d50cd9ac06ee2895aebdb65",
           "alt": "Ориент Плюс — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-04.webp",
+          "source": "source-4c4160d333fc2c85064c4cc6dda3a0071ab33b7d0562a5ffda10cfd2f3db6145",
           "alt": "Ориент Плюс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-05.webp",
+          "source": "source-f4b10814fe86ce59c63ce9e0316bfa86f47e4cb992649a32fe3c07a17779e084",
           "alt": "Ориент Плюс — разрез угла"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-06.webp",
+          "source": "source-22f9cdb69b8eae841ca59d2b0e4d09e7b374b76ccef4a86bfe7c2cb02edfdf8d",
           "alt": "Ориент Плюс — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-07.webp",
-          "alt": "Ориент Плюс — внутренние слои"
+          "source": "source-196ed07c93e586a0b91a552e156de3c94453ca17aa11348b3a72eb8069b44d06",
+          "alt": "Ориент Плюс — конструкция"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-08.webp",
-          "alt": "Ориент Плюс — наполнение сбоку"
+          "source": "source-55db8bfb4473b01415d3e7516a18633475168bee9a92470ec7174c1a69ec5782",
+          "alt": "Ориент Плюс — конструкция"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-09.webp",
-          "alt": "Ориент Плюс — чехол и наполнитель"
+          "source": "source-b31258936910301e7647712f44a2f07048fa1bbbe309206f33d44f019a979a18",
+          "alt": "Ориент Плюс — конструкция"
         },
         {
-          "source": "choice-r01/products/orient-plus/orient-plus-ref-10.webp",
-          "alt": "Ориент Плюс — наполнитель крупным планом"
+          "source": "source-8488e9135450ba6d17133a3653885d3d5d80f80c07310f8a95bee8c4579a8b3f",
+          "alt": "Ориент Плюс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Flexi сжимается под весом тела и быстро возвращает форму, когда вы меняете позу. В беспружинных моделях толстый слой этой пены служит основой матраса."
         },
         {
           "id": "thermal-felt",
-          "source": "materials-r01/assets/grassi-material-thermal.webp",
+          "source": "source-0e5b7420fdf9f5b1a8ac1d14fbbbdbe465443860b44a0c853731b24bbf19e4ca",
           "title": "Термовойлок",
           "lead": "Изоляция блока",
           "description": "Волокна скрепляют при нагревании и получают плотное тонкое полотно. В матрасе оно закрывает пружинный блок и защищает соседние слои от трения."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "jacquard",
-          "source": "materials-r01/assets/grassi-material-jacquard.webp",
+          "source": "source-a505d5ea4a883501edba945e52f0f2ed6c59ad125a22a017434d77e09c492e7b",
           "title": "Хлопковый тик",
           "lead": "Стёжка на синтепоне",
           "description": "Хлопковый тик — плотная и прочная ткань саржевого переплетения. Она устойчива к износу, а стёжка на синтепоне придаёт чехлу мягкий рельеф."
@@ -312,61 +314,59 @@
         "Пальма, Испания *",
         "39,5696° N  ·  2,6502° E",
         "15.09.2026  ·  09:15 CEST  ·  UTC+2",
-        "Азимут 102,1°  ·  Высота 19,5°"
+        "Азимут 102,5°  ·  Высота 19,2°"
       ],
-      "interiors": [
-        "designer-balance-comfort-gallery-01-030a375d50ab323e.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-02.webp",
-          "alt": "Баланс Комфорт — верхние слои матраса"
+          "source": "source-147791add3482922ab36e10db4a9f05893529131ebfb47bc3f39a877b2c78931",
+          "alt": "Баланс Кофморт — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-01.webp",
-          "alt": "Баланс Комфорт — разрез угла"
+          "source": "source-1b5262df2a33d7060348960689e14fd66b29df439455f368d0da1268327c33d8",
+          "alt": "Баланс Кофморт — разрез угла"
         },
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-03.webp",
-          "alt": "Баланс Комфорт — слои матраса"
+          "source": "source-2f7d32eff30f9d66230690d91157cce7e0b0fe72478b8996ffa46880984e00d4",
+          "alt": "Баланс Кофморт — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-04.webp",
-          "alt": "Баланс Комфорт — внутренние слои"
+          "source": "source-113cac9cbfeeab477dfe92b0666279b45ef58e36af22c772e05028fa41c62850",
+          "alt": "Баланс Кофморт — конструкция"
         },
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-05.webp",
-          "alt": "Баланс Комфорт — наполнение сбоку"
+          "source": "source-133123fc79b6882564f8503dc7a453c3080917a81d26248b301276974eaafe3d",
+          "alt": "Баланс Кофморт — конструкция"
         },
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-06.webp",
-          "alt": "Баланс Комфорт — чехол и наполнитель"
+          "source": "source-f9e550e7e7f132098e936a52d64c6ed11dae66aa5aee1a161f4289c2f5719a5b",
+          "alt": "Баланс Кофморт — конструкция"
         },
         {
-          "source": "choice-r01/products/balance-comfort/balance-comfort-ref-07.webp",
-          "alt": "Баланс Комфорт — наполнитель крупным планом"
+          "source": "source-2370bb60c18bc63d35ac765201a6804b7e08e0b2eb7582276e49e1de68eb2665",
+          "alt": "Баланс Кофморт — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Flexi сжимается под весом тела и быстро возвращает форму, когда вы меняете позу. В беспружинных моделях толстый слой этой пены служит основой матраса."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
@@ -383,79 +383,77 @@
         "Лиссабон, Португалия",
         "38,7223° N  ·  9,1393° W",
         "15.09.2026  ·  08:30 WEST  ·  UTC+1",
-        "Азимут 96,5°  ·  Высота 13,4°"
+        "Азимут 96,9°  ·  Высота 13,2°"
       ],
-      "interiors": [
-        "designer-grand-gallery-01-adb87be786d2da6f.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/grand/grand-ref-03.webp",
+          "source": "source-bac6741fb1c7e21b705fe4f936bb414319663c34c9ef4a51a8fdea2f97a9262b",
           "alt": "Гранд — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-04.webp",
+          "source": "source-8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
           "alt": "Гранд — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-05.webp",
+          "source": "source-01a44d37186a89c365e055c05250d50eb03c666a90135513e15b08618deac633",
           "alt": "Гранд — разрез угла"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-06.webp",
+          "source": "source-b13391cef5ed5342cdb59044136ce5946e92c8874682cdd70da6257ac3f27dd6",
           "alt": "Гранд — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/grand/grand-ref-07.webp",
-          "alt": "Гранд — внутренние слои"
+          "source": "source-6e9f31230a2c8b4b4775cb2dbb27e060a5c0d28b49b0938ab4e5412e56f76aa5",
+          "alt": "Гранд — конструкция"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-08.webp",
-          "alt": "Гранд — наполнение сбоку"
+          "source": "source-759b2c335803255a81e069beed85797de518bc79cac719ef6a8781b11e04c358",
+          "alt": "Гранд — конструкция"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-09.webp",
-          "alt": "Гранд — чехол и наполнитель"
+          "source": "source-a70a574329e9fe5a167b0cbe80f881c5e8a89b1171c1b10c4721fcdc9b61c4dd",
+          "alt": "Гранд — конструкция"
         },
         {
-          "source": "choice-r01/products/grand/grand-ref-10.webp",
-          "alt": "Гранд — наполнитель крупным планом"
+          "source": "source-b33ab8dfd66f39f31316464c7ada87cdaf3d1202962204001605e430369aefa5",
+          "alt": "Гранд — конструкция"
         }
       ],
       "materials": [
         {
           "id": "elax",
-          "source": "materials-r01/assets/grassi-material-elax.webp",
+          "source": "source-35657bbd1573dda2087656ff1f2a6eacbb91f9fe9c86b90b34f5426eb3473165",
           "title": "Elax",
           "lead": "Открытые поры",
           "description": "Внутри пены видны открытые ячейки разного размера. При нажатии они сжимаются, а когда вы меняете положение, слой упруго восстанавливает форму."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "source": "source-c75bbc672590e1107b92b90aa4d4132a7ca4a6da3936c76e6ba704de9d9af10e",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "От толщины слоя зависит роль пены. Тонкий слой Flexi смягчает поверхность, а цельный блок поддерживает тело по всей длине матраса."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -472,36 +470,43 @@
         "Лозанна, Швейцария *",
         "46,5197° N  ·  6,6323° E",
         "15.09.2026  ·  09:10 CEST  ·  UTC+2",
-        "Азимут 106,5°  ·  Высота 19,7°"
+        "Азимут 106,9°  ·  Высота 19,4°"
       ],
-      "interiors": [
-        "designer-ortofoam-standard-gallery-01-be7a3154519436fb.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/ortofoam-standard/ortofoam-standard-ref-01.webp",
+          "source": "source-e3e4ffe7a5cb9d22347bdc2b45e8db091506b30f686eb9ccb7fbf1f5d5c47149",
+          "alt": "Орто Фоам — интерьер"
+        },
+        {
+          "source": "source-d1fa8228609d84e9b8943c7521d00037cdee197a229436b254e14d34f4de6678",
           "alt": "Орто Фоам — наполнение матраса"
         }
       ],
-      "cutaways": [],
+      "cutaways": [
+        {
+          "source": "source-d1fa8228609d84e9b8943c7521d00037cdee197a229436b254e14d34f4de6678",
+          "alt": "Орто Фоам — наполнение матраса"
+        }
+      ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "source": "source-c75bbc672590e1107b92b90aa4d4132a7ca4a6da3936c76e6ba704de9d9af10e",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "От толщины слоя зависит роль пены. Тонкий слой Flexi смягчает поверхность, а цельный блок поддерживает тело по всей длине матраса."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -518,36 +523,39 @@
         "Люцерн, Швейцария *",
         "47,0502° N  ·  8,3093° E",
         "15.09.2026  ·  08:45 CEST  ·  UTC+2",
-        "Азимут 103,1°  ·  Высота 16,5°"
+        "Азимут 103,4°  ·  Высота 16,2°"
       ],
-      "interiors": [
-        "designer-ortofoam-plus-gallery-01-133de9ef53450fa6.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/ortofoam-plus/ortofoam-plus-ref-01.webp",
+          "source": "source-d8982766fe987148536684599aca9dd516d3dcd47f79f3379f2cec851cd407c5",
           "alt": "Орто Фоам Плюс — наполнение матраса"
         }
       ],
-      "cutaways": [],
+      "cutaways": [
+        {
+          "source": "source-d8982766fe987148536684599aca9dd516d3dcd47f79f3379f2cec851cd407c5",
+          "alt": "Орто Фоам Плюс — наполнение матраса"
+        }
+      ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "source": "source-c75bbc672590e1107b92b90aa4d4132a7ca4a6da3936c76e6ba704de9d9af10e",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "От толщины слоя зависит роль пены. Тонкий слой Flexi смягчает поверхность, а цельный блок поддерживает тело по всей длине матраса."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -562,68 +570,68 @@
       "locationStatus": "study",
       "locationLines": [
         "Ницца, Франция *",
-        "43,7102° N  ·  7,262° E",
+        "43,7102° N  ·  7,2620° E",
         "15.09.2026  ·  09:05 CEST  ·  UTC+2",
-        "Азимут 105,1°  ·  Высота 20,0°"
+        "Азимут 105,4°  ·  Высота 19,7°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-02.webp",
+          "source": "source-1338574b9ccc7fa866e6f2d999de5ebfa683d42452bbc46420d070e6c4dd7958",
           "alt": "Скай Фоам — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-01.webp",
+          "source": "source-2227262bf31d6cd2cf4a27f85a5d1bcb2d762cd22b43d3e7e16e43a3257226f3",
           "alt": "Скай Фоам — разрез угла"
         },
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-03.webp",
+          "source": "source-1e5910bd0f8f662e5e1744d4b307f21b09c53217e9f8fdcbe9e53897b1dd22af",
           "alt": "Скай Фоам — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-04.webp",
-          "alt": "Скай Фоам — внутренние слои"
+          "source": "source-b970ae15632e0daa4852236364627a184cc8ce2c391510879ea1396d589fb468",
+          "alt": "Скай Фоам — конструкция"
         },
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-05.webp",
-          "alt": "Скай Фоам — наполнение сбоку"
+          "source": "source-c03afc8635e5cac8ad60b0e4e39fc1eb6869a2802896bb9f600df67ebdc8f2ae",
+          "alt": "Скай Фоам — конструкция"
         },
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-06.webp",
-          "alt": "Скай Фоам — чехол и наполнитель"
+          "source": "source-fa171a2d778f267e7948b4bf55e6162936144e149a44f5c9a33501a633298278",
+          "alt": "Скай Фоам — конструкция"
         },
         {
-          "source": "choice-r01/products/sky-foam/sky-foam-ref-07.webp",
-          "alt": "Скай Фоам — наполнитель крупным планом"
+          "source": "source-e46acf74b4137e2d36f1eb8934c85350dcb3e9f247e752a23f72e9cd933bb24b",
+          "alt": "Скай Фоам — конструкция"
         }
       ],
       "materials": [
         {
           "id": "memory",
-          "source": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "source": "source-a41be81fc48b9a8717b1092ec08d5be4eba156998e5163660ec3d079df75d552",
           "title": "Memory Foam",
           "lead": "Эффект памяти",
           "description": "Пена постепенно повторяет очертания тела. Если прижать ладонь и убрать её, на поверхности ненадолго останется отпечаток."
         },
         {
           "id": "orto",
-          "source": "materials-r01/assets/grassi-orto-medium-violet-338.webp",
+          "source": "source-b3e60e10f1cd0e6a9e1a539c8d6922f3e7a85f6472b2d1e226a406fc60f1cf71",
           "title": "Orto Medium",
           "lead": "Упругая пена",
           "description": "В Sky Foam блок этой пены толщиной 14 см служит основой матраса. На стороне Orto Medium поверхность ощущается упруже, чем на стороне с эффектом памяти."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -634,72 +642,72 @@
       "slug": "hard-format",
       "documentId": "pgq7dru1vxa1og4tiejb08nj",
       "coverTitle": "Hard Format",
-      "coverMode": "overlay",
+      "coverMode": "none",
       "locationStatus": "study",
       "locationLines": [
         "Зальцбург, Австрия *",
-        "47,8095° N  ·  13,055° E",
+        "47,8095° N  ·  13,0550° E",
         "15.09.2026  ·  08:25 CEST  ·  UTC+2",
-        "Азимут 103,1°  ·  Высота 16,2°"
+        "Азимут 103,5°  ·  Высота 15,9°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-02.webp",
+          "source": "source-f36a3c7f56e9264abccca274276c895521595b3872cb98e7a0bd825058e30676",
           "alt": "Хард Формат — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-01.webp",
+          "source": "source-80845b37c7efa916634d34e72ca316b2e907af34e95e25d699885ad9f9c68482",
           "alt": "Хард Формат — разрез угла"
         },
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-03.webp",
+          "source": "source-06f292bc42751d00793b319ee3805933c2c4c439a4fc4ece212dd9620a07ea6b",
           "alt": "Хард Формат — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-04.webp",
-          "alt": "Хард Формат — внутренние слои"
+          "source": "source-ab8cf64077de7479ca4caef7b157c60ad53c97b611e14bcb0988ac8a7e1bcb9f",
+          "alt": "Хард Формат — конструкция"
         },
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-05.webp",
-          "alt": "Хард Формат — наполнение сбоку"
+          "source": "source-5f283bfcc987ca2d21cd9e5f168a8e205998ec3d8082293e63358358fd0fd494",
+          "alt": "Хард Формат — конструкция"
         },
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-06.webp",
-          "alt": "Хард Формат — чехол и наполнитель"
+          "source": "source-2045c6e0b36fce88649a12845b718243d1b68a2b96c59a5650725375667935ea",
+          "alt": "Хард Формат — конструкция"
         },
         {
-          "source": "choice-r01/products/hard-format/hard-format-ref-07.webp",
-          "alt": "Хард Формат — наполнитель крупным планом"
+          "source": "source-b8462352c737e443bd19d622d5289abce06d209faca0374786bb6673d987d04f",
+          "alt": "Хард Формат — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Flexi сжимается под весом тела и быстро возвращает форму, когда вы меняете позу. В беспружинных моделях толстый слой этой пены служит основой матраса."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -714,90 +722,90 @@
       "locationStatus": "passport",
       "locationLines": [
         "Оре, Швеция",
-        "63,399° N  ·  13,082° E",
+        "63,3990° N  ·  13,0820° E",
         "21.03.2026  ·  08:15 CET  ·  UTC+1",
-        "Азимут 117,2°  ·  Высота 12,7°"
+        "Азимут 117,2°  ·  Высота 13,2°"
       ],
-      "interiors": [
-        "designer-evolution-gallery-01-baa43a454a41320f.webp",
-        "designer-evolution-gallery-02-617d2c478fec9b89.webp",
-        "designer-evolution-gallery-03-44d243631d10f9d3.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/evolution/evolution-ref-03.webp",
+          "source": "source-a0611d26a1d742e1c16c9616d04d7b43dcbfe3da6093934f9a2e0abd94555ffb",
+          "alt": "Эволюшен — интерьер"
+        },
+        {
+          "source": "source-54ac4aec6ba36975d35d1929c93f09a0b607d9563776f44ee570e204eab4688f",
           "alt": "Эволюшен — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-04.webp",
+          "source": "source-8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
           "alt": "Эволюшен — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-05.webp",
+          "source": "source-d3e126a55d2f383f2dd8a030f67c6148d82f09b2519112366f663fde81bae077",
           "alt": "Эволюшен — разрез угла"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-06.webp",
+          "source": "source-554513af094f2159f8a04afcf3646038aabbaefa698922291185156af3d63979",
           "alt": "Эволюшен — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/evolution/evolution-ref-07.webp",
-          "alt": "Эволюшен — внутренние слои"
+          "source": "source-39ca2c9a40e97a66420e606b71ce48008f4d8f411d2de37835d5f82086f68b06",
+          "alt": "Эволюшен — конструкция"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-08.webp",
-          "alt": "Эволюшен — наполнение сбоку"
+          "source": "source-e72a3189bdb7e02faf6ba01d7ee9cb1c30fa2398de7c6356bb46feec34e7eca2",
+          "alt": "Эволюшен — конструкция"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-09.webp",
-          "alt": "Эволюшен — чехол и наполнитель"
+          "source": "source-b81eae82096654511fb55d1cc65c6df4790efb4218ac69d6ed06fa0823088e1f",
+          "alt": "Эволюшен — конструкция"
         },
         {
-          "source": "choice-r01/products/evolution/evolution-ref-10.webp",
-          "alt": "Эволюшен — наполнитель крупным планом"
+          "source": "source-cb79d76e66ec63ee915c10ca5ce3b9be159de0045edfe0b61bdc9b982551a7f3",
+          "alt": "Эволюшен — конструкция"
         }
       ],
       "materials": [
         {
           "id": "memory",
-          "source": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "source": "source-a41be81fc48b9a8717b1092ec08d5be4eba156998e5163660ec3d079df75d552",
           "title": "Memory Foam",
           "lead": "Эффект памяти",
           "description": "Пена постепенно повторяет очертания тела. Если прижать ладонь и убрать её, на поверхности ненадолго останется отпечаток."
         },
         {
           "id": "elax",
-          "source": "materials-r01/assets/grassi-material-elax.webp",
+          "source": "source-35657bbd1573dda2087656ff1f2a6eacbb91f9fe9c86b90b34f5426eb3473165",
           "title": "Elax",
           "lead": "Открытые поры",
           "description": "Внутри пены видны открытые ячейки разного размера. При нажатии они сжимаются, а когда вы меняете положение, слой упруго восстанавливает форму."
         },
         {
           "id": "bicotton",
-          "source": "materials-r01/assets/grassi-material-bicotton.webp",
+          "source": "source-661b2ff85878df81194199ff8986bc5d7602408ae8368ba6a49ca8420db0373a",
           "title": "Бикоттон",
           "lead": "Слой 1 см",
           "description": "Хлопковые и синтетические волокна образуют тонкий настил. В сочетании с пеной Elax он делает поверхность чуть плотнее на ощупь."
         },
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-blue-017.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Flexi сжимается под весом тела и быстро возвращает форму, когда вы меняете позу. В беспружинных моделях толстый слой этой пены служит основой матраса."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -812,93 +820,93 @@
       "locationStatus": "study",
       "locationLines": [
         "Сплит, Хорватия *",
-        "43,5081° N  ·  16,4402° E",
+        "43,5012° N  ·  16,4520° E",
         "15.09.2026  ·  08:35 CEST  ·  UTC+2",
-        "Азимут 106,3°  ·  Высота 21,2°"
+        "Азимут 106,6°  ·  Высота 21,0°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-03.webp",
+          "source": "source-b3e5d01659bde2ce8b555a5cf98256aecf389b68b37fe046246ac7ebd90ef0e1",
           "alt": "Галакси — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-04.webp",
+          "source": "source-8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
           "alt": "Галакси — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-05.webp",
+          "source": "source-44bff058d0b47ed2a291d08bbac1e15217d0d90832f344eb521a4d7801f98305",
           "alt": "Галакси — разрез угла"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-06.webp",
+          "source": "source-0cba92457346d11027c0238a9d2ccad720d0ca753b638c851900865d06d46f79",
           "alt": "Галакси — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-07.webp",
-          "alt": "Галакси — внутренние слои"
+          "source": "source-6b8c887fa5d5bdd739da2173a0af70ba9d3c9799893a7390a7943e0af6cc25aa",
+          "alt": "Галакси — конструкция"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-08.webp",
-          "alt": "Галакси — наполнение сбоку"
+          "source": "source-d6ff7bc33da5f12a6a50c0ee8a5c3275f723f2727f1681d105c198005184126d",
+          "alt": "Галакси — конструкция"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-09.webp",
-          "alt": "Галакси — чехол и наполнитель"
+          "source": "source-3dd2b47c75c4f489b08de5cf3612f4b7c98040e46b22f315393464aeb78fe12a",
+          "alt": "Галакси — конструкция"
         },
         {
-          "source": "choice-r01/products/galaksi/galaksi-ref-10.webp",
-          "alt": "Галакси — наполнитель крупным планом"
+          "source": "source-0880d7c0935edff085bad4c8a2406f682d1e9d4b54629714224125121476ff6c",
+          "alt": "Галакси — конструкция"
         }
       ],
       "materials": [
         {
           "id": "carbon",
-          "source": "materials-r01/assets/grassi-carbon-massage-350.webp",
+          "source": "source-248d03aaf4b2fd8c91cf724ae09d7d33f1dc38eb32b38748469f9f2c57db0cce",
           "title": "Карбон массаж",
           "lead": "Рельефная поверхность",
           "description": "При лёгком нажатии сначала сжимаются округлые выступы. Если нажать сильнее, под ними чувствуется упругая основа из той же пены."
         },
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "source": "source-c75bbc672590e1107b92b90aa4d4132a7ca4a6da3936c76e6ba704de9d9af10e",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "От толщины слоя зависит роль пены. Тонкий слой Flexi смягчает поверхность, а цельный блок поддерживает тело по всей длине матраса."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -915,87 +923,84 @@
         "Вена, Австрия",
         "48,2082° N  ·  16,3738° E",
         "08.10.2026  ·  09:00 CEST  ·  UTC+2",
-        "Азимут 120,6°  ·  Высота 17,7°"
+        "Азимут 120,8°  ·  Высота 17,4°"
       ],
-      "interiors": [
-        "designer-davos-gallery-01-3e38c0d19593ea62.webp",
-        "designer-davos-gallery-02-ab35ab44ef3f7499.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/davos/davos-ref-03.webp",
+          "source": "source-2b4f0a5e078392d606a1d7f0bc6cb22508a500c7c21673168d3756d71c7013b3",
+          "alt": "Давос — интерьер"
+        },
+        {
+          "source": "source-8ee7f6950103eb898abe2af836fa18de7e4a55e7f0c6d51a66517dcb37d55e6d",
+          "alt": "Давос — интерьер"
+        },
+        {
+          "source": "source-2fda4faf51e6461104a3258846664454785ae062a90a8861c027b709423f20cf",
           "alt": "Давос — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/davos/davos-ref-04.webp",
+          "source": "source-8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
           "alt": "Давос — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/davos/davos-ref-05.webp",
-          "alt": "Давос — разрез угла"
-        },
-        {
-          "source": "choice-r01/products/davos/davos-ref-06.webp",
+          "source": "source-596ecf77fbbb5bb1b09e75d9f41d8a5a3d4eae52585d00a5f1bf02cbda35549e",
           "alt": "Давос — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/davos/davos-ref-07.webp",
-          "alt": "Давос — внутренние слои"
+          "source": "source-596ecf77fbbb5bb1b09e75d9f41d8a5a3d4eae52585d00a5f1bf02cbda35549e",
+          "alt": "Давос — слои матраса"
         },
         {
-          "source": "choice-r01/products/davos/davos-ref-08.webp",
-          "alt": "Давос — наполнение сбоку"
+          "source": "source-04a4d4e6535ed7aaf87761c37b8edb235a6fb159c8ff608ae0de9fe3f99ebf83",
+          "alt": "Давос — конструкция"
         },
         {
-          "source": "choice-r01/products/davos/davos-ref-09.webp",
-          "alt": "Давос — чехол и наполнитель"
-        },
-        {
-          "source": "choice-r01/products/davos/davos-ref-10.webp",
-          "alt": "Давос — наполнитель крупным планом"
+          "source": "source-3d4fd1d5f9a1c789f5189b680241682745995f511758779d20d7c26577bb61f3",
+          "alt": "Давос — конструкция"
         }
       ],
       "materials": [
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1012,96 +1017,91 @@
         "Флоренция, Италия",
         "43,7696° N  ·  11,2558° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 101,5°  ·  Высота 16,7°"
+        "Азимут 101,9°  ·  Высота 16,4°"
       ],
-      "interiors": [
-        "designer-davos-mix-gallery-01-b0b199c7f7c60a8b.webp",
-        "designer-davos-mix-gallery-02-72e86b62cef85c73.webp",
-        "designer-davos-mix-gallery-03-7e744a6e5999aaba.webp",
-        "designer-davos-mix-gallery-04-130502114e73b797.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-03.webp",
+          "source": "source-b09e56cf3539f453dcfea7722ded83ad27328e24ac0e6569aa7403e99795bc73",
+          "alt": "Давос Микс — интерьер"
+        },
+        {
+          "source": "source-780c1dd98162a84d996e2b74b364a41fffcf070593bfaecddf1f735a5dac8679",
+          "alt": "Давос Микс — интерьер"
+        },
+        {
+          "source": "source-eae36717422b7d0c03ee72d7d69479220c433bfbe2a3f1e69166a5880711ff8c",
           "alt": "Давос Микс — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-04.webp",
+          "source": "source-8770f40a54671e208601f1fa3adb0af419364f7e4d1cf57d1e3c1aeb88d3e41c",
           "alt": "Давос Микс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-05.webp",
-          "alt": "Давос Микс — разрез угла"
-        },
-        {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-06.webp",
+          "source": "source-497f2d77e8e8e830566b20bb43def3e656ef642b0992c634cb372d3574a9592d",
           "alt": "Давос Микс — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-07.webp",
-          "alt": "Давос Микс — внутренние слои"
+          "source": "source-bb5ed6370d6bb61082b9014ab68065589564a41ba135d62c9950c8f90e442bdb",
+          "alt": "Давос Микс — конструкция"
         },
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-08.webp",
-          "alt": "Давос Микс — наполнение сбоку"
+          "source": "source-20cbc670424c2388d99cb968e4bbbbab238abf0ce227c3e69aeb6cd183fc4de9",
+          "alt": "Давос Микс — конструкция"
         },
         {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-09.webp",
-          "alt": "Давос Микс — чехол и наполнитель"
-        },
-        {
-          "source": "choice-r01/products/davos-mix/davos-mix-ref-10.webp",
-          "alt": "Давос Микс — наполнитель крупным планом"
+          "source": "source-ab6e6a98a0f0c07a1b14113df2bc6767ac53d7a99738c79c5a4f0698f8c74f85",
+          "alt": "Давос Микс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "latex",
-          "source": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "source": "source-e6b0d75f4008f24dbc8c322d064ed2f8a40da6ac82ef7ad81a13a632448b57c4",
           "title": "Латекс с перфорацией",
           "lead": "Перфорация",
           "description": "Латекс мягко пружинит и быстро расправляется после нажатия. Сквозь ряды небольших отверстий внутри слоя проходит воздух."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1116,108 +1116,100 @@
       "locationStatus": "study",
       "locationLines": [
         "Парос, Греция *",
-        "37,0853° N  ·  25,1504° E",
+        "37,08531° N  ·  25,15037° E",
         "15.09.2026  ·  09:30 EEST  ·  UTC+3",
-        "Азимут 109,1°  ·  Высота 28,6°"
+        "Азимут 109,5°  ·  Высота 28,4°"
       ],
-      "interiors": [
-        "designer-discovery-gallery-01-65413b38c0367193.webp",
-        "designer-discovery-gallery-02-0686ffc935340a9c.webp",
-        "designer-discovery-gallery-03-9862bf425d218ac5.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/discovery/discovery-ref-02.webp",
-          "alt": "Дискавери — верхние слои матраса"
+          "source": "source-3791af8959e0e19808ff4b22094d7c030e2b4d477a5c9c7d23c197b0352ca7ee",
+          "alt": "Дискавери — интерьер"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-ref-01.webp",
-          "alt": "Дискавери — разрез угла"
+          "source": "source-3c28a7bcf805a2e851f02d42b9ac197c48747cd9fef9c00cfd73c9eb74ce3b1f",
+          "alt": "Дискавери — интерьер"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-ref-03.webp",
-          "alt": "Дискавери — слои матраса"
+          "source": "source-b493e61ad7141a0217bc878e23498d59f530156e8a885d8ed78318c296f9c463",
+          "alt": "Дискавери — интерьер"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-v1-04.jpg",
+          "source": "source-d22b712102fa58c5ca5eb420c280fd4d58650a12954f55f33dd6b2601976f790",
           "alt": "Дискавери — чехол и угол"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-v2-03.jpg",
+          "source": "source-f135723df21a051e99c54f1b8909dea1bdef07fe7eed6f0e86a54873fba45292",
           "alt": "Дискавери — боковина"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/discovery/discovery-ref-04.webp",
-          "alt": "Дискавери — внутренние слои"
+          "source": "source-84e7756c20f67155d5197fcd9c417d6f2f4cca90358b6d916310d3b97253ad44",
+          "alt": "Дискавери — конструкция"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-ref-05.webp",
-          "alt": "Дискавери — наполнение сбоку"
+          "source": "source-9dce09d7b1f4bbee2c952dee1c2f93dd135169c603f5dec40a2c22009829107b",
+          "alt": "Дискавери — конструкция"
         },
         {
-          "source": "choice-r01/products/discovery/discovery-ref-06.webp",
-          "alt": "Дискавери — чехол и наполнитель"
-        },
-        {
-          "source": "choice-r01/products/discovery/discovery-ref-07.webp",
-          "alt": "Дискавери — наполнитель крупным планом"
+          "source": "source-97c7199c3f0c870a6189788311c9338315b38310125aee4206976e8d9a4006ae",
+          "alt": "Дискавери — конструкция"
         }
       ],
       "materials": [
         {
           "id": "forplit",
-          "source": "materials-r01/assets/grassi-material-forplit.webp",
+          "source": "source-ccec4198cf44e4d0956c1ae193c954f4f35a55683967a886ac97a051be15ec73",
           "title": "Форплит",
           "lead": "Слой 2 см",
           "description": "Волокна соединяют нагреванием, оставляя между ними воздух. Получается объёмный упругий слой, который слегка сжимается под нагрузкой."
         },
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-cream-051-r02.webp",
+          "source": "source-c75bbc672590e1107b92b90aa4d4132a7ca4a6da3936c76e6ba704de9d9af10e",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "От толщины слоя зависит роль пены. Тонкий слой Flexi смягчает поверхность, а цельный блок поддерживает тело по всей длине матраса."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "caustic",
-          "source": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "source": "source-0898a99311c5e5fe6c370aa2ded6394774ef37d01d5f9726286d8170cc99b12a",
           "title": "Трикотаж «Каустика»",
           "lead": "Стёжка на холконе",
           "description": "На светлом трикотаже тонкие волнистые линии пересекают крупные участки стёжки. Когда свет падает сбоку, особенно хорошо виден рельеф ткани."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1228,108 +1220,108 @@
       "slug": "imperio",
       "documentId": "kbigzzreeegvtrfot8cztl50",
       "coverTitle": "Imperio",
-      "coverMode": "overlay",
+      "coverMode": "none",
       "locationStatus": "passport",
       "locationLines": [
         "Рим, Италия",
         "41,9028° N  ·  12,4964° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 101,9°  ·  Высота 17,9°"
+        "Азимут 102,2°  ·  Высота 17,7°"
       ],
-      "interiors": [
-        "designer-imperio-gallery-01-1c60883d2a1581e1.webp",
-        "designer-imperio-gallery-02-f96324ea711b4d9e.webp",
-        "designer-imperio-gallery-03-c0c368f44b0424b5.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/imperio/imperio-ref-03.webp",
+          "source": "source-b57afe4c590e98241a9ae1050899bcf57737672c19e958c59b92cee6079a5d84",
+          "alt": "Империо — интерьер"
+        },
+        {
+          "source": "source-94ade7b082e64a072fd2167647053bca1b6b3fd179701b2de94d7d7eba48810c",
           "alt": "Империо — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-04.webp",
+          "source": "source-39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
           "alt": "Империо — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-05.webp",
+          "source": "source-a2871b73dbbf3e75a029306c50be3ee0a5b57f6e2d9aca5bbffdd2c657e0d2ea",
           "alt": "Империо — разрез угла"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-06.webp",
+          "source": "source-825d7160daab4106f92829a36aba4b35dae14b43a814988e4ff6c9fb278ab139",
           "alt": "Империо — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/imperio/imperio-ref-07.webp",
-          "alt": "Империо — внутренние слои"
+          "source": "source-6c2e09d459355e22987844b81f6ec6c5cb5ed51fba7ab31a69562a0140212eff",
+          "alt": "Империо — конструкция"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-08.webp",
-          "alt": "Империо — наполнение сбоку"
+          "source": "source-adbeda7cc8786770b40e8511beb58a5db99ed35658950c0670a632b27125935a",
+          "alt": "Империо — конструкция"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-09.webp",
-          "alt": "Империо — чехол и наполнитель"
+          "source": "source-fdf31efdf7ec196ccaea9ca5f67f729465c480a2df1a488961a67cf2ddee1f0a",
+          "alt": "Империо — конструкция"
         },
         {
-          "source": "choice-r01/products/imperio/imperio-ref-10.webp",
-          "alt": "Империо — наполнитель крупным планом"
+          "source": "source-8054c629dc95d2054ccc08891bc648c48564e1479e2018b34fa29ce1219c9d7e",
+          "alt": "Империо — конструкция"
         }
       ],
       "materials": [
         {
           "id": "elax",
-          "source": "materials-r01/assets/grassi-material-elax.webp",
+          "source": "source-35657bbd1573dda2087656ff1f2a6eacbb91f9fe9c86b90b34f5426eb3473165",
           "title": "Elax",
           "lead": "Открытые поры",
           "description": "Внутри пены видны открытые ячейки разного размера. При нажатии они сжимаются, а когда вы меняете положение, слой упруго восстанавливает форму."
         },
         {
           "id": "bicotton",
-          "source": "materials-r01/assets/grassi-material-bicotton.webp",
+          "source": "source-661b2ff85878df81194199ff8986bc5d7602408ae8368ba6a49ca8420db0373a",
           "title": "Бикоттон",
           "lead": "Слой 1 см",
           "description": "Хлопковые и синтетические волокна образуют тонкий настил. В сочетании с пеной Elax он делает поверхность чуть плотнее на ощупь."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "memory",
-          "source": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "source": "source-a41be81fc48b9a8717b1092ec08d5be4eba156998e5163660ec3d079df75d552",
           "title": "Memory Foam",
           "lead": "Эффект памяти",
           "description": "Пена постепенно повторяет очертания тела. Если прижать ладонь и убрать её, на поверхности ненадолго останется отпечаток."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "caustic",
-          "source": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "source": "source-0898a99311c5e5fe6c370aa2ded6394774ef37d01d5f9726286d8170cc99b12a",
           "title": "Трикотаж «Каустика»",
           "lead": "Стёжка на холконе",
           "description": "На светлом трикотаже тонкие волнистые линии пересекают крупные участки стёжки. Когда свет падает сбоку, особенно хорошо виден рельеф ткани."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1344,95 +1336,97 @@
       "locationStatus": "passport",
       "locationLines": [
         "Берлин, Германия",
-        "52,52° N  ·  13,405° E",
+        "52,5200° N  ·  13,4050° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 105,7°  ·  Высота 16,0°"
+        "Азимут 106,0°  ·  Высота 15,7°"
       ],
-      "interiors": [
-        "designer-imprint-gallery-01-afa9da9010b7f143.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/imprint/imprint-ref-03.webp",
+          "source": "source-22a1fc71ab4f460eb582651a9d0e65e7c3fd4228e0bb66dc09acbc7e1bee200a",
+          "alt": "Импринт — интерьер"
+        },
+        {
+          "source": "source-f18b91fcba1349a82f0f7faf8ec2b5fcc26fd356ac9c4301b74630d238d8f52f",
           "alt": "Импринт — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-04.webp",
+          "source": "source-39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
           "alt": "Импринт — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-05.webp",
+          "source": "source-ddec65500632d9de48b26bbf1cfed74dec2e588dd956f5ce1dd1730193f3b1ee",
           "alt": "Импринт — разрез угла"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-06.webp",
+          "source": "source-8acc5f10269f8e9ee98eb6a4204ee138485f529a037263878e9b5134c6d81622",
           "alt": "Импринт — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/imprint/imprint-ref-07.webp",
-          "alt": "Импринт — внутренние слои"
+          "source": "source-3664820bc18817abe1dc6d30964b71fdcdea1bec93dff15e970b0d27d8faae6e",
+          "alt": "Импринт — конструкция"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-08.webp",
-          "alt": "Импринт — наполнение сбоку"
+          "source": "source-c70e9f779b97cc03a8f3c50dd0cea5f9b9e5bba7deccf1fa7b2b9347ecb76597",
+          "alt": "Импринт — конструкция"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-09.webp",
-          "alt": "Импринт — чехол и наполнитель"
+          "source": "source-d409e0c56719980984b2334721d93538ec23f9e9ab70beb18ea29d0295b48cf6",
+          "alt": "Импринт — конструкция"
         },
         {
-          "source": "choice-r01/products/imprint/imprint-ref-10.webp",
-          "alt": "Импринт — наполнитель крупным планом"
+          "source": "source-cd05e0cfa9cc1779562f5fa9eb74f32abed77076d5e71aeb42165a3f3ab1fac2",
+          "alt": "Импринт — конструкция"
         }
       ],
       "materials": [
         {
           "id": "memory",
-          "source": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "source": "source-a41be81fc48b9a8717b1092ec08d5be4eba156998e5163660ec3d079df75d552",
           "title": "Memory Foam",
           "lead": "Эффект памяти",
           "description": "Пена постепенно повторяет очертания тела. Если прижать ладонь и убрать её, на поверхности ненадолго останется отпечаток."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "caustic",
-          "source": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "source": "source-0898a99311c5e5fe6c370aa2ded6394774ef37d01d5f9726286d8170cc99b12a",
           "title": "Трикотаж «Каустика»",
           "lead": "Стёжка на холконе",
           "description": "На светлом трикотаже тонкие волнистые линии пересекают крупные участки стёжки. Когда свет падает сбоку, особенно хорошо виден рельеф ткани."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1449,94 +1443,95 @@
         "Париж, Франция",
         "48,8566° N  ·  2,3522° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 96,1°  ·  Высота 9,8°"
+        "Азимут 96,4°  ·  Высота 9,5°"
       ],
-      "interiors": [
-        "designer-luxor-gallery-01-7fc5d3e265411205.webp",
-        "designer-luxor-gallery-02-fe49c5d37bf7569e.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/luxor/luxor-ref-03.webp",
+          "source": "source-2fb6e349d0f06a0611fd5ee8a22b8a786650a23a56e698be08e67907976b4d60",
+          "alt": "Люксор — интерьер"
+        },
+        {
+          "source": "source-a17d5d3dabef9ffb90590f4fec1d615868501c07856aaf94160c71a6e5caf5a5",
           "alt": "Люксор — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-04.webp",
+          "source": "source-39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
           "alt": "Люксор — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-05.webp",
+          "source": "source-1414090bc8965d58c019f30bc07d75bbce92ca8db1f50de37e8889f4c67db69e",
           "alt": "Люксор — разрез угла"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-06.webp",
+          "source": "source-ad4da45d1a3a01ad0c63d47f4936e6dbf15c84871040a56aae0bcc7621e65504",
           "alt": "Люксор — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/luxor/luxor-ref-07.webp",
-          "alt": "Люксор — внутренние слои"
+          "source": "source-04c613952417d35e00970539c19adc731760a2e1749b4d2926521cff53a11f86",
+          "alt": "Люксор — конструкция"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-08.webp",
-          "alt": "Люксор — наполнение сбоку"
+          "source": "source-2142276c475058362097633a8f98512acda0afa3a1066a3d3b800df56005a2ce",
+          "alt": "Люксор — конструкция"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-09.webp",
-          "alt": "Люксор — чехол и наполнитель"
+          "source": "source-3848dfcd2f375108f5088b1ffbfe7e0ccbf883de56e0cf2ed5ca190339c31513",
+          "alt": "Люксор — конструкция"
         },
         {
-          "source": "choice-r01/products/luxor/luxor-ref-10.webp",
-          "alt": "Люксор — наполнитель крупным планом"
+          "source": "source-5d4f9fcd6867e2567a4036510c7ae8e3c71ab90de08ba0bce868c3344cb3a659",
+          "alt": "Люксор — конструкция"
         }
       ],
       "materials": [
         {
           "id": "memory",
-          "source": "materials-r01/assets/grassi-memory-foam-076.webp",
+          "source": "source-a41be81fc48b9a8717b1092ec08d5be4eba156998e5163660ec3d079df75d552",
           "title": "Memory Foam",
           "lead": "Эффект памяти",
           "description": "Пена постепенно повторяет очертания тела. Если прижать ладонь и убрать её, на поверхности ненадолго останется отпечаток."
         },
         {
           "id": "elax",
-          "source": "materials-r01/assets/grassi-material-elax.webp",
+          "source": "source-35657bbd1573dda2087656ff1f2a6eacbb91f9fe9c86b90b34f5426eb3473165",
           "title": "Elax",
           "lead": "Открытые поры",
           "description": "Внутри пены видны открытые ячейки разного размера. При нажатии они сжимаются, а когда вы меняете положение, слой упруго восстанавливает форму."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "caustic",
-          "source": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "source": "source-0898a99311c5e5fe6c370aa2ded6394774ef37d01d5f9726286d8170cc99b12a",
           "title": "Трикотаж «Каустика»",
           "lead": "Стёжка на холконе",
           "description": "На светлом трикотаже тонкие волнистые линии пересекают крупные участки стёжки. Когда свет падает сбоку, особенно хорошо виден рельеф ткани."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1553,87 +1548,87 @@
         "Лондон, Великобритания",
         "51,5074° N  ·  0,1278° W",
         "14.05.2026  ·  08:30 BST  ·  UTC+1",
-        "Азимут 96,4°  ·  Высота 28,7°"
+        "Азимут 96,2°  ·  Высота 28,9°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-02.webp",
+          "source": "source-188d1025c114448f876f1be61bfd5dcd536e52643a3ca0ee72f09a0ce277fd13",
           "alt": "Премьер Люкс — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-01.webp",
+          "source": "source-c6a3817537ac5287d0e3a64f2bfcaf84821ec9c2d530bdcee38a9eb7a1830871",
           "alt": "Премьер Люкс — разрез угла"
         },
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-03.webp",
+          "source": "source-81b2f4f19a809832abe3ad89ef6925967973d98d9d7bba5a69549279c0313f09",
           "alt": "Премьер Люкс — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-04.webp",
-          "alt": "Премьер Люкс — внутренние слои"
+          "source": "source-715abfc0890948dc6ca9a4003280ade4a7d77daddb98443d791fa113cfb79cb6",
+          "alt": "Премьер Люкс — конструкция"
         },
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-05.webp",
-          "alt": "Премьер Люкс — наполнение сбоку"
+          "source": "source-39a1092510e1bba4ee39cb1e1db1f88db14079ab37309128ef10e2f50a33ee06",
+          "alt": "Премьер Люкс — конструкция"
         },
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-06.webp",
-          "alt": "Премьер Люкс — чехол и наполнитель"
+          "source": "source-580e3b94eb7d4c2ef0e4945059343ab3afe509145b2f18a13299c1bde120b01e",
+          "alt": "Премьер Люкс — конструкция"
         },
         {
-          "source": "choice-r01/products/premier-lux/premier-lux-ref-07.webp",
-          "alt": "Премьер Люкс — наполнитель крупным планом"
+          "source": "source-27d13e58a215b79b7e86c2efdc8911dc96d4c61dfc8f0249b8788862f036e824",
+          "alt": "Премьер Люкс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "latex",
-          "source": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "source": "source-e6b0d75f4008f24dbc8c322d064ed2f8a40da6ac82ef7ad81a13a632448b57c4",
           "title": "Латекс с перфорацией",
           "lead": "Перфорация",
           "description": "Латекс мягко пружинит и быстро расправляется после нажатия. Сквозь ряды небольших отверстий внутри слоя проходит воздух."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "premium",
-          "source": "materials-r01/assets/grassi-material-premium.webp",
+          "source": "source-05c806e00919a449e87cc53cab534faff208f0baa6488f4a7ab6e13c06a56c42",
           "title": "Премиальный трикотаж",
           "lead": "Холкон и пена Flexi",
           "description": "Под трикотажем простёганы два слоя — холкон и пена Flexi. Между строчками они образуют объёмные квадраты, которые мягко поддаются при касании."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1649,90 +1644,88 @@
       "locationLines": [
         "Тбилиси, Грузия",
         "41,6938° N  ·  44,8015° E",
-        "15.09.2026  ·  09:00 +04  ·  UTC+4",
-        "Азимут 109,1°  ·  Высота 25,0°"
+        "15.09.2026  ·  09:00  ·  UTC+4",
+        "Азимут 109,5°  ·  Высота 24,8°"
       ],
-      "interiors": [
-        "designer-relax-plus-gallery-01-cbb8e609fafdb7d5.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-03.webp",
+          "source": "source-ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
           "alt": "Релакс Плюс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-04.webp",
+          "source": "source-0e944f479c2ef361e09227c294be61b6ea85328e12291254b1741eae53c515fc",
           "alt": "Релакс Плюс — разрез угла"
         },
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-05.webp",
+          "source": "source-16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
           "alt": "Релакс Плюс — вид с торца"
         },
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-06.webp",
+          "source": "source-d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
           "alt": "Релакс Плюс — строчка и кант"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-07.webp",
-          "alt": "Релакс Плюс — внутренние слои"
+          "source": "source-c6d4003b90fb1cf760a9eb8d3d3f8268daf76cf62bdbab2f590b978f1200308d",
+          "alt": "Релакс Плюс — конструкция"
         },
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-08.webp",
-          "alt": "Релакс Плюс — чехол и наполнитель"
+          "source": "source-e536f9aa084608fc9b5cee68a8fe3fc277da8d6173c31bdb1764a26784d9db12",
+          "alt": "Релакс Плюс — конструкция"
         },
         {
-          "source": "choice-r01/products/relax-plus/relax-plus-ref-09.webp",
-          "alt": "Релакс Плюс — наполнитель крупным планом"
+          "source": "source-0775fe417800697130d3202588cbdc91414a8155240a94360b6524c3c0fb58fd",
+          "alt": "Релакс Плюс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "edge-ppu",
-          "source": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
           "title": "Еврокаркас · ППУ",
           "lead": "Усиление периметра",
           "description": "По краям пружинного блока проходит полоса плотного пенополиуретана. Благодаря ей край матраса меньше проседает, когда вы садитесь на кровать."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -1749,100 +1742,98 @@
         "Барселона, Испания",
         "41,3874° N  ·  2,1686° E",
         "15.09.2026  ·  09:00 CEST  ·  UTC+2",
-        "Азимут 99,7°  ·  Высота 15,9°"
+        "Азимут 100,1°  ·  Высота 15,7°"
       ],
-      "interiors": [
-        "designer-elio-gallery-01-079550466af0a135.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/elio/elio-ref-03.webp",
+          "source": "source-513094c91bbfb9d78c5f6f9e628485307a709fb66938e67c77da58acfd4946de",
           "alt": "Элио — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-04.webp",
+          "source": "source-39e48d8341ac64fb1eb23c7baff5e276f41c6afda3f93a3b25a1a55b3afc3834",
           "alt": "Элио — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-05.webp",
+          "source": "source-cea82d2200a0b4cd721924f59a33d2fc7a28e34fd0ce2f0b2daf7351fee39730",
           "alt": "Элио — разрез угла"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-06.webp",
+          "source": "source-784bce25f97e1749b0960df74637569888963842813a32c657a0f8e7c21cf4ee",
           "alt": "Элио — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/elio/elio-ref-07.webp",
-          "alt": "Элио — внутренние слои"
+          "source": "source-4349a8e218ed833519e86722bfe060bd43cce244a2f751831ecdaeed6f7e05d7",
+          "alt": "Элио — конструкция"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-08.webp",
-          "alt": "Элио — наполнение сбоку"
+          "source": "source-50d3316b6857eac401f37665fe42d23233939ac61077e24d8b5d04599191e043",
+          "alt": "Элио — конструкция"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-09.webp",
-          "alt": "Элио — чехол и наполнитель"
+          "source": "source-85a76f90f30b8f7e2b11ff812fe5d73a080f6e3bbe373d36ecfa5a3221d5fc56",
+          "alt": "Элио — конструкция"
         },
         {
-          "source": "choice-r01/products/elio/elio-ref-10.webp",
-          "alt": "Элио — наполнитель крупным планом"
+          "source": "source-88e00f51e4cbcc9a3b5f862e18187f41801935c93e83fc9c666356f97971c6e5",
+          "alt": "Элио — конструкция"
         }
       ],
       "materials": [
         {
           "id": "carbon",
-          "source": "materials-r01/assets/grassi-carbon-massage-350.webp",
+          "source": "source-248d03aaf4b2fd8c91cf724ae09d7d33f1dc38eb32b38748469f9f2c57db0cce",
           "title": "Карбон массаж",
           "lead": "Рельефная поверхность",
           "description": "При лёгком нажатии сначала сжимаются округлые выступы. Если нажать сильнее, под ними чувствуется упругая основа из той же пены."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "1000 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "latex",
-          "source": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "source": "source-e6b0d75f4008f24dbc8c322d064ed2f8a40da6ac82ef7ad81a13a632448b57c4",
           "title": "Латекс с перфорацией",
           "lead": "Перфорация",
           "description": "Латекс мягко пружинит и быстро расправляется после нажатия. Сквозь ряды небольших отверстий внутри слоя проходит воздух."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "caustic",
-          "source": "materials-r01/assets/grassi-imperio-caustic-238.jpg",
+          "source": "source-0898a99311c5e5fe6c370aa2ded6394774ef37d01d5f9726286d8170cc99b12a",
           "title": "Трикотаж «Каустика»",
           "lead": "Стёжка на холконе",
           "description": "На светлом трикотаже тонкие волнистые линии пересекают крупные участки стёжки. Когда свет падает сбоку, особенно хорошо виден рельеф ткани."
         },
         {
           "id": "suede",
-          "source": "materials-r01/assets/grassi-graphite-suede-236.webp",
+          "source": "source-7d51ac5d498cea5e50e366accb68e60272145aef0c2348351d282f31e02e1b7c",
           "title": "Боковина · искусственная замша",
           "lead": "Короткий ворс",
           "description": "У искусственной замши короткий матовый ворс. Проведите рукой по ткани, и оттенок слегка изменится там, где ворс лёг в другую сторону."
@@ -1850,95 +1841,194 @@
       ]
     },
     {
-      "slug": "gravity",
-      "documentId": "c1kmuw2bg0maovtj4lt6u61k",
-      "coverTitle": "Gravity",
-      "coverMode": "overlay",
-      "locationStatus": "passport",
+      "slug": "relax-trend",
+      "documentId": "uyn2njagifinkaknitc8hr61",
+      "coverTitle": "Relax",
+      "coverMode": "none",
+      "locationStatus": "study",
       "locationLines": [
-        "Киото, Япония",
-        "35,0116° N  ·  135,7681° E",
-        "15.09.2026  ·  07:30 JST  ·  UTC+9",
-        "Азимут 101,5°  ·  Высота 21,9°"
+        "Хельсинки, Финляндия *",
+        "60,1699° N  ·  24,9384° E",
+        "15.09.2026  ·  09:00 EEST  ·  UTC+3",
+        "Азимут 111,6°  ·  Высота 15,3°"
       ],
-      "interiors": [
-        "designer-gravity-gallery-01-10dde4f1986a15b0.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/gravity/gravity-ref-03.webp",
-          "alt": "Гравити Грей Софт — верхние слои матраса"
+          "source": "source-cd15eaa69198bc83382024cfd9d14918fd8ec0528ab4d795e7c07fe991ebb8d4",
+          "alt": "Релакс — интерьер"
         },
         {
-          "source": "choice-r01/products/gravity/gravity-ref-04.webp",
-          "alt": "Гравити Грей Софт — угол матраса с биркой"
+          "source": "source-6a34a15e158425bb4d145419c9135b106d1d7000cd7b1df33bea6c117b57eacd",
+          "alt": "Релакс — общий вид"
         },
         {
-          "source": "choice-r01/products/gravity/gravity-ref-05.webp",
-          "alt": "Гравити Грей Софт — разрез угла"
+          "source": "source-92d360c4f78a44ebedd725011d2e5d1aee2424c1ee48297b8afb2dc5271a4c37",
+          "alt": "Релакс — угол и трикотажный чехол"
         },
         {
-          "source": "choice-r01/products/gravity/gravity-ref-06.webp",
-          "alt": "Гравити Грей Софт — слои матраса"
+          "source": "source-5bf8a23eb8a76e41ea0024c304233179414bfad25c173292ccff6d7cefb5290f",
+          "alt": "Релакс — стёжка на боковине"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/gravity/gravity-ref-07.webp",
-          "alt": "Гравити Грей Софт — внутренние слои"
+          "source": "source-c28eb8f4990c8cbe6934bc82de6828436caa01c0a84e1c59194a8d01499c5a60",
+          "alt": "Релакс — конструкция"
         },
         {
-          "source": "choice-r01/products/gravity/gravity-ref-08.webp",
-          "alt": "Гравити Грей Софт — наполнение сбоку"
+          "source": "source-6d4f36aa7afdf31460c7cc9226696f9d20cccc2f085717506856742cf0ccc445",
+          "alt": "Релакс — конструкция"
         },
         {
-          "source": "choice-r01/products/gravity/gravity-ref-09.webp",
-          "alt": "Гравити Грей Софт — чехол и наполнитель"
-        },
-        {
-          "source": "choice-r01/products/gravity/gravity-ref-10.webp",
-          "alt": "Гравити Грей Софт — наполнитель крупным планом"
+          "source": "source-4ab141f14a5669e36e2ea40831326e38065bcb79b2c2c27d47991e976afacf42",
+          "alt": "Релакс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-00e699ea4d44bcf6580566a11ce6c961f478d4c986993aca07f64f57ce705b85",
+          "title": "Flexi",
+          "lead": "Пена Flexi",
+          "description": "Пена Flexi, 2 см."
+        },
+        {
+          "id": "coir",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
+          "title": "Кокосовая койра",
+          "lead": "Кокосовое волокно",
+          "description": "Кокосовая койра, 1 см."
+        },
+        {
+          "id": "felt",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
+          "title": "Хлопковый войлок",
+          "lead": "Прослойка",
+          "description": "Хлопковый войлок в составе матраса."
+        },
+        {
+          "id": "springs",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
+          "title": "Независимые пружины",
+          "lead": "500 пружин",
+          "description": "500 пружин на одно спальное место."
+        },
+        {
+          "id": "edge-ppu",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
+          "title": "Еврокаркас · ППУ",
+          "lead": "Пенополиуретан",
+          "description": "Еврокаркас / ППУ, 8 см."
+        },
+        {
+          "id": "knit",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
+          "title": "Трикотаж",
+          "lead": "Стёжка на холконе",
+          "description": "Трикотаж с объёмной стёжкой на холконе."
+        },
+        {
+          "id": "matting",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
+          "title": "Боковина · рогожка",
+          "lead": "Рогожка",
+          "description": "Боковина из рогожки."
+        }
+      ]
+    },
+    {
+      "slug": "gravity",
+      "documentId": "c1kmuw2bg0maovtj4lt6u61k",
+      "coverTitle": "Gravity",
+      "coverMode": "none",
+      "locationStatus": "study",
+      "locationLines": [
+        "Лос-Анджелес, США *",
+        "34,1124° N  ·  118,2851° W",
+        "15.09.2026  ·  07:30 PDT  ·  UTC−7",
+        "Азимут 93,5°  ·  Высота 10,2°"
+      ],
+      "interiors": [],
+      "gallery": [
+        {
+          "source": "source-ed2b3fc8c89f2821e87388a201f8c2b110a0f9e0d601d92ac40d29510f69728d",
+          "alt": "Гравити Грей Софт — интерьер"
+        },
+        {
+          "source": "source-5e240b913a09fa5208f27cbdb537e2cc7ed3355bfc6ce6413ec731b8aec182fb",
+          "alt": "Гравити Грей Софт — верхние слои матраса"
+        },
+        {
+          "source": "source-8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
+          "alt": "Гравити Грей Софт — угол матраса с биркой"
+        },
+        {
+          "source": "source-d46b3a18e1d675004c6b7c7da29cb4ac375e3d35b08dc821916917070fea8adc",
+          "alt": "Гравити Грей Софт — разрез угла"
+        },
+        {
+          "source": "source-9fcea67da6c389915f5bfc945a551d9ea0f64020cfaa52e0dfff8f5c2f1472cd",
+          "alt": "Гравити Грей Софт — слои матраса"
+        }
+      ],
+      "cutaways": [
+        {
+          "source": "source-634b5b1267229fce3a3957fb5fee88d035d796de914dcc22352369a2867c1026",
+          "alt": "Гравити Грей Софт — конструкция"
+        },
+        {
+          "source": "source-9e35d334e969dc9d633ae2b534f91ad64fb4175a36950a92a28a3e168a256dc6",
+          "alt": "Гравити Грей Софт — конструкция"
+        },
+        {
+          "source": "source-945476cfb89e1ec6a890ca61ab3466dcfc55ef40014667aa9ded1e38de80669c",
+          "alt": "Гравити Грей Софт — конструкция"
+        },
+        {
+          "source": "source-469e38a736ad71c7967ca91ab6b1d9aeb5fc022de868c47c388e6bede2acae7f",
+          "alt": "Гравити Грей Софт — конструкция"
+        }
+      ],
+      "materials": [
+        {
+          "id": "flexi",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "700 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "graysoft",
-          "source": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "source": "source-29637d9a06e6eab5a0d3f33d0341c805ec3275fbbd8d9571e8ad5f2133da1a58",
           "title": "Gray Soft",
           "lead": "Объёмная стёжка",
           "description": "Мелкие точки видны на самой ткани, а крупный плетёный рисунок создаёт стёжка. Под трикотажем лежит холкон, который придаёт узору объём."
@@ -1955,82 +2045,80 @@
         "Брюссель, Бельгия",
         "50,8263° N  ·  4,3523° E",
         "15.09.2026  ·  09:00 CEST  ·  UTC+2",
-        "Азимут 104,0°  ·  Высота 15,5°"
+        "Азимут 104,3°  ·  Высота 15,2°"
       ],
-      "interiors": [
-        "designer-dynamic-gallery-01-f1a8b7e620969cd6.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-03.webp",
-          "alt": "Динамик — угол матраса с биркой"
+          "source": "source-ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "alt": "Релакс Плюс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-04.webp",
+          "source": "source-766f69ab11c2be241ca535a535549175bfbe83d1d2e7f5555f2f359117d3af23",
           "alt": "Динамик — разрез угла"
         },
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-05.webp",
+          "source": "source-16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
           "alt": "Динамик — вид с торца"
         },
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-06.webp",
+          "source": "source-d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
           "alt": "Динамик — строчка и кант"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-07.webp",
-          "alt": "Динамик — внутренние слои"
+          "source": "source-56f5d1f4a4a6b1dbea02e74e13165ac8d68ba63109818984f08fa2223ea6bf95",
+          "alt": "Динамик — конструкция"
         },
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-08.webp",
-          "alt": "Динамик — чехол и наполнитель"
+          "source": "source-98ea4e2a66e381e8f6ee1b391f01ee29ffb0ae76fcb6b96f62edcce452b471f4",
+          "alt": "Динамик — конструкция"
         },
         {
-          "source": "choice-r01/products/dynamic/dynamic-ref-09.webp",
-          "alt": "Динамик — наполнитель крупным планом"
+          "source": "source-e43845cf4f5ccdf8e2d6102bb49a4ac4c1eaed82c6358a79090bff9588a94e90",
+          "alt": "Динамик — конструкция"
         }
       ],
       "materials": [
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "edge-ppu",
-          "source": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
           "title": "Еврокаркас · ППУ",
           "lead": "Усиление периметра",
           "description": "По краям пружинного блока проходит полоса плотного пенополиуретана. Благодаря ей край матраса меньше проседает, когда вы садитесь на кровать."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -2045,88 +2133,86 @@
       "locationStatus": "passport",
       "locationLines": [
         "Нью-Йорк, США",
-        "40,7128° N  ·  74,006° W",
+        "40,7128° N  ·  74,0060° W",
         "15.09.2026  ·  08:00 EDT  ·  UTC−4",
-        "Азимут 98,8°  ·  Высота 15,1°"
+        "Азимут 99,2°  ·  Высота 14,9°"
       ],
-      "interiors": [
-        "designer-lider-gallery-01-ca19879cb06c5413.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/lider/lider-ref-03.webp",
+          "source": "source-115eeb125e2f27974b711431deb16c3e5af46dcb8b51f16428e91c7fcc98d679",
           "alt": "Лидер Грей Софт — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-04.webp",
+          "source": "source-8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
           "alt": "Лидер Грей Софт — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-05.webp",
+          "source": "source-887c4cbd7fc58d734b8305ba73a13a5d55e6a0b8f7ab9934140a579f1b6223d1",
           "alt": "Лидер Грей Софт — разрез угла"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-06.webp",
+          "source": "source-1e365fd096da16a7567a7473239aea05891bfad2d5d76a918119009588099117",
           "alt": "Лидер Грей Софт — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/lider/lider-ref-07.webp",
-          "alt": "Лидер Грей Софт — внутренние слои"
+          "source": "source-6e72049a6d6df9303a58b273290bbf05312612785084cb2b5fe427b4419db30f",
+          "alt": "Лидер Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-08.webp",
-          "alt": "Лидер Грей Софт — наполнение сбоку"
+          "source": "source-0e9db4b0895a339999929c04db75c12711ee1bbf7cc658df00ae2523fe4b0e57",
+          "alt": "Лидер Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-09.webp",
-          "alt": "Лидер Грей Софт — чехол и наполнитель"
+          "source": "source-8306053ffac8f7def4d002673f18eaa8ab7874ab548873c780d8b268f503a856",
+          "alt": "Лидер Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/lider/lider-ref-10.webp",
-          "alt": "Лидер Грей Софт — наполнитель крупным планом"
+          "source": "source-257ff8d46393fa69e954eaafe6b53d6c04d29edffd9f7a6e11ce1f925df2e7bc",
+          "alt": "Лидер Грей Софт — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "700 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "graysoft",
-          "source": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "source": "source-29637d9a06e6eab5a0d3f33d0341c805ec3275fbbd8d9571e8ad5f2133da1a58",
           "title": "Gray Soft",
           "lead": "Объёмная стёжка",
           "description": "Мелкие точки видны на самой ткани, а крупный плетёный рисунок создаёт стёжка. Под трикотажем лежит холкон, который придаёт узору объём."
@@ -2143,91 +2229,91 @@
         "Амстердам, Нидерланды",
         "52,3676° N  ·  4,9041° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 98,7°  ·  Высота 11,0°"
+        "Азимут 99,0°  ·  Высота 10,6°"
       ],
       "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/magic/magic-ref-03.webp",
+          "source": "source-2ab73d043e270a140cae0611e2117a2ec2ffc422f7d801bec20f8b43bd29c634",
           "alt": "Мэджик Грей Софт — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-04.webp",
+          "source": "source-8f427e3955ccebf1e9df8d931cdab86104c21186210cc165b763a99287464e2e",
           "alt": "Мэджик Грей Софт — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-05.webp",
+          "source": "source-ec108ca27f60661b20831ea5be5a0993c579d79e58b66cfc995d9e1f3556e729",
           "alt": "Мэджик Грей Софт — разрез угла"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-06.webp",
+          "source": "source-f5065cf5c44d9e02bfe9d8fec74af88709b2e8c89f02e639a3272f6b0897096c",
           "alt": "Мэджик Грей Софт — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/magic/magic-ref-07.webp",
-          "alt": "Мэджик Грей Софт — внутренние слои"
+          "source": "source-72476c437ee461154a72950849b0d946f94af6be3132a9c4762a37c9239ae98e",
+          "alt": "Мэджик Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-08.webp",
-          "alt": "Мэджик Грей Софт — наполнение сбоку"
+          "source": "source-74ff32f9925813fbf3e76726e80e0d5c345d43e0f3bfdd46b6fab37525c13e9b",
+          "alt": "Мэджик Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-09.webp",
-          "alt": "Мэджик Грей Софт — чехол и наполнитель"
+          "source": "source-4a0f54b240f012c6b99e02d8d7feb2612c1210dc9d614fa96449006ad8399d6e",
+          "alt": "Мэджик Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/magic/magic-ref-10.webp",
-          "alt": "Мэджик Грей Софт — наполнитель крупным планом"
+          "source": "source-30162655c67355aa056d668f92a8d26b8ee4d68949d7756be29fd6ab6746286c",
+          "alt": "Мэджик Грей Софт — конструкция"
         }
       ],
       "materials": [
         {
           "id": "latex",
-          "source": "materials-r01/assets/grassi-perforated-latex-040.webp",
+          "source": "source-e6b0d75f4008f24dbc8c322d064ed2f8a40da6ac82ef7ad81a13a632448b57c4",
           "title": "Латекс с перфорацией",
           "lead": "Перфорация",
           "description": "Латекс мягко пружинит и быстро расправляется после нажатия. Сквозь ряды небольших отверстий внутри слоя проходит воздух."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "700 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "graysoft",
-          "source": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "source": "source-29637d9a06e6eab5a0d3f33d0341c805ec3275fbbd8d9571e8ad5f2133da1a58",
           "title": "Gray Soft",
           "lead": "Объёмная стёжка",
           "description": "Мелкие точки видны на самой ткани, а крупный плетёный рисунок создаёт стёжка. Под трикотажем лежит холкон, который придаёт узору объём."
@@ -2243,90 +2329,92 @@
       "locationLines": [
         "Стамбул, Турция",
         "41,0422° N  ·  29,0083° E",
-        "15.09.2026  ·  08:30 +03  ·  UTC+3",
-        "Азимут 102,7°  ·  Высота 19,2°"
+        "15.09.2026  ·  08:30  ·  UTC+3",
+        "Азимут 103,0°  ·  Высота 19,0°"
       ],
-      "interiors": [
-        "designer-optima-gallery-01-4c23af6768624495.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/optima/optima-ref-03.webp",
+          "source": "source-bdc9e45f19a270ce60d5422d42a102ed8c72352312c2fab9cfcceafd9a9f0853",
+          "alt": "Оптима — интерьер"
+        },
+        {
+          "source": "source-ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
           "alt": "Оптима — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/optima/optima-ref-04.webp",
+          "source": "source-3cd03e5aef53363540362b19951b723d977194df0ea50711aff38f6647e3b84b",
           "alt": "Оптима — разрез угла"
         },
         {
-          "source": "choice-r01/products/optima/optima-ref-05.webp",
+          "source": "source-16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
           "alt": "Оптима — вид с торца"
         },
         {
-          "source": "choice-r01/products/optima/optima-ref-06.webp",
+          "source": "source-d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
           "alt": "Оптима — строчка и кант"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/optima/optima-ref-07.webp",
-          "alt": "Оптима — внутренние слои"
+          "source": "source-3bbef7326b629574de3f7b430a5b246cadaa3467d7273c63c8b8d39de0ad906a",
+          "alt": "Оптима — конструкция"
         },
         {
-          "source": "choice-r01/products/optima/optima-ref-08.webp",
-          "alt": "Оптима — чехол и наполнитель"
+          "source": "source-da195d6646502b728bfceec7d73411b13f118a25d547556aa52cfc1b82d62b01",
+          "alt": "Оптима — конструкция"
         },
         {
-          "source": "choice-r01/products/optima/optima-ref-09.webp",
-          "alt": "Оптима — наполнитель крупным планом"
+          "source": "source-62e4b2ea198427d623538c855dcdbead045d8471c0fe1c59aae93ad90981de5e",
+          "alt": "Оптима — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "edge-ppu",
-          "source": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
           "title": "Еврокаркас · ППУ",
           "lead": "Усиление периметра",
           "description": "По краям пружинного блока проходит полоса плотного пенополиуретана. Благодаря ей край матраса меньше проседает, когда вы садитесь на кровать."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -2343,83 +2431,80 @@
         "Копенгаген, Дания",
         "55,6761° N  ·  12,5683° E",
         "22.08.2026  ·  08:15 CEST  ·  UTC+2",
-        "Азимут 95,9°  ·  Высота 18,7°"
+        "Азимут 96,2°  ·  Высота 18,4°"
       ],
-      "interiors": [
-        "designer-supreme-grey-soft-gallery-01-9dc36a42d773e7ab.webp",
-        "designer-supreme-grey-soft-gallery-02-0aca4b1acd5d0acd.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-02.webp",
+          "source": "source-fadf93a59f6b13678cee852d27859d0917d1ed26cc83601a215a8b838261b0ca",
           "alt": "Суприм Грей Софт — верхние слои матраса"
         },
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-01.webp",
+          "source": "source-e5d06c20a3d1308dc67b1af76d7512329568295a1170de8240887acbc0a28273",
           "alt": "Суприм Грей Софт — разрез угла"
         },
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-03.webp",
+          "source": "source-4fe1a0d228f435df20c3e852ff7c967e96bc7b3ff27712b353999986ae459977",
           "alt": "Суприм Грей Софт — слои матраса"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-04.webp",
-          "alt": "Суприм Грей Софт — внутренние слои"
+          "source": "source-e1fc793f37c800cecc29ecf4b4e34d0f21fcb40c5598a89cc0137b152e3e7dc3",
+          "alt": "Суприм Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-05.webp",
-          "alt": "Суприм Грей Софт — наполнение сбоку"
+          "source": "source-e1598ab4a7bd21d75a25474d200654300dca0cde6d05cc1dd788f3d628aed8db",
+          "alt": "Суприм Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-06.webp",
-          "alt": "Суприм Грей Софт — чехол и наполнитель"
+          "source": "source-f79a31458e5d0a5b314b8cdf3834c43bd238abc5734a5d2b7a81819439aad443",
+          "alt": "Суприм Грей Софт — конструкция"
         },
         {
-          "source": "choice-r01/products/supreme-grey-soft/supreme-grey-soft-ref-07.webp",
-          "alt": "Суприм Грей Софт — наполнитель крупным планом"
+          "source": "source-3f70f01f2a61b30b760008bdb8ccd2a0630e97e15ffad42a221d519f8a82f433",
+          "alt": "Суприм Грей Софт — конструкция"
         }
       ],
       "materials": [
         {
           "id": "orto",
-          "source": "materials-r01/assets/grassi-orto-medium-taupe-339.webp",
+          "source": "source-9c57a6cc718a7d12f1deb5d36b779f16b92ab216b3c95d93c943a730b7b46961",
           "title": "Orto Medium",
           "lead": "Упругая пена",
           "description": "В Supreme по обе стороны пружинного блока лежит по 3 см пены Orto Medium. После переворота матраса поверхность остаётся такой же упругой."
         },
         {
           "id": "forplit",
-          "source": "materials-r01/assets/grassi-material-forplit.webp",
+          "source": "source-ccec4198cf44e4d0956c1ae193c954f4f35a55683967a886ac97a051be15ec73",
           "title": "Форплит",
           "lead": "Слой 2 см",
           "description": "Волокна соединяют нагреванием, оставляя между ними воздух. Получается объёмный упругий слой, который слегка сжимается под нагрузкой."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "700 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "rebond",
-          "source": "materials-r01/assets/grassi-foam-edge-245.webp",
+          "source": "source-9d066cd136473899fcfecca32816867c86e55e0419e6771a5dc79be74546341a",
           "title": "Татами-борт",
           "lead": "Упругий край",
           "description": "Фрагменты пенополиуретана соединяют в плотный слой по периметру пружинного блока. Если надавить на край матраса ладонью, он остаётся ровным и упруго поддаётся."
         },
         {
           "id": "graysoft",
-          "source": "materials-r01/assets/grassi-material-graysoft-r02.webp",
+          "source": "source-29637d9a06e6eab5a0d3f33d0341c805ec3275fbbd8d9571e8ad5f2133da1a58",
           "title": "Gray Soft",
           "lead": "Объёмная стёжка",
           "description": "Мелкие точки видны на самой ткани, а крупный плетёный рисунок создаёт стёжка. Под трикотажем лежит холкон, который придаёт узору объём."
@@ -2436,89 +2521,87 @@
         "Прага, Чехия",
         "50,0875° N  ·  14,4213° E",
         "15.09.2026  ·  08:30 CEST  ·  UTC+2",
-        "Азимут 105,9°  ·  Высота 17,3°"
+        "Азимут 106,2°  ·  Высота 16,9°"
       ],
-      "interiors": [
-        "designer-twin-gallery-01-3109ac937fd66067.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/twin/twin-ref-03.webp",
-          "alt": "Твин — угол матраса с биркой"
+          "source": "source-ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "alt": "Релакс Плюс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/twin/twin-ref-04.webp",
+          "source": "source-e0a46c5bea2325d49e16e5657d4b38b9ab347e9ecf03797d9214c07568cd6b0b",
           "alt": "Твин — разрез угла"
         },
         {
-          "source": "choice-r01/products/twin/twin-ref-05.webp",
+          "source": "source-16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
           "alt": "Твин — вид с торца"
         },
         {
-          "source": "choice-r01/products/twin/twin-ref-06.webp",
+          "source": "source-d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
           "alt": "Твин — строчка и кант"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/twin/twin-ref-07.webp",
-          "alt": "Твин — внутренние слои"
+          "source": "source-85e5a8388219af5e59f784bcef7505b1f04387844a71baf95da0ab630993972f",
+          "alt": "Твин — конструкция"
         },
         {
-          "source": "choice-r01/products/twin/twin-ref-08.webp",
-          "alt": "Твин — чехол и наполнитель"
+          "source": "source-ee66f51625cc78793ecb2cf114a2f2446059e5974f4be7071bb79a2fb223f7af",
+          "alt": "Твин — конструкция"
         },
         {
-          "source": "choice-r01/products/twin/twin-ref-09.webp",
-          "alt": "Твин — наполнитель крупным планом"
+          "source": "source-c2626247c112fcbeceda6dcbadb12a0d6c3955c1975cb4e19228737eb6eca4d4",
+          "alt": "Твин — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "edge-ppu",
-          "source": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
           "title": "Еврокаркас · ППУ",
           "lead": "Усиление периметра",
           "description": "По краям пружинного блока проходит полоса плотного пенополиуретана. Благодаря ей край матраса меньше проседает, когда вы садитесь на кровать."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."
@@ -2530,95 +2613,92 @@
       "documentId": "ivu2ryslozcd5nl54dm20t2b",
       "coverTitle": "Advance",
       "coverMode": "embedded",
-      "locationStatus": "passport",
+      "locationStatus": "study",
       "locationLines": [
-        "Будапешт, Венгрия",
-        "47,4979° N  ·  19,0402° E",
-        "15.09.2026  ·  08:00 CEST  ·  UTC+2",
-        "Азимут 102,8°  ·  Высота 16,1°"
+        "Киото, Япония *",
+        "35,0116° N  ·  135,7681° E",
+        "15.09.2026  ·  08:00 JST  ·  UTC+9",
+        "Азимут 107,0°  ·  Высота 27,6°"
       ],
-      "interiors": [
-        "designer-advance-gallery-01-5b5c60d338b9977c.webp",
-        "designer-advance-gallery-02-5034d5a5b351903d.webp"
-      ],
+      "interiors": [],
       "gallery": [
         {
-          "source": "choice-r01/products/advance/advance-ref-03.webp",
-          "alt": "Эдванс — угол матраса с биркой"
+          "source": "source-ef54a38257e9e24b5b5d61122a95bfc23bfa7a309a92f48ed668e9d728440a37",
+          "alt": "Релакс Плюс — угол матраса с биркой"
         },
         {
-          "source": "choice-r01/products/advance/advance-ref-04.webp",
+          "source": "source-679dd5f2527db7d708fcb3b67105709dd882953d8e706972ac1658c6c350fb9f",
           "alt": "Эдванс — разрез угла"
         },
         {
-          "source": "choice-r01/products/advance/advance-ref-05.webp",
+          "source": "source-16c3439f046a59394f11685f14ed09510e50015acdd1d4c6eaf28196cf6938ce",
           "alt": "Эдванс — вид с торца"
         },
         {
-          "source": "choice-r01/products/advance/advance-ref-06.webp",
+          "source": "source-d6cbefed7ddf58f7a37188edd44671a5ec5b01f9c2e94fc246a47e1cce1de4eb",
           "alt": "Эдванс — строчка и кант"
         }
       ],
       "cutaways": [
         {
-          "source": "choice-r01/products/advance/advance-ref-07.webp",
-          "alt": "Эдванс — внутренние слои"
+          "source": "source-ef4b9872399897d1c3268dd505ffcb611449a0560bfb18a7961db22745d0faa8",
+          "alt": "Эдванс — конструкция"
         },
         {
-          "source": "choice-r01/products/advance/advance-ref-08.webp",
-          "alt": "Эдванс — чехол и наполнитель"
+          "source": "source-e9cab1a6ebd71c30a1c2d7bcd4a082e87007edac433a70c4861a6404169121ab",
+          "alt": "Эдванс — конструкция"
         },
         {
-          "source": "choice-r01/products/advance/advance-ref-09.webp",
-          "alt": "Эдванс — наполнитель крупным планом"
+          "source": "source-12a9b4f8a8bf4d4c9524dd325b8b9b38380d9277914c44ace35769ca6311bf90",
+          "alt": "Эдванс — конструкция"
         }
       ],
       "materials": [
         {
           "id": "flexi",
-          "source": "materials-r01/assets/grassi-flexi-sage-002.webp",
+          "source": "source-16e6931700b15a785856d2e911d5126d29f5ed07ecf7a53f3ee205d9eed33951",
           "title": "Flexi",
           "lead": "Эластичная пена",
           "description": "Пена слегка поддаётся при нажатии и быстро расправляется. В паре с плотной кокосовой койрой Flexi добавляет матрасу мягкости."
         },
         {
           "id": "coir",
-          "source": "materials-r01/assets/grassi-coir-fibres-269.webp",
+          "source": "source-eaa2386cfba87d544e45429265402d4b3f85f790300487c960c81e6e5f38f2d5",
           "title": "Кокосовая койра",
           "lead": "Кокосовое волокно",
           "description": "Длинные волокна кокосовой оболочки спрессованы в плотный слой. Он добавляет матрасу жёсткости, поэтому поверхность меньше прогибается под весом тела."
         },
         {
           "id": "felt",
-          "source": "materials-r01/assets/grassi-cotton-felt-361.webp",
+          "source": "source-411a89fdf3cff73b72435b6fecf4ad52862997949ebc2a29fcaeea494c5bde8b",
           "title": "Хлопковый войлок",
           "lead": "Между пружинами и настилом",
           "description": "Войлок с хлопковыми волокнами отделяет пружины от соседних слоёв. Плотное полотно защищает наполнитель от трения при каждом движении."
         },
         {
           "id": "springs",
-          "source": "materials-r01/assets/grassi-material-pocket.webp",
+          "source": "source-343104cc40c73d44d93ab5d40caf93ec1245195c4f1bded93021c7db6a30e574",
           "title": "Независимые пружины",
           "lead": "500 на спальное место",
           "description": "Каждая пружина заключена в отдельный тканевый карман и сжимается под нагрузкой независимо от соседних. Так матрас по-разному поддаётся под плечами и бёдрами."
         },
         {
           "id": "edge-ppu",
-          "source": "materials-r01/assets/grassi-foam-perimeter-347.webp",
+          "source": "source-be3883d218df91c1bec49ce9c09e120fe36eb3b2133942a4aaa7bb1a3647d890",
           "title": "Еврокаркас · ППУ",
           "lead": "Усиление периметра",
           "description": "По краям пружинного блока проходит полоса плотного пенополиуретана. Благодаря ей край матраса меньше проседает, когда вы садитесь на кровать."
         },
         {
           "id": "knit",
-          "source": "materials-r01/assets/grassi-material-knit.webp",
+          "source": "source-e908639b2a418c95c713c739ffab6d2f0e7372220101120245f4429e82f06791",
           "title": "Трикотаж на холконе",
           "lead": "Объёмная стёжка",
           "description": "Под мягким трикотажем лежит воздушный слой холкона. Строчка слегка сжимает его по контуру рисунка, а между швами остаются мягкие выпуклые участки."
         },
         {
           "id": "matting",
-          "source": "materials-r01/assets/grassi-material-matting.webp",
+          "source": "source-82a9fab907c95596ec8f406042d4ab72deb5f86427baacaeebcfde4f7c72623d",
           "title": "Боковина · рогожка",
           "lead": "Мелкое переплетение",
           "description": "Нити пересекаются парами и образуют мелкое рельефное плетение. При боковом свете на ткани видны и отдельные нити, и плавные линии стёжки."

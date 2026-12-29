@@ -13,7 +13,7 @@ const expected = new Map(models.map(({ slug, documentId, interiors, gallery }) =
   slug,
   [coverById.get(documentId), ...interiors, ...gallery.map(({ source }) => assets[source].filename)],
 ]))
-const retainedSlugs = ['aspect', 'premier', 'relax-trend']
+const retainedSlugs = []
 const cardSelector = '[data-catalog-card-media][data-product-slug]'
 let session
 
@@ -38,7 +38,7 @@ async function revealAllCards() {
     && (!document.getElementById('preloader') || document.getElementById('preloader').classList.contains('hidden'))`, 30000)
   for (let step = 0; step < 8; step++) {
     const before = await session.cdp.evaluate(count)
-    if (before === 32) return
+    if (before === 30) return
     await session.cdp.evaluate(`(async () => {
       // Re-arm the observer even if an appended batch left the sentinel in its root margin.
       window.scrollTo({ top: 0, behavior: 'instant' })
@@ -47,7 +47,7 @@ async function revealAllCards() {
     })()`)
     await waitFor(`listing reveals another batch after ${before} cards`, `${count} > ${before}`)
   }
-  throw new Error(`expected 32 cards; got ${await session.cdp.evaluate(count)}`)
+  throw new Error(`expected 30 cards; got ${await session.cdp.evaluate(count)}`)
 }
 
 async function assertSources(label) {
@@ -58,8 +58,8 @@ async function assertSources(label) {
     hydrated: card.querySelectorAll('[data-catalog-gallery-slide]:not([data-media-deferred]) picture').length,
     active: card.querySelector('[data-catalog-gallery-slide].is-active')?.getAttribute('data-catalog-gallery-slide'),
   }))`)
-  assert.equal(cards.length, 32, label)
-  assert.equal(new Set(cards.map(({ slug }) => slug)).size, 32, `${label}: duplicate card`)
+  assert.equal(cards.length, 30, label)
+  assert.equal(new Set(cards.map(({ slug }) => slug)).size, 30, `${label}: duplicate card`)
   const errors = []
   for (const { slug, paths, dots, hydrated, active } of cards) {
     const files = expected.get(slug)
@@ -168,7 +168,7 @@ try {
       await waitFor('full feed merged into listing', `(() => {
         const firstCard = document.querySelector(${JSON.stringify(cardSelector)})
         const stored = JSON.parse(sessionStorage.getItem('catalog:products:full:v2') || 'null')
-        return firstCard && !window.__coldCatalogCard?.isConnected && stored?.items?.length === 32
+        return firstCard && !window.__coldCatalogCard?.isConnected && stored?.items?.length === 30
       })()`)
       await revealAllCards()
       await assertSources(`${width}px, merged full feed`)
@@ -179,7 +179,7 @@ try {
         if (last > 1) await assertLoadedFrame(slug, last, frames[last], true)
       }
       if (width < 540) await assertMobileSwipe()
-      console.log(`${width}px: 32 cards, 169 source-ordered frames, 29 decoded covers and interactive galleries`)
+      console.log(`${width}px: 30 cards, 150 source-ordered frames, 30 decoded covers and interactive galleries`)
     }
     await session.cdp.send('Page.removeScriptToEvaluateOnNewDocument', { identifier })
     const { identifier: offlineFixture } = await session.cdp.send('Page.addScriptToEvaluateOnNewDocument', {
@@ -209,7 +209,7 @@ try {
     await revealAllCards()
     await assertSources('offline snapshot fallback with stale previous-session cache')
     await session.cdp.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: offlineFixture })
-    console.log('Offline snapshot fallback: 32 cards ignore stale one-photo browser caches')
+    console.log('Offline snapshot fallback: 30 cards ignore stale one-photo browser caches')
   }
 } catch (error) {
   console.error(error.message)

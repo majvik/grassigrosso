@@ -243,8 +243,9 @@ module.exports = {
       gallery,
       imageUrl,
       imageAlt,
-      pageCoverDesktop: itemFromLegacyMedia(row.page_cover_desktop, '', `${row.name || 'Товар'} — обложка`),
-      pageCoverMobile: itemFromLegacyMedia(row.page_cover_mobile, '', `${row.name || 'Товар'} — мобильная обложка`),
+      pageCoverDesktop: itemFromLegacyMedia(row.page_cover_desktop || row.page_cover_mobile, '', `${row.name || 'Товар'} — обложка`),
+      // Both responsive slots now derive from one editable raster cover. Keep the legacy relation only as a fallback.
+      pageCoverMobile: itemFromLegacyMedia(row.page_cover_desktop || row.page_cover_mobile, '', `${row.name || 'Товар'} — обложка`),
       pageCoverMuted: row.page_cover_muted === true,
       pageCoverLocation: row.page_cover_location ? {
         coverTitle: String(row.page_cover_location.cover_title || '').trim(),

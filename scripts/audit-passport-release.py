@@ -44,13 +44,13 @@ def main():
         for role in ('Desktop','Mobile'):
             for prefix in ('pageCover','collectionPageCover'):
                 expect(p.get(prefix+role),['product-cover-'+role.lower()])
-        first=next((m for m in [p.get('pageCoverMobile'),p.get('pageCoverDesktop'),*p['gallery']] if m and m.get('type')=='image' and m.get('src')),None)
+        first=next((m for m in [p.get('pageCoverDesktop'),p.get('pageCoverMobile'),*p['gallery']] if m and m.get('type')=='image' and m.get('src')),None)
         expect(first,['collection-card'])
         for i,m in enumerate(p['gallery']):
-            expect(m,['catalog-card','product-slider','product-slider-wide','product-fullscreen','product-fullscreen-mobile']+(['collection-card'] if i==0 else []))
+            expect(m,['catalog-card','product-slider','product-slider-wide','product-fullscreen','product-fullscreen-mobile'])
         for m in p.get('pageCharacteristicsMedia',[]):expect(m,['product-characteristics','product-fullscreen','product-fullscreen-mobile'])
         for m in p.get('pageMaterials',[]):expect(m['image'],['product-material'])
-    for p in listing:expect(p.get('pageCoverMobile') or p.get('pageCoverDesktop'),['catalog-card'])
+    for p in listing:expect(p.get('pageCoverDesktop') or p.get('pageCoverMobile'),['catalog-card'])
     for scope,slot in [('catalog-hero','catalog-hero'),('download-catalog-slides','download-catalog')]:
         for m in read(ROOT/f'public/{scope}.snapshot.json')['slides']:expect(m,[slot])
     # Some image masters have a using-browser-format root alias referenced by the mapper.

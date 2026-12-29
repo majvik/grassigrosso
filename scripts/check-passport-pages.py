@@ -7,8 +7,8 @@ def read(p):return json.loads(Path(p).read_text(encoding="utf-8"))
 def media(p):return p.get("fallbackSrc") or p.get("src")
 def verify(feed,models,assets,overrides,client=None):
     assert feed.get("source")=="strapi-catalog-feed",feed.get("source")
-    products={p["slug"]:p for p in feed["items"]}; assert len(products)==len(feed["items"])==32
-    assert set(products)-{m["slug"] for m in models}=={"aspect","premier","relax-trend"}
+    products={p["slug"]:p for p in feed["items"]}; assert len(products)==len(feed["items"])==30
+    assert set(products)-{m["slug"] for m in models}==set()
     known=read(ROOT/"scripts/fixtures/catalog-designer-selection.json")["models"]
     covers={m['slug']:m for m in known}; counts=dict(covers=0,gallery=0,cutaways=0,materials=0,location=0)
     for m in models:
@@ -24,7 +24,7 @@ def verify(feed,models,assets,overrides,client=None):
         assert [media(a) for a in p['gallery']]==want,(slug,'gallery source or order');counts['gallery']+=len(want)
         cuts=['/uploads/'+assets[a['source']]['filename'] for a in m['cutaways']]
         assert [media(a) for a in p["pageCharacteristicsMedia"]]==cuts,(slug,'cutaway source or order')
-        assert bool(p["pageCharacteristicsViewerEnabled"])==bool(cuts),(slug,'viewer');counts['cutaways']+=len(cuts)
+        assert bool(p["pageCharacteristicsViewerEnabled"])==(len(cuts)>1),(slug,'viewer');counts['cutaways']+=len(cuts)
         mats=[]
         for s in m['materials']:
             decision=overrides.get(slug+'/'+s['id'],{})
@@ -34,21 +34,22 @@ def verify(feed,models,assets,overrides,client=None):
         assert actual==mats,(slug,'material source/content/order');counts['materials']+=len(mats)
     for slug in ['imperio','elio','relax-plus']:
         assert products[slug]['features']==['edgeSupport'] and products[slug]['firmness']=='dualFirmness',(slug,"client feature list must not be inferred from firmness")
-    assert not products['aspect']['pageDescription'], 'Do not publish the former test string 123'
+    assert not ({'aspect','premier'} & products.keys()), 'Hidden records must not leak'
     for slug in ['orient','orient-plus']:
         assert products[slug]['coverDescription']=='Хлопковый тик, стёганный на синтепоне'
     assert products['hard-format']['mattressType']=='nospring' and 'Пружинный' not in products['hard-format']['tags']
     assert products['premier-lux']['firmness']=='medium' and 'Жесткий' not in products['premier-lux']['tags']
-    assert counts['covers']==58 and counts['gallery']==140 and counts['cutaways']==103 and counts['location']==29,counts
+    assert counts['covers']==60 and counts['gallery']==120 and counts['cutaways']==105 and counts['location']==30 and counts['materials']==172,counts
     if client:
         with open(client,encoding='utf-8-sig',newline='') as f:raw=list(csv.reader(f))
         columns=raw[3]; table=[dict(zip(columns,x)) for x in raw[4:] if x and x[0].strip()]
         norm=lambda x: ' '.join(x.casefold().replace('ё','е').split())
         byname={norm(p['name']):p for p in products.values()}
-        assert len(table)==len(byname)==32
+        assert len(table)==32 and len(byname)==30
         n=0
         for row in table:
-            p=byname[norm(row['Название'])]
+            p=byname.get(norm(row['Название']))
+            if p is None:continue
             for ck,pk in [('Чехол','coverDescription'),('Описание товара','pageDescription'),('Состав и слои','layersCatalog')]:
                 if row[ck].strip():
                     left=row[ck].strip();right=p[pk]
@@ -60,7 +61,7 @@ def verify(feed,models,assets,overrides,client=None):
                     assert float(row[ck])==p[pk],(p['slug'],ck)
                     n+=1
         print(f'{n} directly comparable nonempty client text/number cells matched.')
-    print('Verified 32 active products and exact, ordered source bindings:',counts)
+    print('Verified 30 active products and exact, ordered source bindings:',counts)
 if __name__=="__main__":
     pa=argparse.ArgumentParser();pa.add_argument("json",nargs="?",default=ROOT/"public/catalog-products.snapshot.json");pa.add_argument('--csv',type=Path);a=pa.parse_args()
     verify(read(a.json),read(ROOT/"scripts/fixtures/catalog-passport-content.json")["models"],read(ROOT/"scripts/fixtures/catalog-passport-assets.json")['assets'],read(ROOT/"scripts/fixtures/catalog-passport-material-decisions.json"),a.csv)
