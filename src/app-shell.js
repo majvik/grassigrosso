@@ -89,10 +89,13 @@ export function scalePageForWideScreens() {
   }
 
   if (window.innerWidth >= 1920) {
-    htmlEl.style.zoom = String(window.innerWidth / 1920)
+    const zoom = window.innerWidth / 1920
+    htmlEl.style.zoom = String(zoom)
+    htmlEl.style.setProperty('--site-layout-zoom', String(zoom))
     clearLegacyTransform()
   } else {
     htmlEl.style.zoom = ''
+    htmlEl.style.removeProperty('--site-layout-zoom')
     clearLegacyTransform()
   }
 }

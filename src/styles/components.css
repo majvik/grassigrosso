@@ -43,14 +43,16 @@
 
 /* Header Main */
 .header-main {
-  padding: 48px 64px 0;
+  /* The site zooms above 1920px. Keep the 8px reduction in visible pixels. */
+  --header-spacing-cut: calc(8px / var(--site-layout-zoom, 1));
+  padding: calc(48px - var(--header-spacing-cut)) 64px 0;
 }
 
 .header-main-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 48px;
+  padding-bottom: calc(48px - var(--header-spacing-cut));
   border-bottom: 1px solid rgba(var(--color-primary-rgb), 0.1);
 }
 
@@ -2179,7 +2181,7 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: 40px 40px 0;
+    padding: calc(40px - var(--header-spacing-cut)) 40px 0;
   }
 
   .hero {
@@ -2287,11 +2289,11 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: 32px 32px 0;
+    padding: calc(32px - var(--header-spacing-cut)) 32px 0;
   }
 
   .header-main-content {
-    padding-bottom: 32px;
+    padding-bottom: calc(32px - var(--header-spacing-cut));
   }
 
   .nav-menu {
@@ -2549,7 +2551,7 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: 24px 24px 0;
+    padding: calc(24px - var(--header-spacing-cut)) 24px 0;
   }
 
   .header-nav-wrapper {
@@ -2758,7 +2760,7 @@ a:hover .arrow-medium {
 
   /* Header Main */
   .header-main {
-    padding: 24px 16px;
+    padding: calc(24px - var(--header-spacing-cut)) 16px 24px;
   }
 
   .header-main-content {
