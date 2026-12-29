@@ -710,6 +710,14 @@
 }
 
 .editorialGallery[data-layout='carousel'] {
+  /* Let the next card run to the viewport edge; the final card keeps
+     the same right gutter as the first card's left gutter. */
+  --editorial-edge: var(--prototype-page-x);
+  box-sizing: border-box;
+  width: calc(100% + var(--editorial-edge));
+  margin-inline-end: calc(-1 * var(--editorial-edge));
+  padding-inline-end: var(--editorial-edge);
+  scroll-padding-inline-end: var(--editorial-edge);
   height: auto;
   overflow-x: auto;
   overflow-y: hidden;
@@ -1239,9 +1247,8 @@
   }
 
   .editorialGallery[data-layout='carousel'] {
+    --editorial-edge: var(--space-page-x-mobile);
     margin-top: 56px;
-    margin-right: calc(-1 * var(--space-page-x-mobile));
-    padding-right: var(--space-page-x-mobile);
   }
 
   .editorialGallery[data-layout='carousel'] .editorialGalleryItem {

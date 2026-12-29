@@ -21,11 +21,15 @@ try {
     const g=document.querySelector('[data-product-editorial-gallery]'),cards=[...g.querySelectorAll('figure')],list=cards.map(c=>{
       const strong=c.querySelector('strong'),lead=c.querySelector('figcaption span'),caption=c.querySelector('figcaption')
       return {title:strong.textContent,w:c.getBoundingClientRect().width,fontsize:parseFloat(getComputedStyle(strong).fontSize),overflow:[strong,lead].some(e=>e.scrollWidth>e.clientWidth+1),captionHeight:caption.clientHeight,cardHeight:c.clientHeight}
-    });return {count:cards.length,overflowX:getComputedStyle(g).overflowX,scrollWidth:g.scrollWidth,clientWidth:g.clientWidth,list,captionWidths:list.map(c=>c.w),documentWidth:document.documentElement.scrollWidth}
+    });return {count:cards.length,overflowX:getComputedStyle(g).overflowX,scrollWidth:g.scrollWidth,clientWidth:g.clientWidth,list,captionWidths:list.map(c=>c.w),documentWidth:document.documentElement.scrollWidth,right:g.getBoundingClientRect().right,left:g.getBoundingClientRect().left,viewport:document.documentElement.clientWidth}
   })()`)
   assert.equal(metrics.count,count,slug+' materials count')
   assert.equal(metrics.overflowX,carousel?'auto':'hidden',slug+'@'+width+' count-dependent gallery')
   if(carousel&&count>1)assert(metrics.scrollWidth>metrics.clientWidth+20,slug+'@'+width+' carousel scroll range')
+  if(carousel){
+   assert(Math.abs(metrics.right-metrics.viewport)<=2,slug+'@'+width+' carousel should reach the right viewport edge: '+JSON.stringify({right:metrics.right,viewport:metrics.viewport}))
+   assert(metrics.documentWidth<=metrics.viewport+2,slug+'@'+width+' no page overflow')
+  }
   if(!carousel)assert(metrics.scrollWidth<=metrics.clientWidth+1,slug+'@'+width+' no horizontal overflow')
   if(width===1920)for(const card of metrics.list)assert(Math.abs(card.fontsize-22)<.1,slug+' original 1920 typography')
   if(width>1280&&width<1920&&count>5)for(const card of metrics.list)assert(card.fontsize<22&&card.fontsize>=15,slug+' subtle scale')
@@ -45,6 +49,8 @@ try {
    await delay(400)
    const after=await cdp.evaluate("document.querySelector('[data-product-editorial-gallery]').scrollLeft")
    assert(during>100&&after>100,'mouse drag must move real carousel, got '+JSON.stringify({during,after,dragState,g}))
+   const end=await cdp.evaluate(`(async()=>{const g=document.querySelector('[data-product-editorial-gallery]');g.scrollLeft=g.scrollWidth;await new Promise(r=>setTimeout(r,150));const last=g.querySelector('figure:last-of-type').getBoundingClientRect();return {right:last.right,viewport:document.documentElement.clientWidth,left:g.getBoundingClientRect().left}})()`)
+   assert(Math.abs(end.viewport-end.right-end.left)<=2,'last card must keep symmetric trailing gutter '+JSON.stringify(end))
    for(const [newWidth,layout] of [[1281,'desktop'],[1280,'carousel']]){
     await cdp.send('Emulation.setDeviceMetricsOverride',{width:newWidth,height:960,deviceScaleFactor:1,mobile:false})
     for(let i=0;i<60;i++){if(await cdp.evaluate(`document.querySelector('[data-product-editorial-gallery]').dataset.layout===${JSON.stringify(layout)}`))break;await delay(60)}
