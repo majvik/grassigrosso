@@ -6,7 +6,7 @@ const origin=process.env.CATALOG_UI_BASE_URL || 'http://127.0.0.1:18622'
 assert(/^http:\/\/127\.0\.0\.1:\d+$/.test(origin),'Use isolated loopback preview')
 const feed=JSON.parse(await fs.readFile('public/catalog-products.snapshot.json','utf8')).items
 const products=new Map(feed.map(p=>[p.slug,p.pageMaterials.length]))
-const cases=[['discovery',1280],['balance-comfort',1280],['orient',1280],['orient-plus',1281],['discovery',1281],['imperio',1440],['galaksi',1920],['discovery',390]]
+const cases=[['discovery',1280],['balance-comfort',1280],['orient',1280],['orient-plus',1281],['discovery',1281],['imperio',1440],['galaksi',1920],['discovery',390],['discovery',2048],['discovery',2560],['orient',2560],['discovery',1600],['orient',1600]]
 if(process.argv.includes('--all')) for(const p of feed)for(const w of [1280,1920])if(!cases.some(([s,n])=>s===p.slug&&n===w))cases.push([p.slug,w])
 const session=await startCatalogChromeSession('about:blank','')
 try {
@@ -20,7 +20,7 @@ try {
     await document.fonts.ready;
     const g=document.querySelector('[data-product-editorial-gallery]'),cards=[...g.querySelectorAll('figure')],list=cards.map(c=>{
       const strong=c.querySelector('strong'),lead=c.querySelector('figcaption span'),caption=c.querySelector('figcaption')
-      return {title:strong.textContent,w:c.getBoundingClientRect().width,fontsize:parseFloat(getComputedStyle(strong).fontSize),overflow:[strong,lead].some(e=>e.scrollWidth>e.clientWidth+1),captionHeight:caption.clientHeight,cardHeight:c.clientHeight}
+      return {title:strong.textContent,w:c.getBoundingClientRect().width,fontsize:parseFloat(getComputedStyle(strong).fontSize),leadsize:parseFloat(getComputedStyle(lead).fontSize),detailsSize:parseFloat(getComputedStyle(c.querySelector('figcaption span:last-child')).fontSize),overflow:[strong,lead].some(e=>e.scrollWidth>e.clientWidth+1),captionHeight:caption.clientHeight,cardHeight:c.clientHeight}
     });return {count:cards.length,overflowX:getComputedStyle(g).overflowX,scrollWidth:g.scrollWidth,clientWidth:g.clientWidth,list,captionWidths:list.map(c=>c.w),documentWidth:document.documentElement.scrollWidth,right:g.getBoundingClientRect().right,left:g.getBoundingClientRect().left,viewport:document.documentElement.clientWidth}
   })()`)
   assert.equal(metrics.count,count,slug+' materials count')
@@ -36,8 +36,12 @@ try {
    await cdp.evaluate("document.querySelector('[data-product-editorial-gallery]').scrollLeft=0");await delay(60)
   }
   if(!carousel)assert(metrics.scrollWidth<=metrics.clientWidth+1,slug+'@'+width+' no horizontal overflow')
-  if(width===1920)for(const card of metrics.list)assert(Math.abs(card.fontsize-22)<.1,slug+' original 1920 typography')
-  if(width>1280&&width<1920&&count>5)for(const card of metrics.list)assert(card.fontsize<22&&card.fontsize>=15,slug+' subtle scale')
+  for(const card of metrics.list){
+   assert(card.fontsize<=18.05&&card.leadsize<=14.05&&card.detailsSize<=14.05,slug+'@'+width+' typography ceiling '+JSON.stringify(card))
+   assert(card.fontsize>=15&&card.leadsize>=12.5,slug+'@'+width+' readable minimum')
+   if(width>=1600)assert(Math.abs(card.fontsize-18)<.05&&Math.abs(card.leadsize-14)<.05,slug+'@'+width+' fixed wide typography')
+   if(width>1280&&width<1600&&count>5)assert(card.fontsize<18&&card.leadsize<14,slug+' compact dense typography')
+  }
   for(const card of metrics.list){assert(!card.overflow,slug+'@'+width+' clipped material title/lead: '+card.title);assert(card.captionHeight<=card.cardHeight+1,slug+'@'+width+' caption outside card: '+card.title)}
   if(width===1280&&slug==='discovery'){
    const end=await cdp.evaluate(`(async()=>{const g=document.querySelector('[data-product-editorial-gallery]');g.scrollLeft=g.scrollWidth;await new Promise(r=>setTimeout(r,150));const last=g.querySelector('figure:last-of-type').getBoundingClientRect();const left=g.getBoundingClientRect().left;return {right:last.right,viewport:document.documentElement.clientWidth,left,snapError:Math.min(...[...g.querySelectorAll('figure')].map(c=>Math.abs(c.getBoundingClientRect().left-left)))}})()`)

@@ -628,7 +628,7 @@
   padding: 76px 22px 22px;
   overflow: hidden;
   color: #fff;
-  font-size: clamp(14px, 1.1vw, 17px);
+  font-size: clamp(13px, .875vw, 14px);
   line-height: 1.35;
   overflow-wrap: anywhere;
   hyphens: auto;
@@ -655,7 +655,7 @@
 
 .editorialGalleryCaption strong {
   margin-bottom: 5px;
-  font-size: clamp(17px, 1.4vw, 22px);
+  font-size: clamp(16px, 1.125vw, 18px);
   line-height: 1.15;
 }
 
@@ -698,15 +698,15 @@
   gap: 16px;
 }
 
-/* Only 6+ desktop cards need a subtle scale. At 1920px and wider
-   the original 22/17px typography and padding are fully restored. */
+/* Keep material text compact in every state, including active and carousel.
+   Dense rows scale down further below 1600px; above it text stays at 18/14px. */
 .editorialGallery[data-layout='desktop'][data-dense='true'] .editorialGalleryItem:not(.editorialGalleryItemActive) .editorialGalleryCaption {
   padding: clamp(54px, calc(3.4375vw + 10px), 76px) clamp(12px, calc(1.5625vw - 8px), 22px) clamp(15px, calc(1.09375vw + 1px), 22px);
-  font-size: clamp(12.5px, calc(.703125vw + 3.5px), 17px);
+  font-size: clamp(12.5px, calc(.46875vw + 6.5px), 14px);
 }
 
 .editorialGallery[data-layout='desktop'][data-dense='true'] .editorialGalleryItem:not(.editorialGalleryItemActive) .editorialGalleryCaption strong {
-  font-size: clamp(15px, calc(1.09375vw + 1px), 22px);
+  font-size: clamp(15px, calc(.9375vw + 3px), 18px);
 }
 
 .editorialGallery[data-layout='carousel'] {
