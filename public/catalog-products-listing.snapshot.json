@@ -23,6 +23,7 @@
         "Беспружинный",
         "Средняя жесткость"
       ],
+      "isRecommended": true,
       "pageCoverMobile": {
         "type": "image",
         "src": "/uploads/r15-9b090dce5725065afd2f96ba.png",
@@ -84,6 +85,7 @@
         "Пружинный",
         "Средняя жесткость"
       ],
+      "isRecommended": true,
       "pageCoverMobile": {
         "type": "image",
         "src": "/uploads/r15-a02ac6178f640dda1250f820.webp",
