@@ -23,7 +23,7 @@ function parseDimensionList(raw: unknown): string[] {
 }
 
 export function normalizeCatalogSizeValue(value: unknown): string {
-  const raw = String(value || '').trim().toLowerCase()
+  const raw = (Array.isArray(value) ? value.join('x') : String(value || '')).trim().toLowerCase()
   if (!raw) return ''
   const match = raw.replace(/\s+/g, '').replace(/[×х]/g, 'x').match(/(\d+)x(\d+)/)
   if (!match) return ''
@@ -55,4 +55,17 @@ export function formatCatalogSizeList(values: unknown[]): string {
   return filterStandardMattressSizes(values)
     .map((value) => value.replace('x', ' × '))
     .join(', ')
+}
+
+/**
+ * One size resolution contract for listing and product pages. The model's
+ * authored relations take priority; legacy values are next. The public
+ * standard range is a display fallback, not proof of actual availability.
+ */
+export function resolveCatalogMattressSizes(product?: { sizes?: unknown[]; widths?: unknown[]; lengths?: unknown[] } | null): { values: string[]; source: 'product' | 'legacy' | 'standard' } {
+  const authored = Array.isArray(product?.sizes) ? [...new Set(product.sizes.map(normalizeCatalogSizeValue).filter(Boolean))] : []
+  if (authored.length) return { values: authored, source: 'product' }
+  const legacy = [...buildStandardMattressSizesFromLegacy(product?.widths?.join(','), product?.lengths?.join(','))]
+  if (legacy.length) return { values: legacy, source: 'legacy' }
+  return { values: [...STANDARD_MATTRESS_SIZES], source: 'standard' }
 }

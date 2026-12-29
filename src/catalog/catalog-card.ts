@@ -3,11 +3,7 @@ import { formatCatalogPriceRub } from './catalog-price'
 import { SITE_CAPABILITIES } from '@/config/site-mode'
 import { buildCatalogProductMediaHtml } from './catalog-product-gallery'
 import { getCatalogListingGallery } from './catalog-card-media'
-import {
-  STANDARD_MATTRESS_SIZES,
-  buildStandardMattressSizesFromLegacy,
-  filterStandardMattressSizes,
-} from './catalog-sizes'
+import { resolveCatalogMattressSizes } from './catalog-sizes'
 import { buildCatalogCardMetaHtmlFromDataset } from './catalog-modal'
 
 function escapeHtml(value: unknown): string {
@@ -55,15 +51,7 @@ export function buildCatalogueCardHtml(item: CatalogProduct): string {
   const tags = Array.isArray(item.tags) ? item.tags.filter(Boolean).slice(0, 3) : []
   const loadRange = String(item.loadRange || '').trim()
   const heightRange = String(item.heightRange || '').trim()
-  const sizesFromItem = Array.isArray(item.sizes) ? filterStandardMattressSizes(item.sizes) : []
-  const sizesFromLegacy = (() => {
-    const widths = Array.isArray(item.widths) ? item.widths.map((value) => String(value)) : []
-    const lengths = Array.isArray(item.lengths) ? item.lengths.map((value) => String(value)) : []
-    return [...buildStandardMattressSizesFromLegacy(widths.join(','), lengths.join(','))]
-  })()
-  const sizes = sizesFromItem.length
-    ? sizesFromItem
-    : (sizesFromLegacy.length ? sizesFromLegacy : [...STANDARD_MATTRESS_SIZES])
+  const { values: sizes } = resolveCatalogMattressSizes(item)
   const fillings = Array.isArray(item.fillings) ? item.fillings.map((value) => String(value)) : []
   const features = Array.isArray(item.features) ? item.features.map((value) => String(value)) : []
   const coverDescription = String(item.coverDescription || '').trim()

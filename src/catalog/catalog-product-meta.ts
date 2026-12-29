@@ -1,10 +1,6 @@
 import type { CatalogProduct } from './catalog-api'
 import type { CatalogCardMeta } from './catalog-filtering'
-import {
-  STANDARD_MATTRESS_SIZES,
-  buildStandardMattressSizesFromLegacy,
-  filterStandardMattressSizes,
-} from './catalog-sizes'
+import { resolveCatalogMattressSizes } from './catalog-sizes'
 
 export type CatalogProductListingEntry = {
   product: CatalogProduct
@@ -36,15 +32,7 @@ export function buildCatalogCardMetaFromProduct(
   index: number,
   card: HTMLElement | null = null,
 ): CatalogCardMeta<HTMLElement> {
-  const sizesFromItem = Array.isArray(product.sizes) ? filterStandardMattressSizes(product.sizes) : []
-  const sizesFromLegacy = (() => {
-    const widths = Array.isArray(product.widths) ? product.widths.map((value) => String(value)) : []
-    const lengths = Array.isArray(product.lengths) ? product.lengths.map((value) => String(value)) : []
-    return [...buildStandardMattressSizesFromLegacy(widths.join(','), lengths.join(','))]
-  })()
-  const sizes = sizesFromItem.length
-    ? sizesFromItem
-    : (sizesFromLegacy.length ? sizesFromLegacy : [...STANDARD_MATTRESS_SIZES])
+  const { values: sizes } = resolveCatalogMattressSizes(product)
 
   return {
     card: card as HTMLElement,

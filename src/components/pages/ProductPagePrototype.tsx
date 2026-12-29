@@ -11,6 +11,7 @@ import { formatConstructionType } from '@/catalog/catalog-modal'
 import { getCatalogProductsFullFeed, type CatalogProduct, type CatalogProductMediaItem } from '@/catalog/catalog-api'
 import { CatalogPageCover } from '@/components/ui/CatalogPageCover'
 import { getCatalogListingGallery } from '@/catalog/catalog-card-media'
+import { resolveCatalogMattressSizes } from '@/catalog/catalog-sizes'
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture'
 import { CoverFluidBlur } from './CoverFluidBlur'
 import styles from './ProductPagePrototype.module.css'
@@ -486,13 +487,8 @@ export function ProductPagePrototype() {
   const description = String(product?.pageDescription || '')
   const typeLabel = formatConstructionType(product?.mattressType, product?.sidedness)
   const loadLabel = product?.maxLoadKg ? `до ${product.maxLoadKg} кг` : ''
-  const sizes = (Array.isArray(product?.sizes) ? product.sizes : [])
-    .map((value) => {
-      if (Array.isArray(value)) return [Number(value[0]), Number(value[1])] as const
-      const match = String(value).match(/(\d+)\D+(\d+)/)
-      return match ? [Number(match[1]), Number(match[2])] as const : null
-    })
-    .filter((value): value is readonly [number, number] => Boolean(value))
+  const { values: sizeValues, source: sizeSource } = resolveCatalogMattressSizes(product)
+  const sizes = sizeValues.map(value => value.split('x').map(Number) as [number, number])
   const layers = String(product?.layersCatalog || '').split('\n').map((line) => line.replace(/^\s*\d+[.)]\s*/, '').trim()).filter(Boolean)
   const passport = product?.pageCoverLocation
   const coverTitle = passport?.coverTitle?.trim() || product?.name?.trim()
@@ -603,8 +599,8 @@ export function ProductPagePrototype() {
             <section className={styles.characteristicsBlock} data-product-info-band data-has-characteristics-media={characteristicsMedia.length > 0}>
               <div className={styles.characteristicsText}>
                 <h3 className={styles.characteristicsTitle}>Характеристики</h3>
-                <p className={styles.sizeCardsLabel}>Размеры, см</p>
-                <div className={styles.sizeCards} aria-label="Доступные размеры матраса">
+                <p className={styles.sizeCardsLabel}>{sizeSource === 'standard' ? 'Стандартные размеры, см' : 'Размеры, см'}</p>
+                <div className={styles.sizeCards} data-size-source={sizeSource} aria-label={sizeSource === 'standard' ? 'Стандартные размеры матраса' : 'Доступные размеры матраса'}>
                   {sizes.map(([width, height]) => (
                     <div className={styles.sizeCard} key={`${width}-${height}`}>
                       <SizeCardIcon width={width} height={height} />
@@ -612,6 +608,7 @@ export function ProductPagePrototype() {
                     </div>
                   ))}
                 </div>
+                {sizeSource === 'standard' && <p className={styles.sizeCardsLabel} data-standard-size-note>Доступность размера уточните при заказе.</p>}
                 <h4 className={styles.layersTitle}>Наполнение</h4>
                 <ol className={styles.layersList}>
                   {layers.map((layer, index) => <li key={`${index}-${layer}`}>{layer}</li>)}
