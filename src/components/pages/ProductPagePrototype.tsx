@@ -325,6 +325,15 @@ function EditorialGallery({ materials }: { materials: NonNullable<CatalogProduct
     const gallery = event.currentTarget
     delete gallery.dataset.dragging
     if (gallery.hasPointerCapture(event.pointerId)) gallery.releasePointerCapture(event.pointerId)
+    if (!drag.moved) return
+    const left = gallery.getBoundingClientRect().left
+    const max = gallery.scrollWidth - gallery.clientWidth
+    const current = gallery.scrollLeft
+    // Restore the exact nearest valid anchor even if a browser does not
+    // re-snap automatically when the temporary drag state is removed.
+    const anchors = [...gallery.querySelectorAll('figure')].map(card => Math.min(max, Math.max(0, current + card.getBoundingClientRect().left - left)))
+    const nearest = anchors.reduce((best, value) => Math.abs(value-current) < Math.abs(best-current) ? value : best, 0)
+    gallery.scrollTo({ left: nearest, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })
   }
 
   function scheduleActive(index: number) {

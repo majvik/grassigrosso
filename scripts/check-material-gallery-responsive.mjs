@@ -29,12 +29,22 @@ try {
   if(carousel){
    assert(Math.abs(metrics.right-metrics.viewport)<=2,slug+'@'+width+' carousel should reach the right viewport edge: '+JSON.stringify({right:metrics.right,viewport:metrics.viewport}))
    assert(metrics.documentWidth<=metrics.viewport+2,slug+'@'+width+' no page overflow')
+   const settled=await cdp.evaluate(`(async()=>{const g=document.querySelector('[data-product-editorial-gallery]');g.scrollLeft=g.scrollWidth;await new Promise(r=>setTimeout(r,150));const cards=[...g.querySelectorAll('figure')],left=g.getBoundingClientRect().left,last=cards.at(-1).getBoundingClientRect();return {nearest:Math.min(...cards.map(c=>Math.abs(c.getBoundingClientRect().left-left))),lastLeft:last.left,lastRight:last.right,left,viewport:document.documentElement.clientWidth}})()`)
+   assert(settled.nearest<=2,slug+'@'+width+' terminal left snap '+JSON.stringify(settled))
+   if(width>900)assert(Math.abs(settled.viewport-settled.lastRight-settled.left)<=2,slug+' terminal right gutter')
+   else assert(Math.abs(settled.lastLeft-settled.left)<=2,slug+' mobile final card aligned')
+   await cdp.evaluate("document.querySelector('[data-product-editorial-gallery]').scrollLeft=0");await delay(60)
   }
   if(!carousel)assert(metrics.scrollWidth<=metrics.clientWidth+1,slug+'@'+width+' no horizontal overflow')
   if(width===1920)for(const card of metrics.list)assert(Math.abs(card.fontsize-22)<.1,slug+' original 1920 typography')
   if(width>1280&&width<1920&&count>5)for(const card of metrics.list)assert(card.fontsize<22&&card.fontsize>=15,slug+' subtle scale')
   for(const card of metrics.list){assert(!card.overflow,slug+'@'+width+' clipped material title/lead: '+card.title);assert(card.captionHeight<=card.cardHeight+1,slug+'@'+width+' caption outside card: '+card.title)}
   if(width===1280&&slug==='discovery'){
+   const end=await cdp.evaluate(`(async()=>{const g=document.querySelector('[data-product-editorial-gallery]');g.scrollLeft=g.scrollWidth;await new Promise(r=>setTimeout(r,150));const last=g.querySelector('figure:last-of-type').getBoundingClientRect();const left=g.getBoundingClientRect().left;return {right:last.right,viewport:document.documentElement.clientWidth,left,snapError:Math.min(...[...g.querySelectorAll('figure')].map(c=>Math.abs(c.getBoundingClientRect().left-left)))}})()`)
+   assert(Math.abs(end.viewport-end.right-end.left)<=2,'last card must keep symmetric trailing gutter '+JSON.stringify(end))
+   assert(end.snapError<=2,'terminal snap must show a whole first visible card '+JSON.stringify(end))
+   await cdp.evaluate("document.querySelector('[data-product-editorial-gallery]').scrollLeft=0");await delay(200)
+
    for(let j=0;j<100;j++){if(await cdp.evaluate("!document.getElementById('preloader') || document.getElementById('preloader').classList.contains('hidden')"))break;await delay(60)}
    await cdp.evaluate(`document.querySelector('[data-cookie-necessary]')?.click();document.querySelector('[data-product-editorial-gallery]').scrollIntoView({block:'center',behavior:'instant'})`)
    for(let j=0;j<100;j++){if(await cdp.evaluate(`(()=>{const g=document.querySelector('[data-product-editorial-gallery]'),r=g.getBoundingClientRect();return !!document.elementFromPoint(r.left+r.width*.76,r.top+r.height*.30)?.closest('[data-product-editorial-gallery]')})()`))break;await delay(60)}
@@ -49,8 +59,6 @@ try {
    await delay(400)
    const after=await cdp.evaluate("document.querySelector('[data-product-editorial-gallery]').scrollLeft")
    assert(during>100&&after>100,'mouse drag must move real carousel, got '+JSON.stringify({during,after,dragState,g}))
-   const end=await cdp.evaluate(`(async()=>{const g=document.querySelector('[data-product-editorial-gallery]');g.scrollLeft=g.scrollWidth;await new Promise(r=>setTimeout(r,150));const last=g.querySelector('figure:last-of-type').getBoundingClientRect();return {right:last.right,viewport:document.documentElement.clientWidth,left:g.getBoundingClientRect().left}})()`)
-   assert(Math.abs(end.viewport-end.right-end.left)<=2,'last card must keep symmetric trailing gutter '+JSON.stringify(end))
    for(const [newWidth,layout] of [[1281,'desktop'],[1280,'carousel']]){
     await cdp.send('Emulation.setDeviceMetricsOverride',{width:newWidth,height:960,deviceScaleFactor:1,mobile:false})
     for(let i=0;i<60;i++){if(await cdp.evaluate(`document.querySelector('[data-product-editorial-gallery]').dataset.layout===${JSON.stringify(layout)}`))break;await delay(60)}

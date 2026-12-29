@@ -731,8 +731,11 @@
 .editorialGallery[data-layout='carousel']::-webkit-scrollbar { display: none; }
 
 .editorialGallery[data-layout='carousel'] .editorialGalleryItem {
-  flex: 0 0 31%;
-  width: 31%;
+  /* Exactly three cards fit the normal content area. The scrollport
+     extends into the right gutter, revealing the next card at the start
+     while its terminal snap is exactly the start of the final three. */
+  flex: 0 0 calc((100% - 32px) / 3);
+  width: calc((100% - 32px) / 3);
   height: auto;
   min-height: 280px;
   aspect-ratio: 1;
@@ -1254,6 +1257,14 @@
   .editorialGallery[data-layout='carousel'] .editorialGalleryItem {
     flex-basis: 84%;
     width: 84%;
+  }
+
+  /* Single-card mobile view keeps its peek. Add only the missing
+     tail space so the final card can also snap at the leading edge. */
+  .editorialGallery[data-layout='carousel']::after {
+    content: '';
+    flex: 0 0 max(0px, calc(16% - 16px));
+    pointer-events: none;
   }
 
   .positionCta {
