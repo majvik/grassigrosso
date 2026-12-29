@@ -30,12 +30,12 @@
     <style>
       .page-404 {
         position: relative;
-        min-height: calc(100vh - 180px);
+        min-height: calc(100vh - 180px - var(--header-lead-cut));
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        padding: 48px 24px 80px;
+        padding: calc(48px - var(--header-lead-cut)) 24px 80px;
         overflow: hidden;
       }
       .page-404-video-wrap {

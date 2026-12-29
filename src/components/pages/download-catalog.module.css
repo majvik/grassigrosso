@@ -1,5 +1,5 @@
 .page {
-  padding: var(--space-6) var(--space-page-x-desktop) var(--space-9);
+  padding: calc(var(--space-6) - var(--header-lead-cut)) var(--space-page-x-desktop) var(--space-9);
   background: var(--color-bg-white);
   box-sizing: border-box;
 }
@@ -64,7 +64,7 @@
 
 @media (max-width: 1024px) {
   .page {
-    padding: var(--space-5) var(--space-page-x-mobile) var(--space-8);
+    padding: calc(var(--space-5) - var(--header-lead-cut)) var(--space-page-x-mobile) var(--space-8);
   }
 }
 

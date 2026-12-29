@@ -1,5 +1,5 @@
 .page {
-  padding: 120px 64px 80px;
+  padding: calc(120px - var(--header-lead-cut)) 64px 80px;
 }
 
 .inner {
@@ -75,7 +75,7 @@
 
 @media (max-width: 768px) {
   .page {
-    padding: 80px 24px 56px;
+    padding: calc(80px - var(--header-lead-cut)) 24px 56px;
   }
 
   .title {

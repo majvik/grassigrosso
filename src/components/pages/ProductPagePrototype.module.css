@@ -1,20 +1,3 @@
-:global(html.product-page-prototype-view .header-main-content) {
-  padding-bottom: calc(48px - var(--header-spacing-cut));
-  border-bottom: 0;
-}
-
-@media (max-width: 1439px) {
-  :global(html.product-page-prototype-view .header-main-content) {
-    padding-bottom: calc(40px - var(--header-spacing-cut));
-  }
-}
-
-@media (max-width: 1200px) {
-  :global(html.product-page-prototype-view .header-main-content) {
-    padding-bottom: calc(32px - var(--header-spacing-cut));
-  }
-}
-
 .productCover {
   position: relative;
   width: 100%;
@@ -1177,10 +1160,6 @@
 }
 
 @media (max-width: 900px) {
-  :global(html.product-page-prototype-view .header-main-content) {
-    padding-bottom: calc(24px - var(--header-spacing-cut));
-  }
-
   .productCover {
     aspect-ratio: 1;
     margin-bottom: 32px;

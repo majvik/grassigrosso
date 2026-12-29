@@ -41,19 +41,36 @@
   text-decoration: underline;
 }
 
-/* Header Main */
-.header-main {
-  /* The site zooms above 1920px. Keep the 8px reduction in visible pixels. */
+/* Shared header rhythm, independent of the page and of the lead section.
+   The existing site zooms above 1920px; keep the reduction at 8 visible px. */
+:root {
   --header-spacing-cut: calc(8px / var(--site-layout-zoom, 1));
-  padding: calc(48px - var(--header-spacing-cut)) 64px 0;
+  --header-lead-cut: var(--header-spacing-cut);
+  --header-band-space: calc(48px - var(--header-spacing-cut));
+}
+
+@media (max-width: 1439px) { :root { --header-band-space: calc(40px - var(--header-spacing-cut)); } }
+@media (max-width: 1200px) { :root { --header-band-space: calc(32px - var(--header-spacing-cut)); } }
+@media (max-width: 900px) { :root { --header-band-space: calc(24px - var(--header-spacing-cut)); } }
+
+.header-main {
+  padding: var(--header-band-space) 64px 0;
 }
 
 .header-main-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: calc(48px - var(--header-spacing-cut));
+  padding-bottom: var(--header-band-space);
   border-bottom: 1px solid rgba(var(--color-primary-rgb), 0.1);
+}
+
+html:is(.product-page-prototype-view, .collection-page-prototype-view) .header-main-content {
+  border-bottom: 0;
+}
+
+html:is(.product-page-prototype-view, .collection-page-prototype-view) .header-main {
+  padding-bottom: 0;
 }
 
 .logo-img {
@@ -63,6 +80,8 @@
 }
 
 .header-main-content .logo {
+  display: inline-flex;
+  align-items: center;
   flex-shrink: 0;
 }
 
@@ -137,7 +156,7 @@
 
 /* Hero Section */
 .hero {
-  padding: var(--space-10) var(--space-page-x-desktop);
+  padding: calc(var(--space-10) - var(--header-lead-cut)) var(--space-page-x-desktop) var(--space-10);
   display: flex;
   flex-direction: column;
   gap: var(--space-9);
@@ -2104,7 +2123,7 @@ a:hover .arrow-medium {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 24px 0;
+  padding: var(--header-band-space) 0;
   border-bottom: 1px solid rgba(var(--color-primary-rgb), 0.1);
 }
 
@@ -2181,11 +2200,11 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: calc(40px - var(--header-spacing-cut)) 40px 0;
+    padding: var(--header-band-space) 40px 0;
   }
 
   .hero {
-    padding: 80px 40px;
+    padding: calc(80px - var(--header-lead-cut)) 40px 80px;
     gap: 60px;
   }
 
@@ -2289,11 +2308,7 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: calc(32px - var(--header-spacing-cut)) 32px 0;
-  }
-
-  .header-main-content {
-    padding-bottom: calc(32px - var(--header-spacing-cut));
+    padding: var(--header-band-space) 32px 0;
   }
 
   .nav-menu {
@@ -2301,7 +2316,7 @@ a:hover .arrow-medium {
   }
 
   .hero {
-    padding: 64px 32px;
+    padding: calc(64px - var(--header-lead-cut)) 32px 64px;
     gap: 48px;
   }
 
@@ -2551,7 +2566,7 @@ a:hover .arrow-medium {
   }
 
   .header-main {
-    padding: calc(24px - var(--header-spacing-cut)) 24px 0;
+    padding: var(--header-band-space) 24px 0;
   }
 
   .header-nav-wrapper {
@@ -2569,7 +2584,7 @@ a:hover .arrow-medium {
   }
 
   .hero {
-    padding: 48px 24px;
+    padding: calc(48px - var(--header-lead-cut)) 24px 48px;
   }
 
   .hero-title {
@@ -2760,7 +2775,7 @@ a:hover .arrow-medium {
 
   /* Header Main */
   .header-main {
-    padding: calc(24px - var(--header-spacing-cut)) 16px 24px;
+    padding: var(--header-band-space) 16px 24px;
   }
 
   .header-main-content {
@@ -2800,7 +2815,7 @@ a:hover .arrow-medium {
 
   /* Hero Section */
   .hero {
-    padding: 64px 16px;
+    padding: calc(64px - var(--header-lead-cut)) 16px 64px;
     gap: 40px;
   }
 
@@ -3337,7 +3352,7 @@ a:hover .arrow-medium {
 
 /* Page Hero */
 .page-hero {
-  padding: 120px 64px;
+  padding: calc(120px - var(--header-lead-cut)) 64px 120px;
   display: flex;
   flex-direction: column;
   gap: 80px;
@@ -4515,7 +4530,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1439px) {
   .page-hero {
-    padding: 80px 40px;
+    padding: calc(80px - var(--header-lead-cut)) 40px 80px;
     gap: 60px;
   }
 
@@ -4622,7 +4637,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1200px) {
   .page-hero {
-    padding: 64px 32px;
+    padding: calc(64px - var(--header-lead-cut)) 32px 64px;
     gap: 48px;
   }
 
@@ -4912,7 +4927,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 768px) {
   .page-hero {
-    padding: 64px 16px;
+    padding: calc(64px - var(--header-lead-cut)) 16px 64px;
     gap: 40px;
   }
 
@@ -6101,7 +6116,7 @@ a:hover .arrow-medium {
 /* Типографика и сетка как у .page-hero (дилеры); слайдер — в catalog.html. */
 
 .catalog-hero {
-  padding: 80px 64px;
+  padding: calc(80px - var(--header-lead-cut)) 64px 80px;
 }
 
 .catalog-hero-content {
@@ -6179,7 +6194,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1439px) {
   .catalog-hero {
-    padding: 60px 40px;
+    padding: calc(60px - var(--header-lead-cut)) 40px 60px;
   }
 
   .catalog-hero-content {
@@ -6202,7 +6217,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1200px) {
   .catalog-hero {
-    padding: 48px 32px;
+    padding: calc(48px - var(--header-lead-cut)) 32px 48px;
   }
 
   .catalog-hero-title {
@@ -6245,7 +6260,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 768px) {
   .catalog-hero {
-    padding: 40px 16px;
+    padding: calc(40px - var(--header-lead-cut)) 16px 40px;
   }
 
   .catalog-hero-title {
@@ -6273,7 +6288,7 @@ a:hover .arrow-medium {
 
 /* Documents Hero */
 .documents-hero {
-  padding: 120px 64px;
+  padding: calc(120px - var(--header-lead-cut)) 64px 120px;
 }
 
 .documents-hero-content {
@@ -6332,7 +6347,7 @@ a:hover .arrow-medium {
 
 /* Legal pages (Privacy, Terms) */
 .legal-page {
-  padding: 120px 64px 80px;
+  padding: calc(120px - var(--header-lead-cut)) 64px 80px;
 }
 
 .legal-page-inner {
@@ -6454,7 +6469,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 768px) {
   .legal-page {
-    padding: 80px 24px 60px;
+    padding: calc(80px - var(--header-lead-cut)) 24px 60px;
   }
   .legal-page-title {
     font-size: 32px;
@@ -6836,7 +6851,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1439px) {
   .documents-hero {
-    padding: 80px 40px;
+    padding: calc(80px - var(--header-lead-cut)) 40px 80px;
   }
 
   .documents-hero-content {
@@ -6879,7 +6894,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 1200px) {
   .documents-hero {
-    padding: 64px 32px;
+    padding: calc(64px - var(--header-lead-cut)) 32px 64px;
   }
 
   .documents-hero-title {
@@ -7011,7 +7026,7 @@ a:hover .arrow-medium {
 
 @media (max-width: 768px) {
   .documents-hero {
-    padding: 64px 16px;
+    padding: calc(64px - var(--header-lead-cut)) 16px 64px;
   }
 
   .documents-hero-title {
@@ -7155,7 +7170,7 @@ a:hover .arrow-medium {
 
 /* Contacts Hero Section */
 .contacts-hero {
-  padding: 120px 64px;
+  padding: calc(120px - var(--header-lead-cut)) 64px 120px;
 }
 
 .contacts-hero-content {
@@ -7500,7 +7515,7 @@ iframe.contacts-map-frame[data-map-embed][hidden] {
 
 @media (max-width: 1439px) {
   .contacts-hero {
-    padding: 80px 40px;
+    padding: calc(80px - var(--header-lead-cut)) 40px 80px;
   }
 
   .contacts-hero-content {
@@ -7518,7 +7533,7 @@ iframe.contacts-map-frame[data-map-embed][hidden] {
 
 @media (max-width: 1200px) {
   .contacts-hero {
-    padding: 64px 32px;
+    padding: calc(64px - var(--header-lead-cut)) 32px 64px;
   }
 
   .contacts-hero-title {
@@ -7576,7 +7591,7 @@ iframe.contacts-map-frame[data-map-embed][hidden] {
 
 @media (max-width: 768px) {
   .contacts-hero {
-    padding: 64px 16px;
+    padding: calc(64px - var(--header-lead-cut)) 16px 64px;
   }
 
   .contacts-hero-title {
